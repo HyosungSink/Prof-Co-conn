@@ -71236,7 +71236,37 @@ const facultyPaperAudits = {
       "https://ieeexplore.ieee.org/document/10804206/authors",
       "https://ieeexplore.ieee.org/document/11077762/authors",
       "https://ieeexplore.ieee.org/document/10680533/authors",
-      "https://ieeexplore.ieee.org/document/10916675/authors"
+      "https://ieeexplore.ieee.org/document/10916675/authors",
+      "https://scholars.cityu.edu.hk/en/publications/autonomous-networked-wireless-power-transfer-for-the-internet-of-/",
+      "https://scholars.cityu.edu.hk/en/publications/influence-of-faulty-signatures-in-batch-verification-in-vanet/",
+      "https://scholars.cityu.edu.hk/en/publications/pseudo-random-identification-and-efficient-privacy-preserving-v2x/",
+      "https://scholars.cityu.edu.hk/en/publications/lightweight-hybrid-post-quantum-communication-vpn-architecture-fo/",
+      "https://scholars.cityu.edu.hk/en/publications/towards-interoperability-of-low-power-wide-area-networks-using-ie/",
+      "https://doi.org/10.1109/MWC.2025.3600024",
+      "https://doi.org/10.1109/ICPS65515.2025.11087904",
+      "https://doi.org/10.1109/ACCESS.2024.3523358",
+      "https://doi.org/10.1109/INDIN64977.2025.11279679",
+      "https://doi.org/10.1109/GLOBECOM59602.2025.11431721",
+      "https://ieeexplore.ieee.org/document/11205946/authors",
+      "https://ieeexplore.ieee.org/document/11087904/authors",
+      "https://ieeexplore.ieee.org/document/10816617/authors",
+      "https://ieeexplore.ieee.org/document/11279679/authors",
+      "https://ieeexplore.ieee.org/document/11431721/authors",
+      "https://scholars.cityu.edu.hk/en/publications/a-residual-weighting-approach-for-nlos-mitigation-in-complex-envi/",
+      "https://doi.org/10.1109/INDIN64977.2025.11279036",
+      "https://ieeexplore.ieee.org/document/11279036/authors",
+      "https://scholars.cityu.edu.hk/en/publications/uwb-based-physical-layer-key-sharing-for-ban-devices/",
+      "https://doi.org/10.1109/INDIN64977.2025.11279605",
+      "https://ieeexplore.ieee.org/document/11279605/authors",
+      "https://scholars.cityu.edu.hk/en/publications/uwb-physical-layer-key-sharing-using-the-frequency-domain-cir-mag/",
+      "https://doi.org/10.1109/TII.2025.3526320",
+      "https://ieeexplore.ieee.org/document/10848527/authors",
+      "https://scholars.cityu.edu.hk/en/publications/gait-device-pairing-in-unconstrained-environments-with-signal-mor/",
+      "https://doi.org/10.1109/TCE.2024.3405976",
+      "https://ieeexplore.ieee.org/document/10540045/authors",
+      "https://scholars.cityu.edu.hk/en/publications/physical-layer-key-sharing-for-an-off-the-shelf-uwb-module/",
+      "https://doi.org/10.1109/ICIT58233.2024.10541009",
+      "https://ieeexplore.ieee.org/document/10541009/authors"
     ],
     "papers": [
       {
@@ -71427,9 +71457,79 @@ const facultyPaperAudits = {
         "year": 2025,
         "outcome": "no-evidence",
         "note": "2025-03-07早发、8月出卷，IEEE Authors完整逐人八作者单位为南京农业大学、Lincoln大学、城大、江苏省农科院、南京大学和BITS Pilani；未见14家企业作者。作者Qin Su、Lei Shu、Gerhard Hancke、Kai Huang、Edmond Nurellari、Qingsong Zhao、Nikumani Choudhury、Anakhi Hazarika均已逐人核读，校方资助NSFC62072248。"
+      },
+      {
+        "title": "Autonomous Networked Wireless Power Transfer for the Internet of Batteryless Things: Future Vision and Research Opportunities",
+        "url": "https://ieeexplore.ieee.org/document/11205946/authors",
+        "year": 2025,
+        "outcome": "no-evidence",
+        "note": "2025-10-16在线、12月出卷。校方机构记录提醒全文单位不足、院系记录据当前任职补充，故本批另核出版社IEEE完整逐人单位：Ye Liu属南京农业大学及Mid Sweden，Mikael Gidlund属Mid Sweden，Honggang Wang属Yeshiva，Gerhard Petrus Hancke属城大，没有目标企业作者。未把wireless power/6G综述中企业技术视为同篇参与。"
+      },
+      {
+        "title": "Influence of Faulty Signatures in Batch Verification in VANET",
+        "url": "https://ieeexplore.ieee.org/document/11087904/authors",
+        "year": 2025,
+        "outcome": "no-evidence",
+        "note": "ICPS2025同篇IEEE Authors页逐人核读：Sujash Naskar、Tingting Zhang、Mikael Gidlund属Mid Sweden University，Carlo Brunetta属Simula UiB，Gerhard Hancke属城大，无范围内企业作者。研究支持瑞典KKS NIIT，不把资助自动认作企业关系。"
+      },
+      {
+        "title": "Pseudo-Random Identification and Efficient Privacy-Preserving V2X Communication for IoV Networks",
+        "url": "https://ieeexplore.ieee.org/document/10816617/authors",
+        "year": 2024,
+        "outcome": "no-evidence",
+        "note": "2024-12-26在线首发、2025出卷。IEEE Authors完整四作者：Sujash Naskar、Tingting Zhang、Mikael Gidlund属Mid Sweden University，Gerhard Hancke属城大，无范围内企业作者。V2X通信主题不构成企业参与证据。"
+      },
+      {
+        "title": "Lightweight Hybrid Post-Quantum Communication VPN Architecture for Building-Wide IoT Systems",
+        "url": "https://ieeexplore.ieee.org/document/11279679/authors",
+        "year": 2025,
+        "outcome": "no-evidence",
+        "note": "INDIN2025正式题录和IEEE Authors页逐人单位，Hao Liu、Zhifu Zhang、Mo Zhou、Gerhard Petrus Hancke全部城大计算机系，未见14家企业作者。与同组Twisted-CodeBERT固件检测和医疗零信任为不同方法/会议作品，不混同版本。"
+      },
+      {
+        "title": "Towards Interoperability of Low Power Wide Area Networks Using IEEE 2668",
+        "url": "https://ieeexplore.ieee.org/document/11431721/authors",
+        "year": 2025,
+        "outcome": "no-evidence",
+        "note": "GLOBECOM2025正式题录及IEEE Authors完整六作者：Zhifu Zhang、Mo Zhou、Gerhard Hancke属城大，Yucheng Liu属鹏城，Hualong Wu属哈工大，Haoran Chi属葡萄牙电信研究所及Aveiro大学；无14家企业作者。LoRa/NB-IoT/Sigfox及IEEE2668标准不当作相关厂商参与证明。"
+      },
+      {
+        "title": "A Residual Weighting Approach for NLOS Mitigation in Complex Environments",
+        "year": 2025,
+        "url": "https://ieeexplore.ieee.org/document/11279036/authors",
+        "outcome": "no-evidence",
+        "note": "INDIN2025，Raphael Nkrow、Dutliff Boshoff、Bruno Silva、Gerhard Hancke四人的IEEE正式Authors公开页完整逐人单位已核读，全部署城大计算机系；没有范围内14家企业作者。无线设备、商用模块和通信标准不是企业参与证明。本批核读摘要/正式元数据和完整作者单位，不声称通读未下载PDF。"
+      },
+      {
+        "title": "UWB-based Physical Layer Key Sharing for BAN Devices",
+        "year": 2025,
+        "url": "https://ieeexplore.ieee.org/document/11279605/authors",
+        "outcome": "no-evidence",
+        "note": "INDIN2025，Dutliff Boshoff、Morgana Mo Zhou、Raphael Nkrow、Bruno Silva、Gerhard Hancke五人的IEEE正式Authors公开页完整逐人单位已核读，全部署城大计算机系；没有范围内14家企业作者。无线设备、商用模块和通信标准不是企业参与证明。本批核读摘要/正式元数据和完整作者单位，不声称通读未下载PDF。"
+      },
+      {
+        "title": "UWB Physical Layer Key Sharing Using the Frequency Domain CIR Magnitude",
+        "year": 2025,
+        "url": "https://ieeexplore.ieee.org/document/10848527/authors",
+        "outcome": "no-evidence",
+        "note": "2025-01-22在线，Dutliff Boshoff、Morgana Mo Zhou、Raphael Nkrow、Bruno Silva、Gerhard Hancke五人的IEEE正式Authors公开页完整逐人单位已核读，全部署城大计算机系；没有范围内14家企业作者。无线设备、商用模块和通信标准不是企业参与证明。本批核读摘要/正式元数据和完整作者单位，不声称通读未下载PDF。"
+      },
+      {
+        "title": "Gait Device Pairing in Unconstrained Environments With Signal Morphing",
+        "year": 2024,
+        "url": "https://ieeexplore.ieee.org/document/10540045/authors",
+        "outcome": "no-evidence",
+        "note": "2024-05-27在线，Dutliff Boshoff、Raphael Nkrow、Bruno Silva、Gerhard Hancke四人的IEEE正式Authors公开页完整逐人单位已核读，全部署城大计算机系；没有范围内14家企业作者。无线设备、商用模块和通信标准不是企业参与证明。本批核读摘要/正式元数据和完整作者单位，不声称通读未下载PDF。"
+      },
+      {
+        "title": "Physical Layer Key Sharing for an Off-The-Shelf UWB Module",
+        "year": 2024,
+        "url": "https://ieeexplore.ieee.org/document/10541009/authors",
+        "outcome": "no-evidence",
+        "note": "ICIT2024，Dutliff Boshoff、Raphael Nkrow、Bruno Silva、Gerhard Hancke四人的IEEE正式Authors公开页完整逐人单位已核读，全部署城大计算机系；没有范围内14家企业作者。无线设备、商用模块和通信标准不是企业参与证明。本批核读摘要/正式元数据和完整作者单位，不声称通读未下载PDF。"
       }
     ],
-    "note": "本批5篇真实Chrome最小化窗口公开题录和IEEE Authors完整单位核读，所有检查minimized+focused:false。一次DOI导航超时后仍minimized+false且原文已载入，没有前台操作、下载或markHandoff，已关自有标签。尚未穷尽书目。"
+    "note": "本批5篇均使用真实Chrome自有最小化窗口，所有后测minimized+focused:false，无原生输入、下载或markHandoff，已关闭自有tab。UWB同组连续作品不产生任何新增或重复关系，正式文献分别保留，尚未穷尽书目。"
   },
   "jQqTdHwAAAAJ": {
     "from": "2023-01-01",
@@ -71639,7 +71739,10 @@ const facultyPaperAudits = {
       "https://geometrylearning.com/cn/",
       "https://github.com/sagileo",
       "https://github.com/IGLICT/GSHeadRelight",
-      "https://github.com/IGLICT/GSHeadRelight/commit/6a95706d686f75874ac3cafb82a187e9ccbd8f6b"
+      "https://github.com/IGLICT/GSHeadRelight/commit/6a95706d686f75874ac3cafb82a187e9ccbd8f6b",
+      "https://github.com/IGLICT/GSHeadRelight/commits/main/",
+      "https://github.com/IGLICT/GSHeadRelight/issues/1",
+      "https://github.com/IGLICT/GSHeadRelight/issues/2"
     ],
     "papers": [
       {
@@ -71654,7 +71757,7 @@ const facultyPaperAudits = {
         "url": "https://dl.acm.org/doi/10.1145/3721238.3730614",
         "year": 2025,
         "outcome": "lead",
-        "note": "正式稿2025-07-27、项目页同七作者，具名快手作者为Jianzhu Guo、Xiaoqiang Liu、Pengfei Wan、Di Zhang。已补核Henglei Lv的同期在读及指导：OpenReview具名履历列ICT博士2024–2028、博士导师Lin Gao同期；高林本人中文主页在读博士名单列吕恒磊。公开代码IGLICT/GSHeadRelight以lvhenglei22s为联系人；原始提交6a95706（2025-08-14）由sagileo发布，账户本人页明确Henglei Lv、UCAS博士及同一邮箱，证明其参与本项训练/推理代码发布，不能把包含基础库的整批提交都称为其原创。论文致谢有快手及CCF-快手基金，但尚缺企业方同项项目职责或实习/联培说明，不仅凭共同作者与基金升级，保持线索。"
+        "note": "正式稿2025-07-27、项目页同七作者，Jianzhu Guo、Xiaoqiang Liu、Pengfei Wan、Di Zhang具名署快手。Henglei Lv同期学籍/指导已核：OpenReview履历列ICT博士2024–2028与导师Lin Gao同期，高林本人中文主页在读博士名单列吕恒磊。官方实现IGLICT/GSHeadRelight唯一具名联系人与GitHub/sagileo的Henglei Lv、UCAS博士及邮箱一致；原始提交2025-08-14及其余七次提交、公开预处理问答证明他发布维护该项目实现，但基础库并非其全部原创。当前八次提交和两项讨论未补到已核快手人员的具名技术提交/评审或明确校企项目职责，未知提问者不推定单位。基金与论文共同作者仍不能单独补齐公司侧项目参与印证，保持线索。"
       },
       {
         "title": "JointLight: Human-Centric Video Relighting with Asynchronous RGB-Irradiance Joint Modeling",
