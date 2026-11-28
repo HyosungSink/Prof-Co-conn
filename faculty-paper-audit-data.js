@@ -69999,7 +69999,13 @@ const facultyPaperAudits = {
       "https://alkistang.github.io/publication.html",
       "https://export.arxiv.org/api/query?search_query=au%3A%22Zhenliang+Lu%22+AND+submittedDate%3A%5B202301010000+TO+202611122359%5D",
       "https://arxiv.org/abs/2605.12133v1",
-      "https://scholars.cityu.edu.hk/en/publications/turritopsis-practical-dynamic-asynchronous-bft/"
+      "https://scholars.cityu.edu.hk/en/publications/turritopsis-practical-dynamic-asynchronous-bft/",
+      "https://ieeexplore.ieee.org/document/11794126",
+      "https://ieeexplore.ieee.org/document/11794126/authors",
+      "https://pub.orcid.org/v3.0/0009-0007-7413-5679/works",
+      "https://arxiv.org/abs/2611.15771",
+      "https://api.datacite.org/dois/10.48550/arXiv.2611.15771",
+      "https://arxiv.org/html/2611.15771v1"
     ],
     "papers": [
       {
@@ -70113,9 +70119,16 @@ const facultyPaperAudits = {
         "year": 2026,
         "outcome": "no-evidence",
         "note": "2026-07-29 原文以城大 CS 邮箱确认身份。另见南洋理工、VinUniversity、南京航空航天大学、合肥工业大学；论文未披露调查内企业参与。"
+      },
+      {
+        "title": "Several families of non-GRS MDS and NMDS codes with large Hermitian hulls",
+        "url": "https://ieeexplore.ieee.org/document/11794126",
+        "year": 2026,
+        "outcome": "no-evidence",
+        "note": "IEEE 正式出版页明确 2026-11-12 上线（DOI 10.1109/TIT.2026.3751801），位于调查截止日。正式 Authors 页五人均署南洋理工、安徽大学、香港城市大学、南京航空航天大学，另有 VinUniversity；具名单位未见14家目标企业。本人的书目与 ORCID 双重确认同一人，非旧稿改题。"
       }
     ],
-    "note": "已交叉核对香港城市大学、教师主页、合作组、DBLP 归档和 arXiv；临近截止日的 SAME 水印文章公告日期仍在核对，因此暂保留梳理中。"
+    "note": "已交叉核对本人、香港城市大学、合作组、ORCID 和已读 arXiv。补录截止日当天出版的 Hermitian hulls。临界稿 SAME 已额外核对全文：仅见 Microsoft、CXMT 等范围外企业；其11月11日提交与13日版本更新、DOI登记有日期差异，未将提交日直接认作公开日，暂保留梳理中。"
   },
   "2meBhbQAAAAJ": {
     "from": "2023-01-01",
@@ -70358,7 +70371,13 @@ const facultyPaperAudits = {
       "https://doi.org/10.4230/dblp.xml.2026-11-01",
       "https://people.ucas.ac.cn/~wangwencheng",
       "https://is.cas.cn/yjsjy2016/zsxx2016/201910/t20191011_5406884.html",
-      "https://www.iscas.ac.cn/xwdt2016/kyjz2016/202601/t20260114_8105772.html"
+      "https://www.iscas.ac.cn/xwdt2016/kyjz2016/202601/t20260114_8105772.html",
+      "https://doi.org/10.1111/cgf.70294",
+      "https://doi.org/10.1109/TVCG.2024.3466242",
+      "https://doi.org/10.1109/TVCG.2024.3450699",
+      "https://doi.org/10.1109/TVCG.2024.3370551",
+      "https://doi.org/10.1111/cgf.15212",
+      "https://doi.org/10.1002/cav.2185"
     ],
     "papers": [
       {
@@ -70584,8 +70603,50 @@ const facultyPaperAudits = {
         "url": "https://proceedings.mlr.press/v306/chen26cn.html",
         "note": "ICML 2026 正式稿署陈序辉为软件所、国科大和字节跳动共同一作，字节焦少慧同篇；以深度剔除潜在体素训练三维 VAE。软件所 2020 录取及王文成国科大导师页证明王文成是正式博士导师；侯飞与王文成曾共同指导陈序辉参与另一个 SparseMC 赛事，不足以确立本篇侯飞正式指导。尚缺字节方面对陈序辉在本项目参与方式的具名说明，双署名不足以确认。较早匿名 ICLR 稿与方法相同、确切公开日待查。",
         "outcome": "lead"
+      },
+      {
+        "title": "Adaptive Use of LBO Bases by Shape Feature Scales for High-Quality and Efficient Shape Correspondence",
+        "url": "https://doi.org/10.1111/cgf.70294",
+        "year": 2025,
+        "outcome": "no-evidence",
+        "note": "Wiley 正式页记载 2025-11-30 首发，作者仅列 Chong Zhao、Wencheng Wang、Fei Hou；软件所书目虽仍标 accepted，但可按正式日期归档。方法以形状尺度为条件选择 LBO 基底。此次可核原始摘要和作者名单，全文与致谢未能读取，未在已读公开材料中发现目标企业证据，保留全书目梳理中。"
+      },
+      {
+        "title": "Reducing Search Regions for Fast Detection of Exact Point-to-Point Geodesic Paths on Meshes",
+        "url": "https://doi.org/10.1109/TVCG.2024.3466242",
+        "year": 2024,
+        "outcome": "no-evidence",
+        "note": "IEEE 正式页记载 2024-09-23 首发、2025 年卷期，两版归并；作者 Shuai Ma、Wencheng Wang、Fei Hou。以简化网格近似测地线确定原网格搜索区域，和点云重建工作分列。公开摘要及引言未见目标企业证据；后续全文需登录，未将未读致谢认作无资助。"
+      },
+      {
+        "title": "Learning Implicit Fields for Point Cloud Filtering",
+        "url": "https://doi.org/10.1109/TVCG.2024.3450699",
+        "year": 2024,
+        "outcome": "no-evidence",
+        "note": "IEEE 正式页记载 2024-08-27 首发、2025 年卷期，同一作品；作者 Jinxi Wang、Xuequan Lu、Meili Wang、Fei Hou、Ying He。以七维隐式场分别预测运动方向和距离进行点云过滤。已读原始摘要、作者及日期，未读完整致谢；公开材料未见范围内企业参与。"
+      },
+      {
+        "title": "Fluid Inverse Volumetric Modeling and Applications From Surface Motion",
+        "url": "https://doi.org/10.1109/TVCG.2024.3370551",
+        "year": 2024,
+        "outcome": "no-evidence",
+        "note": "IEEE 正式页记载 2024-02-28 首发、2025 年卷期，同篇归并；作者 Xueguang Xie、Yang Gao、Fei Hou、Tianwei Cheng、Aimin Hao、Hong Qin。由自由表面运动推断三维体积速度和物理参数；区别 Dynamic Ocean 的可微渲染参数反演。此次已读摘要和署名、未读全文致谢，未见可确认范围内企业参与的公开证据。"
+      },
+      {
+        "title": "Distinguishing Structures from Textures by Patch-based Contrasts around Pixels for High-quality and Efficient Texture Filtering",
+        "url": "https://doi.org/10.1111/cgf.15212",
+        "year": 2024,
+        "outcome": "no-evidence",
+        "note": "Wiley 正式页记载 2024-11-04 首发、卷期标 October 2024，按上线年归档。作者 Shengchun Wang、Panpan Xu、Fei Hou、Wencheng Wang、Chong Zhao。通过邻域补丁的外观对比识别结构边缘并实时滤纹理；官方摘要给出代码 hefengxiyulu/MLPC。全文与完整致谢未读，已读公开材料未见目标企业实研证据。"
+      },
+      {
+        "title": "FFT-based Efficient Poisson Solver in Nonrectangular Domain",
+        "url": "https://doi.org/10.1002/cav.2185",
+        "year": 2023,
+        "outcome": "no-evidence",
+        "note": "Wiley 正式页记载 2023-05-16 首发，作者 Yunong Wang、Fei Hou、Wencheng Wang；将非矩形域泊松问题扩展至矩形，再结合代数多网格用 FFT 加速。页面提示有勘误，不另算新论文；公开摘要和数据声明可读，未读完整致谢，未见目标企业项目证据。"
       }
     ],
-    "note": "第三批用软件所发布的书目脚本、ORCID 和 DBLP 2026-11-01 全量身份精确检索交叉对账。首稿、正式卷版和内容相同的早期版本归为一篇。范围内仍有未逐篇判断的文章；留作梳理中。"
+    "note": "2026-11-28 通过不获焦点的 Chrome 窗口复核软件所中英文书目，以及 Wiley/IEEE 原始出版页；第一批新增六项，全文访问不足单独说明，尚未标完整。"
   }
 };
