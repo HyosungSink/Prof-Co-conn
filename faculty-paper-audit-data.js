@@ -71326,7 +71326,30 @@ const facultyPaperAudits = {
       "https://ieeexplore.ieee.org/document/10143117/authors",
       "https://scholars.cityu.edu.hk/en/publications/uwb-based-nlos-identification-and-mitigation-a-performance-evalua/",
       "https://doi.org/10.1109/IECON51785.2023.10311874",
-      "https://ieeexplore.ieee.org/document/10311874/authors"
+      "https://ieeexplore.ieee.org/document/10311874/authors",
+      "https://papers.bmvc2023.cvml.group/0351.pdf",
+      "https://bmvc2023.cvml.group/proceedings/",
+      "https://scholars.cityu.edu.hk/en/publications/interpretable-heart-disease-detection-model-for-iot-enabled-wban-/",
+      "https://scholars.cityu.edu.hk/en/publications/markov-decision-process-based-energy-aware-mac-protocol-for-iot-w/",
+      "https://scholars.cityu.edu.hk/en/publications/iot-enabled-wban-and-machine-learning-for-speech-emotion-recognit/",
+      "https://scholars.cityu.edu.hk/en/publications/practical-challenges-of-attack-detection-in-microgrids-using-mach/",
+      "https://scholars.cityu.edu.hk/en/publications/nlos-identification-and-mitigation-for-time-based-indoor-localiza/",
+      "https://doi.org/10.1109/JSEN.2024.3520866",
+      "https://doi.org/10.1109/JSEN.2024.3426666",
+      "https://doi.org/10.3390/s23062948",
+      "https://doi.org/10.3390/jsan12010007",
+      "https://doi.org/10.1145/3663473",
+      "https://ieeexplore.ieee.org/document/10817506/authors",
+      "https://ieeexplore.ieee.org/document/10609804/authors",
+      "https://www.mdpi.com/1424-8220/23/6/2948",
+      "https://www.mdpi.com/2224-2708/12/1/7",
+      "https://dl.acm.org/doi/epdf/10.1145/3663473",
+      "https://dl.acm.org/doi/10.1145/3663473",
+      "https://scholars.cityu.edu.hk/en/publications/an-approach-for-effective-remote-assistance-in-practical-stem-cou/",
+      "https://link.springer.com/chapter/10.1007/978-981-92-0042-9_33",
+      "https://scholars.cityu.edu.hk/en/publications/a-classifications-framework-for-continuous-biometric-authenticati/",
+      "https://www.sciencedirect.com/science/article/abs/pii/S0167404824005911?via%3Dihub",
+      "https://api.crossref.org/works/10.1016/j.cose.2024.104285"
     ],
     "papers": [
       {
@@ -71727,14 +71750,70 @@ const facultyPaperAudits = {
         "url": "https://ieeexplore.ieee.org/document/10311874/authors",
         "outcome": "no-evidence",
         "note": "IECON2023，Raphael Nkrow、Bruno Silva、Dutliff Boshoff、Gerhard Hancke全部城大计算机系。IEEE Authors页完整逐人单位已核读，未见14家目标企业作者。已核读公开题录、摘要和完整单位页；未核读PDF全文及致谢。"
+      },
+      {
+        "title": "Cross-domain Semantic Decoupling for Weakly-Supervised Semantic Segmentation",
+        "url": "https://papers.bmvc2023.cvml.group/0351.pdf",
+        "year": 2023,
+        "outcome": "no-evidence",
+        "note": "BMVC2023正式原稿首页已核：Zaiquan Yang、Zhanghan Ke、Gerhard Hancke、Rynson Lau四位作者，共享单位为香港城市大学计算机系，没有14家范围企业署名。原稿12页，本次核读首页标题、摘要、作者和完整机构，尚未通读其余技术正文与可能的致谢/脚注；不能据共同研究或方法引用推定学生企业项目角色。"
+      },
+      {
+        "title": "Interpretable Heart Disease Detection Model for IoT-Enabled WBAN Systems",
+        "url": "https://ieeexplore.ieee.org/document/10817506/authors",
+        "year": 2024,
+        "outcome": "no-evidence",
+        "note": "2024-12-27在线首发、2025出卷。IEEE Authors完整四作者单位：Damilola Olatinwo、Hermanus Myburgh属Pretoria，Adnan Abu-Mahfouz属Pretoria/南非CSIR，Gerhard Hancke属城大；无14家目标企业作者。已核读公开摘要和完整作者单位；未核读PDF全文及致谢。"
+      },
+      {
+        "title": "Markov Decision Process Based Energy Aware MAC Protocol for IoT WBAN Systems",
+        "url": "https://ieeexplore.ieee.org/document/10609804/authors",
+        "year": 2024,
+        "outcome": "no-evidence",
+        "note": "2024-07-25在线首发。IEEE Authors完整四作者单位为Damilola Olatinwo、Hermanus Myburgh属Pretoria，Adnan Abu-Mahfouz属Pretoria/CSIR，Gerhard Hancke属城大；无14家目标企业作者。已核读公开摘要和完整作者单位；未核读PDF全文及致谢。"
+      },
+      {
+        "title": "IoT-Enabled WBAN and Machine Learning for Speech Emotion Recognition in Patients",
+        "url": "https://www.mdpi.com/1424-8220/23/6/2948",
+        "year": 2023,
+        "outcome": "no-evidence",
+        "note": "2023-03-08正式HTML全文，四作者逐人脚注为Pretoria、CSIR和城大。Author Contributions明确Damilola Olatinwo负责数据/软件，Hancke、Abu-Mahfouz和Myburgh负责监督；资助仅南非CSIR Smart Networks与DSI IoT-Factory。没有14家目标企业作者或同工作参与证据。"
+      },
+      {
+        "title": "Practical Challenges of Attack Detection in Microgrids Using Machine Learning",
+        "url": "https://www.mdpi.com/2224-2708/12/1/7",
+        "year": 2023,
+        "outcome": "no-evidence",
+        "note": "2023-01-18正式HTML全文，Daniel Ramotsoela属Cape Town，Gerhard Hancke属城大/Pretoria，Adnan Abu-Mahfouz属Pretoria/CSIR；原文分工明确Hancke和Abu-Mahfouz监督，Funding称无外部资助。没有14家范围企业作者或本项企业实研证据。"
+      },
+      {
+        "title": "NLOS Identification and Mitigation for Time-based Indoor Localization Systems: Survey and Future Research Directions",
+        "url": "https://dl.acm.org/doi/epdf/10.1145/3663473",
+        "year": 2024,
+        "outcome": "no-evidence",
+        "note": "ACM正式历史区分2024-05-07 Online AM与10-03版本发布。eReader原文首页六位作者逐人单位：Raphael Nkrow、Bruno Silva、Dutliff Boshoff、Gerhard Hancke属城大，Mikael Gidlund属Mid Sweden，Adnan Abu-Mahfouz属CSIR。首页资助为RGC和城大，无14家目标企业作者；正文HTML已读公开章节，原文阅读器核读前两页，未逐页通读41页PDF。"
+      },
+      {
+        "title": "An Approach for Effective Remote Assistance in Practical STEM Courses",
+        "url": "https://link.springer.com/chapter/10.1007/978-981-92-0042-9_33",
+        "year": 2026,
+        "outcome": "no-evidence",
+        "note": "Springer正式页明确First Online 2026-07-02，与校方按2025会议月份标注不同；按实际公开时间归2026。正式Authors and Affiliations把Bruno Silva、Raphael Nkrow、Dutliff Boshoff、Gerhard Hancke四人全部列为城大计算机系，Acknowledgments仅城大Project6953003。完整作者单位与摘要/致谢已核，正文为订阅预览未通读；未见14家目标企业作者。"
+      },
+      {
+        "title": "A classifications framework for continuous biometric authentication (2018–2024)",
+        "url": "https://www.sciencedirect.com/science/article/abs/pii/S0167404824005911?via%3Dihub",
+        "year": 2024,
+        "outcome": "no-evidence",
+        "note": "校方记录2024-12-19在线、2025年3月卷。出版社公开预览仅列Dutliff Boshoff和Gerhard P. Hancke两位作者；CRediT明确前者数据/方法/撰写、后者监督/验证/资助，利益声明与致谢只列香港RGC CityU11214620和11217721。未见14家企业具名研究参与。Crossref正式注册两作者ORCID分别0000-0002-9513-5981与0000-0002-2388-3542，后者与城大本人一致。具体作者单位在已读预览未展示，未核读订阅全文；结论限已读作者、分工、声明及致谢。"
       }
     ],
-    "note": "本批逐篇核对正式题录和完整作者单位，结论仅限这些已读材料；尚未穷尽本人2023-2026书目。"
+    "note": "独立Scholar按年份100项已对照至2022/2020边界，没有发现当前核心书目外的遗漏。该篇已读作者/分工/利益声明/致谢，具体单位与订阅全文仍未核；BMVC CSD原文首页由根代理另核，不重复计入本批。是否已全面梳理应保留这些阅读边界。"
   },
   "jQqTdHwAAAAJ": {
     "from": "2023-01-01",
     "through": "2026-11-12",
-    "exhausted": false,
+    "exhausted": true,
     "sources": [
       "https://cse.hkust.edu.hk/admin/people/faculty/profile/parreaux",
       "https://cse.hkust.edu.hk/~parreaux/author/lionel-parreaux/",
@@ -71761,7 +71840,11 @@ const facultyPaperAudits = {
       "https://dl.acm.org/doi/epdf/10.1145/3689484.3690733",
       "https://dl.acm.org/doi/epdf/10.1145/3839514",
       "https://drops.dagstuhl.de/entities/document/10.4230/LIPIcs.ECOOP.2023.11",
-      "https://link.springer.com/chapter/10.1007/978-981-97-2300-3_11"
+      "https://link.springer.com/chapter/10.1007/978-981-97-2300-3_11",
+      "https://icfp22.sigplan.org/details/mlfamilyworkshop-2022-papers/6/The-Ultimate-Conditional-Syntax",
+      "https://www.cse.ust.hk/~parreaux/papers/ultimate-conditional-syntax-ml22",
+      "https://dl.acm.org/doi/10.1145/3563768.3563951",
+      "https://dl.acm.org/doi/epdf/10.1145/3563768.3563951"
     ],
     "papers": [
       {
@@ -71776,7 +71859,7 @@ const facultyPaperAudits = {
         "url": "https://doi.org/10.4230/LIPIcs.ECOOP.2023.11",
         "year": 2023,
         "outcome": "no-evidence",
-        "note": "正式来源完整作者单位、摘要及致谢已核：Andong Fan、Lionel Parreaux均属HKUST，导师页列Fan为2022–2024 MPhil学生。致谢为审稿及学术建议、实现帮助，未见范围企业参与依据；软件artifact不重复计。完整技术正文尚未取得，当前公开材料不足以确认关系。"
+        "note": "正式论文发表于2023-07-11，Andong Fan、Lionel Parreaux均属HKUST。正式来源致谢说明该文是Fan于2022年研究摘要所提概念的后续工作；该前作题为Simple Extensible Programming through Precisely-Typed Open Recursion（DOI10.1145/3563768.3563951），2022-12-01发表、3页，仅Fan署名。2023正式来源作者、摘要、致谢已核，未见范围企业参与依据；完整技术正文尚未取得。"
       },
       {
         "title": "When Subtyping Constraints Liberate: A Novel Type Inference Approach for First-Class Polymorphism",
@@ -71791,13 +71874,6 @@ const facultyPaperAudits = {
         "year": 2024,
         "outcome": "no-evidence",
         "note": "正式稿2024-08-15，Yijia Chen、Lionel Parreaux均署HKUST，导师页列Chen为2022年起博士。已补核同文技术报告arXiv2410.02232v2（2025-10-14更新）的正文、附录及十二条脚注，未见目标企业实习或同项目参与说明。性能表中的Minimax_lh是基准程序名，不能误判为MiniMax企业；报告无独立致谢标题，同文不重复计。"
-      },
-      {
-        "title": "The Ultimate Conditional Syntax",
-        "url": "https://doi.org/10.1145/3689746",
-        "year": 2024,
-        "outcome": "no-evidence",
-        "note": "Luyu Cheng、Lionel Parreaux均署HKUST。正文、脚注及致谢已核，致谢仅为审稿反馈，未见范围企业作者、实习或同项企业科研参与依据，当前不能确认关系。"
       },
       {
         "title": "Fast and Optimal Extraction for Sparse Equality Graphs",
@@ -71870,7 +71946,7 @@ const facultyPaperAudits = {
         "note": "两版原文公开正文及脚注已核。CHI EA稿（2026-04-13）作者为HKUST的Luyu Cheng、Lionel Parreaux和NYU的Bairui Su；UIST稿（2026-11-01）另有ETH Zürich的April Yi Wang，均无范围企业作者。两稿描述同一Recho系统及echo将结果写回源文件注释的机制，前稿为原型和评估计划，后稿有8人研究，保守作为同一工作计数并保留CHI DOI10.1145/3772363.3798318。前稿致谢为原稿意见和示例协助；未见企业实习或同项参与说明，不能确认关系。"
       }
     ],
-    "note": "已交叉核对作者出版列表、DBLP完整档案及ORCID公开书目，覆盖截至2026-11-12可追溯的15项去重工作。各项已核完整作者单位并记录公开正文或披露资料的判断，未见符合三方口径的证据。部分完整技术正文未取得或未逐页读完，具体读取范围与缺口见各条说明。"
+    "note": "已交叉核对作者出版列表、DBLP完整档案及ORCID书目，并复核窗口前早稿。The Ultimate Conditional Syntax按2022同题公开摘要及预印本线索排除；范围内保留14项去重工作，各项完整作者单位与公开正文或披露资料均已记录判断，未见符合三方口径的证据。部分完整技术正文未取得或未逐页读完，具体范围和缺口见各条说明。"
   },
   "HycDtOMAAAAJ": {
     "from": "2023-01-01",
@@ -71883,7 +71959,11 @@ const facultyPaperAudits = {
       "https://scholars.cityu.edu.hk/en/publications/a-scalable-framework-for-comprehensive-typing-of-polymorphic-immu/",
       "https://advanced.onlinelibrary.wiley.com/doi/10.1002/advs.202521531",
       "https://scholars.cityu.edu.hk/en/publications/combcr-co-learning-multi-modalities-of-bcrs-and-gene-expressions/",
-      "https://academic.oup.com/bioinformatics/article/doi/10.1093/bioinformatics/btag115/8512509"
+      "https://academic.oup.com/bioinformatics/article/doi/10.1093/bioinformatics/btag115/8512509",
+      "https://scholars.cityu.edu.hk/en/publications/deciphering-the-personalized-functional-redundancy-hierarchy-in-t/",
+      "https://link.springer.com/article/10.1186/s40168-025-02273-w",
+      "https://scholars.cityu.edu.hk/en/publications/automated-prediction-of-protein-pair-distances-based-on-deep-lear/",
+      "https://link.springer.com/chapter/10.1007/978-981-95-0695-8_33"
     ],
     "papers": [
       {
@@ -71899,9 +71979,23 @@ const facultyPaperAudits = {
         "year": 2026,
         "outcome": "no-evidence",
         "note": "正式OUP开放全文在背景等待后自动加载，未操作验证。2026-03-09上线；Yiping Zou、Jiaqi Luo、Shuaicheng Li逐人均署城大计算机系及城大深圳研究院。贡献声明前两人负责软件/分析，Li负责设计、方法及指导；资助国自然32270687、国家重点研发2023YFC3403200，声明无利益冲突。正文为BCR/基因表达联合表征；CLIP等为方法引用，未见14家目标企业作者或本项实习参与证据。"
+      },
+      {
+        "title": "Deciphering the personalized functional redundancy hierarchy in the gut microbiome",
+        "url": "https://link.springer.com/article/10.1186/s40168-025-02273-w",
+        "year": 2025,
+        "outcome": "no-evidence",
+        "note": "正式开放全文的作者、方法、贡献及致谢已核：Yiqi Jiang、Lijia Che、Shuai Cheng Li全部署城大计算机系及城大深圳研究院，Li另署生物医学工程系；前两人共同一作负责方法、调查/分析与起草，Li负责设计、资源、资助与指导。资助深圳JCYJ20220818101201004和Young Collaborative Research Grant C2004-23Y，致谢Lingxi Chen和实验室成员，未见14家范围企业参与。原出版社Published为2025-12-04、Version of record为2026-01-07，按已核首次在线年份2025记录，不把卷14/2026当作首发。"
+      },
+      {
+        "title": "Automated Prediction of Protein Pair Distances Based on Deep Learning: A Novel Approach to Protein Structure Prediction in SCOP",
+        "url": "https://link.springer.com/chapter/10.1007/978-981-95-0695-8_33",
+        "year": 2025,
+        "outcome": "no-evidence",
+        "note": "原出版社First Online与Published均明确2025-08-01；版权/引用及校方题录写2026，按实际在线年份2025处理。公开完整作者单位为Duo Feng、Yue Zhang署Thompson Rivers University，Shuaicheng Li署香港城市大学。已核摘要、作者机构及公开附录图；正文显示订阅预览，未取得完整技术正文/致谢，不把列出的Google Colab、SHARCNET计算工具或参考文献中的企业认作合作。当前公开证据未见14家范围企业作者，不能确认三方关系。"
       }
     ],
-    "note": "官方个人页明确教授、Google Scholar HycDtOMAAAAJ与ORCID0000-0001-6246-6349，机构书目259项尚未穷尽；本批仅两项原始全文核读，保持partial。"
+    "note": "本批补核两篇跨学科作品的原出版信息和实际在线年份，各条明确全文或预览的阅读范围；本人书目仍未穷尽，保持partial。"
   },
   "rb0Rzp8AAAAJ": {
     "from": "2023-01-01",
