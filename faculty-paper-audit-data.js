@@ -71982,7 +71982,9 @@ const facultyPaperAudits = {
       "https://doi.org/10.1093/nar/gkaf1234",
       "https://doi.org/10.1038/s41467-026-74718-1",
       "https://www.nature.com/articles/s41467-026-75286-0",
-      "https://doi.org/10.1186/s40168-026-02467-w"
+      "https://doi.org/10.1186/s40168-026-02467-w",
+      "https://doi.org/10.1186/s12967-026-07982-w",
+      "https://scholars.cityu.edu.hk/en/publications/integrated-cross-sectional-study-and-functional-validation-indica/"
     ],
     "papers": [
       {
@@ -72068,6 +72070,13 @@ const facultyPaperAudits = {
         "year": 2026,
         "outcome": "no-evidence",
         "note": "正式Published2026-07-18，10月13日为Version of Record，均在截止期内。完整5位作者为城大及深圳研究院、港中大医学单位与河南平舆疾控中心。分工列李帅成和Xianglilan Zhang提出/监督研究，Kaiqi Li开发评估模型及写作，Xin Peng和Xiuwei Qian设计实验和处理数据；没有目标企业具名作者或同项企业职责。致谢仅Boya Ji构建数据集，资助为深圳、港中大、香港RGC及C2004-23Y。已核摘要、完整作者/分工/资助/利益声明，全部技术正文和补充材料尚未逐段通读。"
+      },
+      {
+        "title": "Integrated cross-sectional study and functional validation indicate the association of lactobacillus crispatus-derived D-lactic acid with cervical gene expression and precancerous cervical lesions",
+        "url": "https://doi.org/10.1186/s12967-026-07982-w",
+        "year": 2026,
+        "outcome": "no-evidence",
+        "note": "正式Published2026-03-09，4月15日为Version of Record；目录按2026年12月卷期陈列不代表12月才公开。完整10人单位均为北大深圳医院/PKU-HKUST医学中心/深圳妇科疾病实验室、城大与McGill大学。Contributions列李帅成等指导数据分析及解释，其他作者负责设计、招募、实验和写作；没有14家目标企业具名作者或学生企业科研职责。资助仅国家研发、深圳科技及医学平台，利益声明无冲突。已核公开摘要、完整作者单位、分工及资助，全部技术正文和补充材料尚未逐段通读。"
       }
     ],
     "note": "已逐篇核对部分正式出版物的作者单位、资助和分工，当前书目、最早版本及剩余论文尚待独立对照，继续梳理。"
@@ -72481,7 +72490,15 @@ const facultyPaperAudits = {
       "https://doi.org/10.1007/978-3-031-91098-2_11",
       "https://doi.org/10.1145/3658644.3690264",
       "https://doi.org/10.1007/978-3-031-58751-1_8",
-      "https://doi.org/10.4230/LIPIcs.ITCS.2024.103"
+      "https://doi.org/10.4230/LIPIcs.ITCS.2024.103",
+      "https://orcid.org/0000-0001-6034-9245",
+      "https://doi.org/10.1109/SP54263.2024.00055",
+      "https://blockchain.ubc.ca/publications/mercury-fast-transaction-broadcast-high-performance-blockchain-systems",
+      "https://asiacrypt.iacr.org/2026/program.php",
+      "https://p-b-p-b.github.io/",
+      "https://eprint.iacr.org/2026/1717",
+      "https://eprint.iacr.org/2023/452",
+      "https://doi.org/10.1109/INFOCOM53939.2023.10228972"
     ],
     "papers": [
       {
@@ -72588,9 +72605,30 @@ const facultyPaperAudits = {
         "year": 2023,
         "outcome": "no-evidence",
         "note": "IACR2023/842稿与ITCS2024正式版合并为1项。已核IACR摘要/完整作者单位/历史及DROPS正式摘要、作者详情、Funding。Zhou与Shi署CMU，Zhao与Chan署香港大学，均非范围企业作者；资助为ONR、Cisco、NSF、Packard、DARPA及香港RGC，无具名范围企业人员。公开入口仅PDF，未读取完整技术正文及其额外脚注。"
+      },
+      {
+        "title": "Verifiable Compression of Images",
+        "url": "https://eprint.iacr.org/2026/1717",
+        "year": 2026,
+        "outcome": "no-evidence",
+        "note": "虽个人书目列IEEE S&P2027，IACR已于2026-08-18批准该公开报告，按2026年工作计1条。已读摘要、完整作者单位和联系信息：Yue Zhang、Benedikt Bünz署NYU，Mingxun Zhou署港科大，无范围企业作者。Yue Zhang的NYU署名不能仅凭同名当作周铭洵当前港科大博士生；PDF正文、致谢及额外脚注尚未读取。"
+      },
+      {
+        "title": "Piano: Extremely Simple, Single-Server PIR with Sublinear Server Computation",
+        "url": "https://eprint.iacr.org/2023/452",
+        "year": 2023,
+        "outcome": "no-evidence",
+        "note": "IACR2023/452报告与IEEE S&P2024正式版合并为1项；已读IACR摘要、完整作者单位及历史，四名作者全部署CMU，无范围企业作者。IEEE正式摘要核对同题同作者并列2024-09-05上线；未把当前港科大任职倒推为写作时身份。完整技术正文、致谢尚未读取。"
+      },
+      {
+        "title": "Mercury: Fast Transaction Broadcast in High Performance Blockchain Systems",
+        "url": "https://doi.org/10.1109/INFOCOM53939.2023.10228972",
+        "year": 2023,
+        "outcome": "no-evidence",
+        "note": "已核IEEE摘要及完整八名作者的单位，UBC独立正式书目列2023-05-18发表。Zhou署CMU，其他作者署清华、Toronto、UBC、上海树图区块链研究院及IMO Ventures；Conflux/树图和IMO Ventures均不属于本库14家企业，不能计范围关系。未检得更早公开稿；IEEE完整技术正文需登录，致谢及具体学生身份未读取。"
       }
     ],
-    "note": "继续核查5项，官方书目与独立DBLP中同稿/正式版已按工作去重。尚有Piano、Mercury及名义2027工作的日期/版本缺口，保持梳理中；各项明确正文读取范围。"
+    "note": "官方个人书目25项已与DBLP的23个去重工作及ORCID已公开2项交叉，已有18项核查记录、6项早于2023年范围；PRIMUS虽获Asiacrypt2026接收且官方摘要可读，但尚缺2026-11-12之前已公开的时间凭据及论文原文，不自动合并为另一篇同作者PIR工作，保持梳理中。"
   },
   "Q9AV25UAAAAJ": {
     "from": "2023-01-01",
@@ -72631,7 +72669,14 @@ const facultyPaperAudits = {
       "https://ieeexplore.ieee.org/document/11126981/authors",
       "https://ieeexplore.ieee.org/document/11148834/authors",
       "https://arxiv.org/abs/2412.09058v1",
-      "https://arxiv.org/abs/2412.09058"
+      "https://arxiv.org/abs/2412.09058",
+      "https://ieeexplore.ieee.org/document/11072361/authors",
+      "https://ieeexplore.ieee.org/document/10681641/authors",
+      "https://ieeexplore.ieee.org/document/11077767/authors",
+      "https://ieeexplore.ieee.org/document/11044560/authors",
+      "https://scholars.cityu.edu.hk/en/publications/poster-powering-iot-sensor-nodes-with-weak-light-sources/",
+      "https://doi.org/10.1109/INFOCOMWKSHPS65812.2025.11152987",
+      "https://dl.acm.org/doi/10.1145/3680207.3765675"
     ],
     "papers": [
       {
@@ -72716,7 +72761,7 @@ const facultyPaperAudits = {
         "url": "https://ieeexplore.ieee.org/document/11087622/authors",
         "year": 2025,
         "outcome": "no-evidence",
-        "note": "卷期2026年1月，首次在线2025-07-21。已核摘要、机构页资助及正式逐人单位：Xiaosi Liu为深圳大学；Xiaowen Xu、Zhidan Liu、Kaishun Wu为香港科技大学（广州）；Zhenjiang Li为香港城市大学。未列目标企业作者；NSFC、RGC及地方基金不能推成校企关系。原稿全文未通读。"
+        "note": "首次在线2025-07-21，2026年1月为卷期。已核正式完整作者单位：Xiaosi Liu为深圳大学；Xiaowen Xu、Zhidan Liu、Kaishun Wu为港科大（广州）；Zhenjiang Li为城大，未列目标企业。NSFC、RGC及地方基金不能推成校企关系。补核2025-11-21的Poster: Diffusion-Driven Spatio-Temporal Modeling of Cellular Traffic Generation，系统名STOUTER、作者组同一（前两位次序互换），参考文献明确引用2025年同名TMC工作。海报逐人单位为港科大（广州）/深圳大学/香港城市大学，未列目标企业；合入STOUTER项目来源，不重复计算关系。海报原稿正文未通读。 正式技术正文亦未通读。"
       },
       {
         "title": "Towards Accurate Training Time Estimation for on-Device Heterogeneous Federated Learning",
@@ -72738,8 +72783,36 @@ const facultyPaperAudits = {
         "year": 2024,
         "outcome": "no-evidence",
         "note": "EmbedGenius预印本于2024-12-12公开；AutoEmbed正式版于2026-05-10公开。直接对照作者顺序、摘要方法、评测规模及全部关键指标一致，按同一工作保留一条。正式版单位均为香港城市大学或山东大学，公开正文及致谢未见目标企业参与证据。"
+      },
+      {
+        "title": "Enabling Effective OOD Detection Via Plug-and-Play Network for Mobile Visual Applications",
+        "url": "https://ieeexplore.ieee.org/document/11072361/authors",
+        "year": 2025,
+        "outcome": "no-evidence",
+        "note": "首次在线2025-07-07，卷期2025年11月。已核摘要、机构页资助及完整逐人单位：Zixiao Wang、Qi Dong、Tianzhang Xing、Xiaojiang Chen为西北大学（后两另署陕西省相关重点实验室）；Zhidan Liu为香港科技大学（广州），Zhenjiang Li为香港城市大学。资助为NSFC、广东重点实验室和香港RGC；未列目标企业作者。原稿全文、致谢未通读。"
+      },
+      {
+        "title": "Few-Shot Adaptation to Unseen Conditions for Wireless-Based Human Activity Recognition Without Fine-Tuning",
+        "url": "https://ieeexplore.ieee.org/document/10681641/authors",
+        "year": 2024,
+        "outcome": "no-evidence",
+        "note": "首次在线2024-09-17，卷期2025年2月。已核摘要及逐人单位：Xiaotong Zhang为南科大/香港城市大学；Qingqiao Hu为Stony Brook/南科大；Zhen Xiao为香港城市大学；Tao Sun为南科大；Jiaxi Zhang为港科大/南科大；Jin Zhang为南科大/鹏城实验室；Zhenjiang Li为香港城市大学。未列目标企业作者，不将Zhen Xiao之后华为任职迁入本篇。原稿全文、致谢未通读。"
+      },
+      {
+        "title": "FreAuth+: A Robust Frequency Feature-Based Device Authentication Mechanism for Magnetic Wireless Power Transfer System",
+        "url": "https://ieeexplore.ieee.org/document/11077767/authors",
+        "year": 2025,
+        "outcome": "no-evidence",
+        "note": "首次在线2025-07-10。已核摘要、引言、逐人单位与作者传记：Shenyao Jiang署中科大及香港城市大学；Hao Zhou、Wangqiu Zhou、Xinyu Wang署中科大；Zhenjiang Li署香港城市大学；Yusheng Ji署日本国立情报学研究所。Shenyao传记明确2024年中科大硕士后在城大攻读博士；本篇未列目标企业作者。机构页资助为广东研发、NSFC和香港RGC，致谢中科大硬件服务。正文其余部分未通读。"
+      },
+      {
+        "title": "Using Weak Light Sources to Power Sensor Nodes for Sustainable IoT",
+        "url": "https://ieeexplore.ieee.org/document/11044560/authors",
+        "year": 2025,
+        "outcome": "no-evidence",
+        "note": "INFOCOM2025论文。已核摘要、逐人作者单位及机构页资助：Mingzhe Li、Zhen Xiao、Zhenjiang Li为香港城市大学；Cui Zhao为西安交通大学；未列目标企业。机构页列国家重点研发、NSFC及香港RGC。两页同作者Poster: Powering IoT Sensor Nodes with Weak Light Sources明确介绍近期WISE工作，机构资助段称与近期工作相关，作为同项目海报来源保留，不重复计算关系。原稿正文、致谢未通读。"
       }
     ],
-    "note": "第三批五篇；两个卷期2026期刊稿按首次在线改记2025。版本疑点明示，不以相似主题强行归并。"
+    "note": "第四批四项独立工作；弱光供电海报合入同项目，不单独新增。"
   }
 };
