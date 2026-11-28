@@ -71266,7 +71266,22 @@ const facultyPaperAudits = {
       "https://ieeexplore.ieee.org/document/10540045/authors",
       "https://scholars.cityu.edu.hk/en/publications/physical-layer-key-sharing-for-an-off-the-shelf-uwb-module/",
       "https://doi.org/10.1109/ICIT58233.2024.10541009",
-      "https://ieeexplore.ieee.org/document/10541009/authors"
+      "https://ieeexplore.ieee.org/document/10541009/authors",
+      "https://scholars.cityu.edu.hk/en/publications/adaptive-interference-avoidance-and-mode-selection-scheme-for-d2d/",
+      "https://doi.org/10.1109/TII.2023.3288220",
+      "https://ieeexplore.ieee.org/document/10175632/authors",
+      "https://scholars.cityu.edu.hk/en/publications/a-scheme-for-distributed-vehicle-authentication-and-revocation-in/",
+      "https://doi.org/10.1109/ACCESS.2024.3400530",
+      "https://ieeexplore.ieee.org/document/10529992/authors",
+      "https://scholars.cityu.edu.hk/en/publications/a-survey-on-nb-iot-random-access-approaches-for-uplink-radio-acce/",
+      "https://doi.org/10.1109/ACCESS.2024.3419216",
+      "https://ieeexplore.ieee.org/document/10571960/authors",
+      "https://scholars.cityu.edu.hk/en/publications/a-vision-based-people-identification-system-using-gait-recognitio/",
+      "https://doi.org/10.1109/INDIN58382.2024.10774457",
+      "https://ieeexplore.ieee.org/document/10774457/authors",
+      "https://scholars.cityu.edu.hk/en/publications/building-tof-resiliency-into-uwb-based-secure-distance-bounding-p/",
+      "https://doi.org/10.1109/CNS62487.2024.10735656",
+      "https://ieeexplore.ieee.org/document/10735656/authors"
     ],
     "papers": [
       {
@@ -71527,9 +71542,44 @@ const facultyPaperAudits = {
         "url": "https://ieeexplore.ieee.org/document/10541009/authors",
         "outcome": "no-evidence",
         "note": "ICIT2024，Dutliff Boshoff、Raphael Nkrow、Bruno Silva、Gerhard Hancke四人的IEEE正式Authors公开页完整逐人单位已核读，全部署城大计算机系；没有范围内14家企业作者。无线设备、商用模块和通信标准不是企业参与证明。本批核读摘要/正式元数据和完整作者单位，不声称通读未下载PDF。"
+      },
+      {
+        "title": "Adaptive Interference-Avoidance and Mode Selection Scheme for D2D-Enabled Small Cells in 5G-IIoT Networks",
+        "year": 2023,
+        "url": "https://ieeexplore.ieee.org/document/10175632/authors",
+        "outcome": "no-evidence",
+        "note": "2023-07-07首发、2024出卷，Safiu Gbadamosi属Pretoria，Gerhard Hancke属城大，Adnan Abu-Mahfouz属Pretoria/南非CSIR。本批IEEE Authors完整逐人单位核读，无14家目标企业作者；只据公开正式题录、摘要和完整单位页，不声称通读未下载PDF。"
+      },
+      {
+        "title": "A Scheme for Distributed Vehicle Authentication and Revocation in Decentralized VANETs",
+        "year": 2024,
+        "url": "https://ieeexplore.ieee.org/document/10529992/authors",
+        "outcome": "no-evidence",
+        "note": "2024-05-13首发，Sujash Naskar、Tingting Zhang、Mikael Gidlund属Mid Sweden，Carlo Brunetta署独立研究员Trieste，Gerhard Hancke属城大。Naskar传记提Ericsson Grant但范围外且非同项目在读实研说明。本批IEEE Authors完整逐人单位核读，无14家目标企业作者；只据公开正式题录、摘要和完整单位页，不声称通读未下载PDF。"
+      },
+      {
+        "title": "A Survey on NB-IoT Random Access: Approaches for Uplink Radio Access Network Congestion Management",
+        "year": 2024,
+        "url": "https://ieeexplore.ieee.org/document/10571960/authors",
+        "outcome": "no-evidence",
+        "note": "2024-06-26首发，Loini Iiyambo属Pretoria，Gerhard Hancke双署Pretoria/城大，Adnan Abu-Mahfouz属Pretoria/南非CSIR。本批IEEE Authors完整逐人单位核读，无14家目标企业作者；只据公开正式题录、摘要和完整单位页，不声称通读未下载PDF。"
+      },
+      {
+        "title": "A Vision-Based People Identification System Using Gait Recognition for Industrial Environments",
+        "year": 2024,
+        "url": "https://ieeexplore.ieee.org/document/10774457/authors",
+        "outcome": "no-evidence",
+        "note": "INDIN2024，Jason Peyron与Daniel Ramotsoela属Cape Town大学，Gerhard Hancke属城大。本批IEEE Authors完整逐人单位核读，无14家目标企业作者；只据公开正式题录、摘要和完整单位页，不声称通读未下载PDF。"
+      },
+      {
+        "title": "Building ToF Resiliency Into UWB-Based Secure Distance Bounding Protocols",
+        "year": 2024,
+        "url": "https://ieeexplore.ieee.org/document/10735656/authors",
+        "outcome": "no-evidence",
+        "note": "CNS2024，Raphael Nkrow、Dutliff Boshoff、Bruno Silva和Gerhard Hancke属城大，Zhe Liu属之江实验室和南京航空航天大学。本批IEEE Authors完整逐人单位核读，无14家目标企业作者；只据公开正式题录、摘要和完整单位页，不声称通读未下载PDF。"
       }
     ],
-    "note": "本批5篇均使用真实Chrome自有最小化窗口，所有后测minimized+focused:false，无原生输入、下载或markHandoff，已关闭自有tab。UWB同组连续作品不产生任何新增或重复关系，正式文献分别保留，尚未穷尽书目。"
+    "note": "真实Chrome最小化自有窗口只读，所有测量minimized+focused:false，无原生输入、下载或markHandoff，已关自有tab。本人书目仍有未闭合项目。"
   },
   "jQqTdHwAAAAJ": {
     "from": "2023-01-01",
@@ -71553,7 +71603,8 @@ const facultyPaperAudits = {
       "https://dl.acm.org/doi/epdf/10.1145/3830398.3830662",
       "https://orcid.org/0000-0002-8805-0728",
       "https://arxiv.org/html/2402.12637v1",
-      "https://arxiv.org/html/2410.02232v2"
+      "https://arxiv.org/html/2410.02232v2",
+      "https://dl.acm.org/doi/epdf/10.1145/3839500"
     ],
     "papers": [
       {
@@ -71617,7 +71668,7 @@ const facultyPaperAudits = {
         "url": "https://doi.org/10.1145/3839500",
         "year": 2026,
         "outcome": "no-evidence",
-        "note": "在自己最小化Chrome窗口通过正式ACM出版页核读完整作者单位（DOM Contributors）及出版日期2026-10-01，处于截止日2026-11-12内。Luyu Cheng和Lionel Parreaux为HKUST，Florent Ferrari为ENS de Lyon，Michael D. Adams为NUS；全名单未见14家范围企业署名作者，不能确认范围内教师—学生—企业同文关系。本项核读的是出版页作者/机构与公开书目信息，未声称读过受限全文或未见的实习脚注。"
+        "note": "正式稿2026-10-01，Luyu Cheng和Lionel Parreaux为HKUST，Florent Ferrari为ENS de Lyon，Michael D. Adams为NUS，完整作者机构未见目标企业。已补读官方eReader第1–2页与25–26页：高校作者联系信息明确，首页脚注仅指向扩展版，结论后为数据可用性声明再接参考文献，未列独立致谢或企业实习说明。中间全部技术页尚未逐页阅读，未据此宣称全文逐字核查。"
       },
       {
         "title": "Modular Type Safety for Traits with Extensible Variants and Deep Pattern Matching",
@@ -71742,7 +71793,19 @@ const facultyPaperAudits = {
       "https://github.com/IGLICT/GSHeadRelight/commit/6a95706d686f75874ac3cafb82a187e9ccbd8f6b",
       "https://github.com/IGLICT/GSHeadRelight/commits/main/",
       "https://github.com/IGLICT/GSHeadRelight/issues/1",
-      "https://github.com/IGLICT/GSHeadRelight/issues/2"
+      "https://github.com/IGLICT/GSHeadRelight/issues/2",
+      "https://liufenglin-hub.github.io/",
+      "https://github.com/rabberk",
+      "https://arxiv.org/abs/2602.07498",
+      "https://arxiv.org/html/2602.07498v1",
+      "https://arxiv.org/abs/2508.13797",
+      "https://arxiv.org/html/2508.13797v1",
+      "https://dl.acm.org/doi/fullHtml/10.1145/3588432.3591484",
+      "https://arxiv.org/html/2604.19202v1",
+      "https://github.com/rabberk/glimpse-project",
+      "https://rabberk.github.io/glimpse-project/",
+      "https://arxiv.org/abs/2610.13706",
+      "https://arxiv.org/html/2610.13706v1"
     ],
     "papers": [
       {
@@ -71771,7 +71834,7 @@ const facultyPaperAudits = {
         "url": "https://arxiv.org/html/2503.23284v1",
         "year": 2025,
         "outcome": "lead",
-        "note": "2025-03-30 arXiv2503.23284v1首公开，CVPR2025。已读取原稿公开HTML的作者、核心方法与完整致谢，包括跳层DiT草图控制、跨帧注意力和latentfusion编辑以及完整致谢。原文列计算所/UCAS、港科大及快手，作者Feng-Lin Liu、Hongbo Fu、Xintao Wang、Weicai Ye、Pengfei Wan、Di Zhang、高林；致谢列CCF-快手基金与公共科研项目。HTML未保留全部作者-单位上标映射，未读取PDF；不能仅凭资助或未核上标确认学生/企业参与。项目网站客户端阻止未绕过，本项具体学生、指导及参与方式待进一步具名源核对。"
+        "note": "2025-03-30首稿、CVPR2025；已核原稿HTML方法及完整致谢，作者含Feng-Lin Liu、Hongbo Fu、Xintao Wang、Weicai Ye、Pengfei Wan、Di Zhang、高林，列计算所/UCAS、港科大和快手。补核Feng-Lin Liu本人简历明确2021年9月至今UCAS博士、具名导师Lin Gao，高林中文主页当前博士名单列刘锋林，因此其2025同期学籍/指导已闭合。HTML的全部作者-单位上标映射仍需清晰原稿核读，尚未取得学生参与对应快手项目的具体职责/实习/联培来源；CCF-快手基金及其他合作不能单独补足，保持线索。"
       },
       {
         "title": "Tri-MipRF: Tri-Mip Representation for Efficient Anti-Aliasing Neural Radiance Fields",
@@ -71779,6 +71842,41 @@ const facultyPaperAudits = {
         "year": 2023,
         "outcome": "no-evidence",
         "note": "2023-07-21 arXiv2307.11335v1首公开，ICCV2023。已读原稿公开HTML及作者项目页；三正交mipmap编码和cone-casting实现抗混叠。项目页明确Wenbo Hu、Lin Ma、Bangbang Yang、Xiao Liu、Yuewen Ma为字节PICO，Yuling Wang署清华，高林署计算所；原稿另列Yuling双署PICO/清华。没有可识别的高林UCAS在读学生，也未取得其指导清华Yuling Wang的具名证据，不把此篇企业共作等同于本项目教师-学生-员工三方关系；原稿无研究致谢/实习声明。"
+      },
+      {
+        "title": "IM-Animation: An Implicit Motion Representation for Identity-decoupled Character Animation",
+        "url": "https://arxiv.org/html/2602.07498v1",
+        "year": 2026,
+        "outcome": "lead",
+        "note": "2026-02-07 arXiv2602.07498v1首公开。已核原稿HTML的作者、核心方法、结尾及披露；将逐帧动作压缩为1Dtoken并用masktoken重定向抑制身份泄漏，非CameraSquad多视角方法。徐珠峰、Xuan Gao、Feng-Lin Liu署计算所/UCAS，Haoxian Zhang、Zhixue Fang、Xiaoqiang Liu、Pengfei Wan署快手Kling。高林本人中文页列徐珠峰、刘锋林为在读博士，Feng-Lin Liu本人页明确2021/09至今UCAS博士、导师高林；原稿无同项实习/参与方式说明和研究致谢，不能仅由师生加企业共作直接确证。"
+      },
+      {
+        "title": "Sketch3DVE: Sketch-based 3D-Aware Scene Video Editing",
+        "url": "https://arxiv.org/html/2508.13797v1",
+        "year": 2025,
+        "outcome": "no-evidence",
+        "note": "SIGGRAPH2025工作，arXiv版本2025-08-19上传（不是据此宣称早于正式发表）。已核原文HTML作者、3D编辑方法与完整致谢：Feng-Lin Liu署计算所/UCAS，Shi-Yang Li署计算所，Yan-Pei Cao在本篇署VAST，Hongbo Fu署港科大，高林计算所/UCAS。估计点云/相机，用深度编辑并传播3Dmask以局部编辑视频，区别SketchVideo端到端DiT编辑。VAST不在14企业范围，不能迁移Yan-Pei Cao早年腾讯任职；阿里/快手只为引用模型，致谢仅公共科研项目和算力平台，未见目标企业参与。"
+      },
+      {
+        "title": "NeRF-Texture: Texture Synthesis with Neural Radiance Fields",
+        "url": "https://dl.acm.org/doi/fullHtml/10.1145/3588432.3591484",
+        "year": 2023,
+        "outcome": "lead",
+        "note": "已核SIGGRAPH2023正式HTML作者、方法、完整致谢和页尾脚注，会议为2023-08。原文Yi-Hua Huang署计算所/UCAS，Yan-Pei Cao及Ying Shan具名署腾讯，Yu-Kun Lai署Cardiff，高林通讯；导师中文毕业名录列黄熠华为其硕士毕业生、后赴港大博士，需另补2023同期在读证据与姓名对应。以粗形状/mesostructure解耦及latentpatch匹配合成NeRF纹理，致谢仅科研基金，脚注仅通讯作者，无同项目实习说明。后续TPAMI扩展不在此重复新增为独立作品。"
+      },
+      {
+        "title": "SketchFaceGS: Real-Time Sketch-Driven Face Editing and Generation with Gaussian Splatting",
+        "url": "https://arxiv.org/html/2604.19202v1",
+        "year": 2026,
+        "outcome": "no-evidence",
+        "note": "原稿2604.19202v1标明2026-04-21。已核作者、方法和实际研究致谢（非arXiv页脚基金声明）：Bo Li署山东工商/南昌航空，Jiahao Kang/Yubo Ma/Bin Liu南昌航空，Feng-Lin Liu/高林计算所/UCAS，Fang-Lue Zhang新南威尔士。双Transformer预测UV特征、GAN细化及UVmask融合，实现免优化高斯头实时编辑，原文明确区别SketchFaceNeRF。致谢列国自然、计算所、江西省项目和HNXJ公益基金，无目标企业具名参与；不能迁移刘锋林其他项目快手合著。"
+      },
+      {
+        "title": "GLIMPSE: Global–Local Indexing with Multi-Precision Spectral Encoding for Explorable Video World Models",
+        "url": "https://arxiv.org/html/2610.13706v1",
+        "year": 2026,
+        "outcome": "lead",
+        "note": "2026-10-09 arXiv2610.13706v1首公开，后26日v2仍截止范围内，按同作品只计一次。已核首版作者、核心方法及结尾/披露：徐珠峰、Henglei Lv署计算所/UCAS，Yikang Ding/Xiaoqiang Liu/Guoxin Zhang署Kling AI，另有Cardiff/港科大及高林。高林本人名录已核徐珠峰、吕恒磊为在读博士。STaPE多精度坐标及频谱衰减结合全局/局部记忆，原文引用CameraSquad为前作，属于独立后续研究。无研究致谢/实习脚注；学生本人repo明确仅项目网站/演示而非训练代码，不以网站作者或同署名代替企业项目工作方式证据。"
       }
     ]
   }
