@@ -72225,7 +72225,16 @@ const facultyPaperAudits = {
       "https://link.springer.com/chapter/10.1007/978-981-97-2092-7_11",
       "https://cg.cs.tsinghua.edu.cn/jittor/news/2023-09-16-08-50-00-00-e3sym/",
       "https://github.com/renwuli/je3sym",
-      "https://openaccess.thecvf.com/content/ICCV2023/papers/Li_E3Sym_Leveraging_E3_Invariance_for_Unsupervised_3D_Planar_Reflective_Symmetry_ICCV_2023_paper.pdf"
+      "https://openaccess.thecvf.com/content/ICCV2023/papers/Li_E3Sym_Leveraging_E3_Invariance_for_Unsupervised_3D_Planar_Reflective_Symmetry_ICCV_2023_paper.pdf",
+      "https://papers.miccai.org/miccai-2026/0868-Paper5257.html",
+      "https://papers.miccai.org/miccai-2026/paper/5257_paper.pdf",
+      "https://link.springer.com/chapter/10.1007/978-3-032-38098-2_24",
+      "https://ieeexplore.ieee.org/document/10018173",
+      "https://ieeexplore.ieee.org/document/10018173/authors",
+      "https://ieeexplore.ieee.org/document/10379515/",
+      "https://ieeexplore.ieee.org/document/10379515/authors",
+      "https://ieeexplore.ieee.org/document/11209075",
+      "https://ieeexplore.ieee.org/document/11209075/authors"
     ],
     "papers": [
       {
@@ -72542,6 +72551,41 @@ const facultyPaperAudits = {
         "year": 2023,
         "outcome": "no-evidence",
         "note": "ICCV2023正式原文与团队技术说明、官方代码互证。已核原文首页、消融实验、结论和完整致谢：Ren-Wu Li与高林为计算所/国科大，Ling-Xiao Zhang、Chunpeng Li为计算所，Lai为卡迪夫；方法以E(3)不变点特征和SymGroup聚合无监督检测任意数量对称平面。完整致谢为国家重点研发、北京和国家自然科学基金及中科院青年项目，未见范围内企业具名参与。"
+      },
+      {
+        "title": "ReDIVE: A Two-Stage Hybrid Network for Keratitis Diagnosis via Retinex-based Enhancement and Depth-Informed Vertical Embedding",
+        "url": "https://papers.miccai.org/miccai-2026/0868-Paper5257.html",
+        "year": 2026,
+        "outcome": "no-evidence",
+        "note": "MICCAI2026官方开放论文页列为2026年9月作品；已核正式接受稿首页、序列级诊断框架及结论/完整致谢。计算所/国科大、UNSW与武汉爱尔汉口眼科医院联合署名；Retinex增强、深度信息与Transformer用于角膜炎序列分类。完整致谢为HNXJ慈善基金、湖南自然科学基金、湖南科技创新项目和国家自然科学基金，未见范围内科技企业具名项目角色。原文11页中的中段技术页尚未逐页通读。"
+      },
+      {
+        "title": "DLCE-MIL: Depth-Aware Local Context Enhanced Multiple Instance Learning for Patient-Level IVCM Fungal Keratitis Classification",
+        "url": "https://link.springer.com/chapter/10.1007/978-3-032-38098-2_24",
+        "year": 2026,
+        "outcome": "no-evidence",
+        "note": "MICCAI2026正式首发2026-09-25（引用年份为2027），LNCS16886:250–260。已核正式摘要、全部作者单位与完整致谢；利用DINOv2特征、深度嵌入及局部实例上下文建模处理患者级真菌角膜炎分类。Xiaoyan Men为山东师范，Ling-Xiao Zhang/Jie Zhou/高林/Yiqiang Chen为计算所，高林兼国科大，Fang-Lue Zhang为UNSW，三位临床作者为武汉爱尔汉口眼科医院。资助为HNXJ慈善基金、湖南和国家自然科学基金，未见范围内科技企业具名参与；正式正文为订阅预览，开放接受稿仍待通读。"
+      },
+      {
+        "title": "Keyframe Control of Music-Driven 3D Dance Generation",
+        "url": "https://ieeexplore.ieee.org/document/10018173",
+        "year": 2023,
+        "outcome": "no-evidence",
+        "note": "TVCG首发2023-01-16，2024卷期30(7):3474–3486，DOI10.1109/TVCG.2023.3235538。已核正式摘要/引言预览及全部作者简介；方法以normalizing flows结合音乐、关键姿态和时间嵌入控制舞蹈。Xiao Liu与Yuan Gao明确署名好未来TAL，Xiao Liu曾于2015–2019任职百度仅为往史，不能据此认定本文百度关系；其余作者为计算所/国科大、清华与港城大。Zhipeng Yang简介写已获硕士，Yu-Hui Wen为博士后、Shu-Yu Chen为科研人员，未闭合同期在读企业项目；正文需要登录。"
+      },
+      {
+        "title": "Text2Face: Text-Based Face Generation With Geometry and Appearance Control",
+        "url": "https://ieeexplore.ieee.org/document/10379515/",
+        "year": 2023,
+        "outcome": "no-evidence",
+        "note": "教师官方书目归为CVM2023公开作品；期刊正式首发2024-01-02，30(9):6481–6492，DOI10.1109/TVCG.2023.3349050，同作合并计一次。已核正式摘要、引言、所有作者简介与资助披露；双图网络分别建模局部人脸几何/外观依赖。Zhaoyang Zhang为耶鲁在读博士且2022-06国科大本科毕业，Junliang Chen与Jianjun Zhao为北京电影学院，Hongbo Fu为港城大，Shu-Yu Chen/高林为计算所与国科大。公开资助为国家/北京项目，未见范围内企业具名参与；正文登录，早期会议PDF加载未完成，未声称已通读早期稿。"
+      },
+      {
+        "title": "GauSurfaceAvatar: A Realistic Human Head Model with Variable Texture Based on 2D Gaussians",
+        "url": "https://ieeexplore.ieee.org/document/11209075",
+        "year": 2025,
+        "outcome": "no-evidence",
+        "note": "ICME2025（会议2025-06-30至07-04，IEEE收录2025-10-30），DOI10.1109/ICME59968.2025.11209075。已核正式摘要/引言预览、全部单位和资助披露；以网格驱动2D Gaussian、口部微调场与颜色变化模块生成可变纹理头部模型。作者为青岛大学、计算所、上交大、北师大和清华；公开资助列国家/山东自然科学基金及北京医院，未见范围内企业具名参与。全文与致谢需要登录，仍留原稿补读缺口。"
       }
     ]
   },
@@ -72776,7 +72820,25 @@ const facultyPaperAudits = {
       "https://ieeexplore.ieee.org/document/10682854/authors",
       "https://ieeexplore.ieee.org/document/10328465/authors",
       "https://ieeexplore.ieee.org/document/10621387/authors",
-      "https://doi.org/10.1109/INFOCOM52122.2024.10621387"
+      "https://doi.org/10.1109/INFOCOM52122.2024.10621387",
+      "https://ieeexplore.ieee.org/document/10550162/authors",
+      "https://dl.acm.org/doi/10.1145/3643832.3661878",
+      "https://ieeexplore.ieee.org/document/10577341/authors",
+      "https://ieeexplore.ieee.org/document/10638728/authors",
+      "https://dl.acm.org/doi/10.1145/3641512.3686388",
+      "https://ieeexplore.ieee.org/document/10403957/authors",
+      "https://dl.acm.org/doi/10.1145/3699777",
+      "https://dl.acm.org/doi/10.1145/3594739.3610670",
+      "https://dl.acm.org/doi/10.1145/3587162",
+      "https://scholars.cityu.edu.hk/files/292973282/261102616.pdf",
+      "https://scholars.cityu.edu.hk/en/publications/a-self-enhancement-solution-for-standard-rfids-software-based-cro/",
+      "https://ieeexplore.ieee.org/document/10078009/authors",
+      "https://arxiv.org/abs/2604.15357",
+      "https://arxiv.org/html/2604.15357v1",
+      "https://scholar.google.com/citations?user=Q9AV25UAAAAJ&hl=en&pagesize=100&sortby=pubdate",
+      "https://dl.acm.org/doi/10.1145/3636534.3690705",
+      "https://ieeexplore.ieee.org/document/11152987/authors",
+      "https://dl.acm.org/doi/10.1145/3603165.3607369"
     ],
     "papers": [
       {
@@ -72833,7 +72895,7 @@ const facultyPaperAudits = {
         "url": "https://dl.acm.org/doi/10.1145/3774906.3802753",
         "year": 2026,
         "outcome": "no-evidence",
-        "note": "ACM正式页于2026-05-10公开。已核公开正文、逐人作者单位与致谢：Mingzhe Li、Zhenjiang Li为香港城市大学，Tao Chen在本篇署名为美国得州Plano独立研究员。致谢仅香港RGC GRF CityU11202623，未见目标企业参与证据；不得用Tao Chen其他时期的Samsung工作信息替换本篇单位。"
+        "note": "2026-05-10公开。已读公开HTML摘要、逐人单位、致谢及附脚注，未逐段通读其余正文。Mingzhe Li和Zhenjiang Li为香港城市大学，Tao Chen在本篇署得州Plano独立研究员；致谢仅香港RGC GRF CityU11202623，不把其别时段Samsung经历替换为本篇企业参与。"
       },
       {
         "title": "A Workload-Aware DVFS Robust to Concurrent Tasks for Mobile Devices",
@@ -72847,7 +72909,7 @@ const facultyPaperAudits = {
         "url": "https://dl.acm.org/doi/10.1145/3774906.3802770",
         "year": 2026,
         "outcome": "no-evidence",
-        "note": "ACM于2026-05-10公开。已核公开正文、逐人单位及致谢：Jiani Cao、Kun Wang、Zhenjiang Li为香港城市大学，Yang Liu为佛罗里达州立大学。致谢仅香港RGC GRF CityU11205624和11213622，未见目标企业参与证据。"
+        "note": "2026-05-10公开。已读公开HTML摘要、引言、逐人单位及致谢，未逐段通读全部中间正文。Jiani Cao、Kun Wang、Zhenjiang Li为香港城市大学，Yang Liu为佛罗里达州立大学；致谢仅香港RGC GRF CityU11205624和11213622，未见目标企业参与证据。"
       },
       {
         "title": "NPUGen: NPU as KV Generator for Stable Long-Context Mobile LLM Inference",
@@ -72868,7 +72930,7 @@ const facultyPaperAudits = {
         "url": "https://ieeexplore.ieee.org/document/11126981/authors",
         "year": 2025,
         "outcome": "no-evidence",
-        "note": "卷期2026年1月，首次在线2025-08-15。已核摘要、机构页资助及逐人单位：Kun Wang与Zhenjiang Li为香港城市大学计算机系，Zimu Zhou为该校数据科学系；资助香港RGC GRF。未列目标企业作者。与LATTE2024的正式版本关系尚无已读原稿说明，不仅凭技术相似性认定同稿；原稿全文未通读。"
+        "note": "补充版本依据：教师个人主页LATTE2024条目明确写TMC journal version accepted，与本期刊同三作者及内容对应；此前仅候选的版本关系现有作者一手关联。两版作者单位均为香港城市大学，未列目标企业；未通读两版全部原稿。"
       },
       {
         "title": "Bayesian Optimization for Online Bandit Model Partitioning in Split Federated Learning",
@@ -72882,7 +72944,7 @@ const facultyPaperAudits = {
         "url": "https://dl.acm.org/doi/10.1145/3774906.3800466",
         "year": 2024,
         "outcome": "no-evidence",
-        "note": "EmbedGenius预印本于2024-12-12公开；AutoEmbed正式版于2026-05-10公开。直接对照作者顺序、摘要方法、评测规模及全部关键指标一致，按同一工作保留一条。正式版单位均为香港城市大学或山东大学，公开正文及致谢未见目标企业参与证据。"
+        "note": "EmbedGenius预印本2024-12-12首发，AutoEmbed正式版2026-05-10；直接对照五作者顺序、方法摘要、71模块/4平台/350任务、95.7%/86.5%及提升数均一致，按内容同一性归并。已读正式公开HTML摘要、引言、致谢及逐人单位；未逐段通读所有中间实验。四作者署香港城市大学、Mingda Han署山东大学；致谢国家重点研发、香港RGC、广东自然科学基金和CityU博士后基金，未见目标企业参与证据。"
       },
       {
         "title": "Enabling Effective OOD Detection Via Plug-and-Play Network for Mobile Visual Applications",
@@ -72910,7 +72972,7 @@ const facultyPaperAudits = {
         "url": "https://ieeexplore.ieee.org/document/11044560/authors",
         "year": 2025,
         "outcome": "no-evidence",
-        "note": "INFOCOM2025论文。已核摘要、逐人作者单位及机构页资助：Mingzhe Li、Zhen Xiao、Zhenjiang Li为香港城市大学；Cui Zhao为西安交通大学；未列目标企业。机构页列国家重点研发、NSFC及香港RGC。两页同作者Poster: Powering IoT Sensor Nodes with Weak Light Sources明确介绍近期WISE工作，机构资助段称与近期工作相关，作为同项目海报来源保留，不重复计算关系。原稿正文、致谢未通读。"
+        "note": "额外核了WISE海报独立署名单位：Mingzhe Li、Zhen Xiao、Zhenjiang Li均为香港城市大学，Cui Zhao为西安交通大学；与正篇一致，无目标企业，非从正篇推测。海报Xplore加入2025-09-12、实际会议2025-05-19。作为同项目海报来源保留，不独立加关系。"
       },
       {
         "title": "Enabling Multi-Frequency and Wider-band RFID Sensing using COTS Device",
@@ -72946,9 +73008,86 @@ const facultyPaperAudits = {
         "year": 2023,
         "outcome": "no-evidence",
         "note": "卷期2024年7月，首次在线2023-11-23。已核摘要、机构页资助及作者单位：Xianjing Wu为香港城市大学/同济大学，Zhidan Liu为深圳大学，Zhenjiang Li为香港城市大学，Shengjie Zhao为同济及教育部相关实验室。未列目标企业作者；科研项目资助不能代替企业员工参与证据。原稿全文、致谢未通读。"
+      },
+      {
+        "title": "InaudibleKey2.0: Deep Learning-Empowered Mobile Device Pairing Protocol Based on Inaudible Acoustic Signals",
+        "url": "https://ieeexplore.ieee.org/document/10550162/authors",
+        "year": 2024,
+        "outcome": "no-evidence",
+        "note": "首次在线2024-06-05。已核摘要、机构页资助及逐人单位：Huanqi Yang、Zhenjiang Li、Weitao Xu署香港城市大学及该校深圳研究院；Chengwen Luo为深圳大学；Bo Wei为Newcastle University。未列目标企业作者。资助为NSFC、广东/山东科研基金、香港RGC及城大深圳研究院，不等于企业参与证据。原稿全文、致谢未通读。"
+      },
+      {
+        "title": "Pantheon: Preemptible Multi-DNN Inference on Mobile Edge GPUs",
+        "url": "https://dl.acm.org/doi/10.1145/3643832.3661878",
+        "year": 2024,
+        "outcome": "no-evidence",
+        "note": "ACM于2024-06-04公开。已核摘要及完整逐人单位：Lixiang Han、Zimu Zhou、Zhenjiang Li均为香港城市大学，未列目标企业。Han后续腾讯任职不能迁入本篇。原稿全文、致谢未通读。"
+      },
+      {
+        "title": "Poster Abstract: Enhancing Human Motion Sensing with synthesized Millimeter-Waves",
+        "url": "https://ieeexplore.ieee.org/document/10577341/authors",
+        "year": 2024,
+        "outcome": "no-evidence",
+        "note": "IPSN2024两页SynMotion海报。已核摘要及逐人单位：Xiaotong Zhang为香港城市大学/南科大；Kun Wang、Zhenjiang Li为香港城市大学；Jin Zhang为南科大/鹏城实验室，未列目标企业作者。原稿正文、致谢未通读。"
+      },
+      {
+        "title": "Practical Gaze Tracking on Any Surface with Your Phone",
+        "url": "https://ieeexplore.ieee.org/document/10638728/authors",
+        "year": 2024,
+        "outcome": "no-evidence",
+        "note": "首次在线2024-08-19。已核摘要、机构页资助及逐人单位：Jiani Cao、Jiesong Chen、Chengdong Lin、Kun Wang、Zhenjiang Li为香港城市大学；Yang Liu为剑桥大学。资助仅香港RGC GRF，未列目标企业作者。Lin在别篇的阿里双单位不能迁入本稿；本稿全文、致谢未通读。 同ASGaze系统与2022SenSys来源链；教师个人主页明确2024TMC为其journal version。海报和期刊作者不同均保留。"
+      },
+      {
+        "title": "REHSense: Towards Battery-Free Wireless Sensing via Radio Frequency Energy Harvesting",
+        "url": "https://dl.acm.org/doi/10.1145/3641512.3686388",
+        "year": 2024,
+        "outcome": "no-evidence",
+        "note": "ACM于2024-10-01公开。正式作者顺序为Tao Ni、Zehua Sun、Mingda Han、Yaxiong Xie、Guohao Lan、Zhenjiang Li、Tao Gu、Weitao Xu。单位依次涉及香港城市大学、山东大学、SUNY Buffalo、TU Delft、Macquarie University，未列目标企业。已核摘要和完整单位，原稿全文、致谢未通读。机构页面将Xie/Lan顺序对调，以正式版为准。"
+      },
+      {
+        "title": "SwapNet: Efficient Swapping for DNN Inference on Edge AI Devices Beyond the Memory Budget",
+        "url": "https://ieeexplore.ieee.org/document/10403957/authors",
+        "year": 2024,
+        "outcome": "no-evidence",
+        "note": "首次在线2024-01-18。已核摘要、机构页资助及逐人作者单位：Kun Wang、Jiani Cao、Zhenjiang Li为香港城市大学计算机系，Zimu Zhou为该校数据科学学院。未列目标企业；资助为香港RGC GRF和城大APRC。原稿全文、致谢未通读。"
+      },
+      {
+        "title": "A Self-Enhancement Solution for Standard RFIDs: Software-based Cross-protocol Communication and Localization",
+        "url": "https://dl.acm.org/doi/10.1145/3699777",
+        "year": 2024,
+        "outcome": "no-evidence",
+        "note": "机构页首次在线2024-11-21。公开作者稿共24个PDF页面（含馆藏封面），已核馆藏封面及第3页论文首页：Cui Zhao、Han Ding、Xieyang Sun、Wei Xi、Jizhong Zhao均署西安交通大学；Zhenjiang Li署香港城市大学，未列目标企业作者。正文系统名SENSO。作者稿首页的参考格式仍含投稿模板占位符，不能用该占位符的January2024作为准确发表日；正式元数据以机构页/DOI记录为准。其余正文及致谢未通读。"
+      },
+      {
+        "title": "EarPass: Continuous User Authentication with In-ear PPG",
+        "url": "https://dl.acm.org/doi/10.1145/3594739.3610670",
+        "year": 2023,
+        "outcome": "no-evidence",
+        "note": "ACM于2023-10-08公开。已核摘要及完整作者单位：Jiao Li为南方科技大学，Yang Liu为剑桥大学，Zhenjiang Li为香港城市大学，Jin Zhang为南科大可信自主系统研究院及计算机系。未列目标企业作者。原稿正文、致谢未通读。"
+      },
+      {
+        "title": "The Design and Implementation of a Steganographic Communication System over In-Band Acoustical Channels",
+        "url": "https://dl.acm.org/doi/10.1145/3587162",
+        "year": 2023,
+        "outcome": "no-evidence",
+        "note": "2023-07-10首次公开。已读公开HTML摘要/引言、结论、全部10条脚注和完整作者单位；未逐段通读所有中间实验。Tao Chen署香港城市大学，Longfei Shangguan署匹兹堡大学，Zhenjiang Li署香港城市大学及城大深圳研究院，Kyle Jamieson署普林斯顿大学。结论后接脚注和参考文献，所读部分未见企业实习声明；机构页资助为深圳市科研项目，不推成校企关系。"
+      },
+      {
+        "title": "UTIO: Universal, Targeted, Imperceptible and Over-the-air Audio Adversarial Example",
+        "url": "https://ieeexplore.ieee.org/document/10078009/authors",
+        "year": 2023,
+        "outcome": "no-evidence",
+        "note": "IEEE正式页显示会议虽名为ICPADS2022，实际举办2023-01-10至12，加入Xplore日期2023-03-27，应纳入2023范围，不依DOI的2022字样误排。已核摘要、引言及完整单位：Cui Zhao、Han Ding、Wei Xi为西安交通大学；Zhenjiang Li为香港城市大学及城大深圳研究院。未列目标企业作者。引言提及Siri、Cortana、Google Assistant为背景应用，不能当作企业合作；其余全文及致谢未通读。"
+      },
+      {
+        "title": "Taming Asynchronous CPU-GPU Coupling for Frequency-aware Latency Estimation on Mobile Edge",
+        "url": "https://arxiv.org/abs/2604.15357",
+        "year": 2026,
+        "outcome": "no-evidence",
+        "note": "arXiv v1于2026-04-11公开，独立Scholar和教师个人页均列出，机构出版库存未收。已核公开HTML作者单位、摘要、引言及致谢：Jiesong Chen、Jun You、Zhenjiang Li署香港城市大学；Zhidan Liu署香港科技大学（广州）。致谢仅香港RGC GRF CityU11205624；未列目标企业作者。系统名FLAME，不因使用DVFS或相似任务与DVFSLM强行并稿。"
       }
     ],
-    "note": "第五批五项；Greta按首次在线2023记录，候选版本关系均明示边界。"
+    "note": "第八批两篇；独立库存发现Taming预印本，UTIO实际发表于2023。完成标记需最后核对各版本映射。"
   },
   "BIFGeoUAAAAJ": {
     "from": "2023-01-01",
@@ -72971,7 +73110,10 @@ const facultyPaperAudits = {
       "https://arxiv.org/html/2503.18892v3",
       "https://arxiv.org/html/2312.15685v2",
       "https://arxiv.org/html/2509.06501v3",
-      "https://arxiv.org/html/2412.17256v2"
+      "https://arxiv.org/html/2412.17256v2",
+      "https://aclanthology.org/2025.findings-emnlp.573.pdf",
+      "https://arxiv.org/abs/2503.18435",
+      "https://arxiv.org/html/2503.18435v2"
     ],
     "papers": [
       {
@@ -73008,6 +73150,13 @@ const facultyPaperAudits = {
         "year": 2024,
         "outcome": "lead",
         "note": "首发2024-12-23，已核2025-03-04 v2正文、附录及脚注。Yijun Wang、Zifei Shan明确署腾讯，Lulu Zhao署BAAI；Weihao Zeng、Yuzhen Huang及Junxian He的港科大信息可核。当前课题组列前两人为博士生，但该论文脚注仅说明共同贡献，尚缺把具名学生在研究当时对应到腾讯同项科研的独立实习/项目说明，暂保留线索。"
+      },
+      {
+        "title": "On the Perception Bottleneck of VLMs for Chart Understanding",
+        "url": "https://aclanthology.org/2025.findings-emnlp.573.pdf",
+        "year": 2025,
+        "outcome": "confirmed",
+        "note": "学生本人将本篇论文具名列在 2024 年腾讯 WXG 实习条目下，写明企业导师 Zifei Shan，以及研究视觉编码器瓶颈和用对比学习训练改进编码器的具体任务。正式原文首页同时列港科大的 Junteng Liu、何俊贤，以及腾讯的 Yijun Wang、Zifei Shan。履历只列博士起始年，未给月份，因此不把每一个实习月都认定为港科大博士在读期；论文于 2025-03-24 首发时已在其所列博士期间。 学生 Education 明确列港科大博士 2024 年起、导师 Prof. Junxian He；何俊贤官方课题组博士生名录亦具名列 Junteng Liu。"
       }
     ],
     "note": "官方任职、学术ID及课题组身份已匹配，首批5篇原始论文已核，对已有confirmed工作只记existing而不重复计数。个人发表页明确为代表作选择，独立完整书目及其他论文尚待梳理，保持梳理中。"

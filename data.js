@@ -47,6 +47,26 @@ const survey = {
   ],
   records: [
     {
+      id: 'tencent-chart-perception-hkust-junxian-he',
+      paperId: 'arxiv:2503.18435',
+      company: '腾讯',
+      team: 'Tencent WXG',
+      school: '香港科技大学',
+      studentSchool: '香港科技大学',
+      faculty: [ '何俊贤 · Junxian He', '香港科技大学计算机科学与工程学系助理教授，同篇以港科大署名。', 'https://cse.hkust.edu.hk/admin/people/faculty/profile/junxianh' ],
+      employee: [ 'Zifei Shan', '正式论文署腾讯；学生在腾讯 WXG 的具名项目履历将其列为企业实习导师。', 'https://aclanthology.org/2025.findings-emnlp.573.pdf' ],
+      student: [ 'Junteng Liu', '履历列 2024 年起在港科大读博、导师何俊贤；2024 年 6 至 9 月在腾讯 WXG 实习，具名开展本篇图表理解与视觉编码器训练。', 'https://vicent0205.github.io/cv/' ],
+      title: 'On the Perception Bottleneck of VLMs for Chart Understanding',
+      short: 'Perception Bottleneck',
+      date: '2025-03',
+      venue: 'Findings of EMNLP 2025',
+      area: '视觉与多模态',
+      paper: 'https://aclanthology.org/2025.findings-emnlp.573.pdf',
+      extra: [ [ '2025 年 3 月首稿', 'https://arxiv.org/abs/2503.18435' ], [ '修订稿原文', 'https://arxiv.org/html/2503.18435v2' ], [ '官方博士生名录', 'https://jxhe.github.io/group/' ] ],
+      evidence: '学生本人将本篇论文具名列在 2024 年腾讯 WXG 实习条目下，写明企业导师 Zifei Shan，以及研究视觉编码器瓶颈和用对比学习训练改进编码器的具体任务。正式原文首页同时列港科大的 Junteng Liu、何俊贤，以及腾讯的 Yijun Wang、Zifei Shan。履历只列博士起始年，未给月份，因此不把每一个实习月都认定为港科大博士在读期；论文于 2025-03-24 首发时已在其所列博士期间。',
+      advising: [ '博士导师', '学生 Education 明确列港科大博士 2024 年起、导师 Prof. Junxian He；何俊贤官方课题组博士生名录亦具名列 Junteng Liu。', 'https://vicent0205.github.io/cv/' ]
+    },
+    {
       id: 'gaussian-survey-tong-wu',
       paperId: 'doi:10.1007/s41095-024-0436-y',
       company: '腾讯',
