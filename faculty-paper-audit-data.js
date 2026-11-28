@@ -28054,7 +28054,8 @@ const facultyPaperAudits = {
       "https://doi.org/10.1016/j.na.2026.114268",
       "https://ira.lib.polyu.edu.hk/handle/10397/121461?mode=full",
       "https://doi.org/10.1016/j.nonrwa.2026.104723",
-      "https://www.sciencedirect.com/science/article/abs/pii/S1468121826001239"
+      "https://www.sciencedirect.com/science/article/abs/pii/S1468121826001239",
+      "https://www.sciencedirect.com/science/article/pii/S0362546X26002142"
     ],
     "papers": [
       {
@@ -28257,15 +28258,15 @@ const facultyPaperAudits = {
         "title": "Dynamics of a reaction-diffusion system with time-periodic and spatially dependent delay: A quotient space approach",
         "url": "https://doi.org/10.1016/j.na.2026.114268",
         "outcome": "no-evidence",
-        "note": "2026 年 8 月已发布，正式刊期为 2027 年 1 月。Lou 与 Zha 两人合著；学校存档列科研项目基金，没有企业成员共著。",
-        "year": 2027
+        "note": "出版社同页公开书目元数据 citation_online_date 明确为 2026/08/31，正式刊期为 2027 年 1 月；按首次在线年份归档为 2026。Lou 与 Zha 两人合著，学校存档列科研基金，未发现目标企业成员。",
+        "year": 2026
       },
       {
         "title": "Threshold dynamics of a reaction-diffusion population model with seasonal succession, periodic delays and mating behaviors",
         "url": "https://doi.org/10.1016/j.nonrwa.2026.104723",
         "outcome": "no-evidence",
-        "note": "2026 年 7 月已发布，2027 年 4 月正式期次。Sun、Tse、Zha、Lou；原文署名未发现目标企业参与。",
-        "year": 2027
+        "note": "出版社同页公开书目元数据 citation_online_date 明确为 2026/07/27，正式刊期为 2027 年 4 月；按首次在线年份归档为 2026。Sun、Tse、Zha、Lou 合著，未发现目标企业参与。",
+        "year": 2026
       }
     ],
     "note": "逐篇核对 30 项已公开成果。交叉核对教师官网书目与履历、PolyU Scholars Hub / 学校存档、ORCID、DBLP 和出版方登记；勘误与同论文预印本合并。两篇已在核查期间在线、正式刊期为 2027，逐条注明。未找到满足本项目条件的新增关系。"
@@ -70149,7 +70150,14 @@ const facultyPaperAudits = {
       "https://openaccess.thecvf.com/content/ICCV2023/html/Liu_Referring_Image_Segmentation_Using_Text_Supervision_ICCV_2023_paper.html",
       "https://arxiv.org/html/2308.14575",
       "https://arxiv.org/html/2301.03182",
-      "https://arxiv.org/html/2402.00341"
+      "https://arxiv.org/html/2402.00341",
+      "https://openaccess.thecvf.com/content/ICCV2023/html/Sun_Adaptive_Illumination_Mapping_for_Shadow_Detection_in_Raw_Images_ICCV_2023_paper.html",
+      "https://openaccess.thecvf.com/content/ICCV2023/papers/Sun_Adaptive_Illumination_Mapping_for_Shadow_Detection_in_Raw_Images_ICCV_2023_paper.pdf",
+      "https://openaccess.thecvf.com/content/ICCV2023/html/Xu_Learning_Image_Harmonization_in_the_Linear_Color_Space_ICCV_2023_paper.html",
+      "https://openaccess.thecvf.com/content/ICCV2023/papers/Xu_Learning_Image_Harmonization_in_the_Linear_Color_Space_ICCV_2023_paper.pdf",
+      "https://ojs.aaai.org/index.php/AAAI/article/view/28148",
+      "https://ojs.aaai.org/index.php/AAAI/article/view/28450",
+      "https://link.springer.com/article/10.1007/s11263-023-01838-2"
     ],
     "papers": [
       {
@@ -70281,9 +70289,44 @@ const facultyPaperAudits = {
         "year": 2024,
         "outcome": "no-evidence",
         "note": "2024-02-01 公开原稿与 AAAI 2024 正式题目相同；六位作者署香港城市大学，原稿明确 Rynson Lau leads this project，Ke Xu 为共同通讯。致谢为校内 SRG 两项研究经费，未见目标企业具名参与。不能将共同通讯直接等同学生的博士指导。"
+      },
+      {
+        "title": "Adaptive Illumination Mapping for Shadow Detection in Raw Images",
+        "url": "https://openaccess.thecvf.com/content/ICCV2023/html/Sun_Adaptive_Illumination_Mapping_for_Shadow_Detection_in_Raw_Images_ICCV_2023_paper.html",
+        "year": 2023,
+        "outcome": "no-evidence",
+        "note": "ICCV 2023 正式全文首页七位作者仅署大连理工大学和香港城市大学，致谢只有国家自然科学基金 62276046；未见范围内企业具名参与。已核读浏览器保存的正式 PDF，非只据摘要。"
+      },
+      {
+        "title": "Learning Image Harmonization in the Linear Color Space",
+        "url": "https://openaccess.thecvf.com/content/ICCV2023/html/Xu_Learning_Image_Harmonization_in_the_Linear_Color_Space_ICCV_2023_paper.html",
+        "year": 2023,
+        "outcome": "no-evidence",
+        "note": "ICCV 2023 正式全文的 Ke Xu、Gerhard Petrus Hancke、Rynson W.H. Lau 三位均署香港城市大学；致谢为 RGC GRF 与城大经费。作者名单及技术方向与 2022 Harmonizer 分开，未见范围内企业具名参与。"
+      },
+      {
+        "title": "Multi-View Dynamic Reflection Prior for Video Glass Surface Detection",
+        "url": "https://ojs.aaai.org/index.php/AAAI/article/view/28148",
+        "year": 2024,
+        "outcome": "no-evidence",
+        "note": "AAAI 2024 正式出版社页逐人列出 Fang Liu、Yuhao Liu、Jiaying Lin、Ke Xu、Rynson Lau，单位全部香港城市大学，正式上线 2024-03-24。与本人书目 Multi-view Reflection Dynamics for Video Glass Surface Detection 同五作者、同 VGSD-Net 和同数据集，按一篇归档；未见范围内企业作者。此批所读为出版页与完整作者单位，未另称已读其 PDF 致谢。"
+      },
+      {
+        "title": "ZOOM: Learning Video Mirror Detection with Extremely-Weak Supervision",
+        "url": "https://ojs.aaai.org/index.php/AAAI/article/view/28450",
+        "year": 2024,
+        "outcome": "no-evidence",
+        "note": "AAAI 2024 出版社页逐人明确 Ke Xu、Tsun Wai Siu、Rynson Lau 都属香港城市大学，2024-03-24 上线；模型是帧级 ZerO-One Mirror 弱监督，不能与同组全监督视频镜面论文并项。未见范围内企业作者；本批未核其 PDF 致谢。"
+      },
+      {
+        "title": "Camouflaged Object Segmentation with Omni Perception",
+        "url": "https://link.springer.com/article/10.1007/s11263-023-01838-2",
+        "year": 2023,
+        "outcome": "no-evidence",
+        "note": "Springer 正式全文 2023-07-12 上线，七位作者分别列大连理工大学、香港城市大学、西北工业大学；致谢为国家研发计划、自然科学基金及大连青年项目，未见范围内企业具名参与。本人书目及原文的 OPNet 对应，不把参考文献中的其他伪装目标论文作为本篇版本。"
       }
     ],
-    "note": "本批在用户指定的 Chrome 中逐篇核读原稿、正式出版页及本人书目。仅提交已读到原稿的六项增量，不以仅有摘要的其他书目充数；公开书目未穷尽，仍为梳理中。核查期保留 2023-01-01 至 2026-11-12。"
+    "note": "第二批补核两篇 CVF 正式全文、两篇 AAAI 出版社完整作者单位元数据及一篇 IJCV 正式全文，精确区分本人书目别名。新调用均用真实 Chrome 后台只读页面；原生 PDF 下载曾触发焦点变化，已即时关闭本代理标签并停止下载，随后只读 HTML 核查窗口保持后台。未完成整期书目。"
   },
   "ftIjnJkAAAAJ": {
     "from": "2023-01-01",
@@ -70721,7 +70764,13 @@ const facultyPaperAudits = {
       "https://doi.org/10.1109/TVCG.2024.3466242",
       "https://doi.org/10.1111/cgf.15212",
       "https://doi.org/10.1002/cav.2185",
-      "https://doi.org/10.1002/cav.2275"
+      "https://doi.org/10.1002/cav.2275",
+      "https://orcid.org/0000-0001-5094-4606",
+      "https://arxiv.org/html/2601.19683v1",
+      "https://ieeexplore.ieee.org/document/10716804/authors",
+      "https://ieeexplore.ieee.org/document/10824954/authors",
+      "https://arxiv.org/html/2310.03431v1",
+      "https://arxiv.org/html/2408.17284v1"
     ],
     "papers": [
       {
@@ -70758,8 +70807,90 @@ const facultyPaperAudits = {
         "year": 2024,
         "outcome": "no-evidence",
         "note": "王文成为同篇正式作者，本轮已在 Chrome 核对出版社作者名单。通过 ORCID 实名成果补出，此篇未在软件所精选论文页列出。Wiley 正式页记载 2024-06-12 首次上线，作者 Shiming Feng、Fei Hou、Jialu Chen、Wencheng Wang。以道路/非道路图块对比排除背景，再用条带卷积和注意力改善解码特征对齐。已核公开摘要、作者及数据声明；全文致谢未能读取，已读公开资料未见目标企业实研证据。"
+      },
+      {
+        "title": "SharpNet: Enhancing MLPs to Represent Functions with Controlled Non-differentiability",
+        "url": "https://arxiv.org/html/2601.19683v1",
+        "year": 2026,
+        "outcome": "no-evidence",
+        "note": "2026-01-27 首稿与 TOG 10.1145/3811330 同篇，逐人机构为软件所、国科大、南洋理工；以带跳变 Neumann 边界条件的泊松特征扩充 MLP。未见目标企业参与；参考文献中 FR-CSG 独立列出，不和本篇归并。"
+      },
+      {
+        "title": "FR-CSG: Fast and Reliable Modeling for Constructive Solid Geometry",
+        "url": "https://ieeexplore.ieee.org/document/10716804/authors",
+        "year": 2024,
+        "outcome": "no-evidence",
+        "note": "IEEE 原页 2024-10-15 首发，2025 卷版同篇。逐人作者页把全部六作者归为中科院自动化所、数学与系统科学研究院、软件所、国科大、香港创新院及清华。首作者陈佳熙为国科大硕士、沈泽宇为软件所在读博士，王文成也实名署软件所。原始摘要与首节可读，全文致谢未读；未见目标企业实研。此作重建 CSG 布尔树，区别 Mesh2Brep 的边界表示。"
+      },
+      {
+        "title": "Mesh2Brep: B-Rep Reconstruction via Robust Primitive Fitting and Intersection-Aware Constraints",
+        "url": "https://ieeexplore.ieee.org/document/10824954/authors",
+        "year": 2025,
+        "outcome": "no-evidence",
+        "note": "IEEE 原页记载 2025-01-06 首发，10月卷版同篇；沈泽宇、赵明阳、闫东明、王文成四作者均署中科院/国科大等学术机构。使用鲁棒基元拟合和相切/共线交线约束重建 B-rep，区别 FR-CSG 的CSG树。作者机构页和原始摘要可读，完整致谢未读；未见目标企业项目。"
+      },
+      {
+        "title": "Robust Zero Level-Set Extraction from Unsigned Distance Fields Based on Double Covering",
+        "url": "https://arxiv.org/html/2310.03431v1",
+        "year": 2023,
+        "outcome": "no-evidence",
+        "note": "2023-10-05 公开首稿与 TOG 10.1145/3618314 同作。原稿作者均署软件所/国科大、石溪、南洋理工；王文成为通讯作者。完整致谢中的OPPO美国研究中心赠款在14家范围外；未见范围内企业参与。"
+      },
+      {
+        "title": "DCUDF2: Improving Efficiency and Accuracy in Extracting Zero Level Sets from Unsigned Distance Fields",
+        "url": "https://arxiv.org/html/2408.17284v1",
+        "year": 2024,
+        "outcome": "no-evidence",
+        "note": "2024-08-30 首稿与2025 TVCG 10.1109/TVCG.2025.3588659 同篇。以自适应权重损失和拓扑修正改进 DCUDF，属于后续独立算法。原稿把张哲斌明确署OPPO美国研究中心，其余署软件所、国科大与南洋理工；OPPO在范围外，未见目标企业实研。"
       }
     ],
-    "note": "第一批核查与侯飞共同发表的五篇正式作品。国科大导师页明确研究员、博士生导师，并实名列赵冲、马帅、王盛春、封士明等学生。个人实验室主页最新书目停留约2020，不能用该页面视作当前全书目已经完整。"
+    "note": "第二批继续核查。ORCID实名学籍和研究所相符；2023卷的两篇骨架/叶状Reeb工作，DOI含2022且首发日期仍待查。2026-12卷的Semi-Implicit Pairwise Descent需核对首次公开全文是否在截止前，因此不直接纳入。"
+  },
+  "jrGRNJUAAAAJ": {
+    "from": "2023-01-01",
+    "through": "2026-11-12",
+    "exhausted": false,
+    "sources": [
+      "https://scholars.cityu.edu.hk/en/persons/qiazhou/",
+      "https://scholars.cityu.edu.hk/en/persons/qiazhou/publications/",
+      "https://orcid.org/0000-0001-7890-0664",
+      "https://www.ndss-symposium.org/wp-content/uploads/2025-36-paper.pdf",
+      "https://proceedings.neurips.cc/paper_files/paper/2025/hash/3369a3b268a86804237ef4702ac99ed3-Abstract-Conference.html",
+      "https://scholars.cityu.edu.hk/en/publications/to-cooperate-or-not-to-cooperate-a-systematic-review-and-meta-ana/",
+      "https://doi.org/10.14722/ndss.2025.240036",
+      "https://scholars.cityu.edu.hk/en/publications/redoubt-duo-safety-validation-for-autonomous-vehicle-motion-plann/",
+      "https://openaccess.thecvf.com/content/ICCV2025/html/Li_Global_Regulation_and_Excitation_via_Attention_Tuning_for_Stereo_Matching_ICCV_2025_paper.html"
+    ],
+    "papers": [
+      {
+        "title": "To Cooperate or Not to Cooperate: A Systematic Review and Meta-Analysis of Human Driving Behavior in Interactions with Autonomous Vehicles",
+        "url": "https://scholars.cityu.edu.hk/en/publications/to-cooperate-or-not-to-cooperate-a-systematic-review-and-meta-ana/",
+        "year": 2026,
+        "outcome": "no-evidence",
+        "note": "学校机构库核对 CHI 2026 的四位作者、2026-04-13 正式日期、DOI 10.1145/3772318.3791151 及完整资助说明，均未提供14家目标企业的具名研究参与证据。研究是对人类驾驶者与自动驾驶互动的元分析；本批未读完整 PDF，不把机构库部门标签推广至每个人的全部任职。"
+      },
+      {
+        "title": "Interventional Root Cause Analysis of Failures in Multi-Sensor Fusion Perception Systems",
+        "url": "https://doi.org/10.14722/ndss.2025.240036",
+        "year": 2025,
+        "outcome": "no-evidence",
+        "note": "NDSS DOI 转至主办方 2025-36-paper.pdf，已在真实 Chrome 中查看首页逐人机构。七位作者仅署城大、加拿大维多利亚大学、鸿海研究院；鸿海不在14家目标企业范围。机构库另记 CRF C1042-23G 资助。不能把同题自动驾驶开源平台的企业当作本篇合作。"
+      },
+      {
+        "title": "REDOUBT: Duo Safety Validation for Autonomous Vehicle Motion Planning",
+        "url": "https://scholars.cityu.edu.hk/en/publications/redoubt-duo-safety-validation-for-autonomous-vehicle-motion-plann/",
+        "year": 2025,
+        "outcome": "no-evidence",
+        "note": "学校正式成果记录列六位作者、NeurIPS 2025 及同项 GitHub sgNicola/Redoubt，资助为香港研资局 CRF C1042-23GF、GRF11216323。区别于同组 NDSS 多传感器因果分析，前者验证感知，本文验证运动规划。本次已读公开摘要、名单、资助及正式版链接，未读全篇，未见14家企业具名参与的证据。"
+      },
+      {
+        "title": "Global Regulation and Excitation via Attention Tuning for Stereo Matching",
+        "url": "https://openaccess.thecvf.com/content/ICCV2025/html/Li_Global_Regulation_and_Excitation_via_Attention_Tuning_for_Stereo_Matching_ICCV_2025_paper.html",
+        "year": 2025,
+        "outcome": "no-evidence",
+        "note": "CVF 正式页与城大库同六位作者、ICCV2025页25539–25549，库中列 GRF11210622。机构库明确提示原稿机构信息不足，所以没有把部门归属当作全员任职。此次核对题录、摘要、原论文链接及资金记录；PDF未在本轮成功渲染，不能声称已读完整单位或全文，暂未见14家目标企业实研证据。"
+      }
+    ],
+    "note": "首批核查：港城大正式页的 Google Scholar 与 ORCID 同时确认周謙身份，列助理教授且接受博士生。完整机构目录36项含6项专利和早年论文，专利不作论文计数；仍有未读原稿，暂标梳理中。所有本批来源在 Chrome 后台打开并记录，普通来源标签已关。"
   }
 };
