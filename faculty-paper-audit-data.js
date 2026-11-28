@@ -71052,7 +71052,10 @@ const facultyPaperAudits = {
       "https://dl.acm.org/doi/10.1145/3772318.3791151",
       "https://dl.acm.org/doi/epdf/10.1145/3772318.3791151",
       "https://arxiv.org/abs/2509.15891",
-      "https://arxiv.org/html/2509.15891v1"
+      "https://arxiv.org/html/2509.15891v1",
+      "https://scholars.cityu.edu.hk/en/publications/a-scalable-framework-for-comprehensive-typing-of-polymorphic-immu/",
+      "https://advanced.onlinelibrary.wiley.com/doi/10.1002/advs.202521531",
+      "https://proceedings.neurips.cc/paper_files/paper/2025/file/3369a3b268a86804237ef4702ac99ed3-Paper-Conference.pdf"
     ],
     "papers": [
       {
@@ -71071,10 +71074,10 @@ const facultyPaperAudits = {
       },
       {
         "title": "REDOUBT: Duo Safety Validation for Autonomous Vehicle Motion Planning",
-        "url": "https://scholars.cityu.edu.hk/en/publications/redoubt-duo-safety-validation-for-autonomous-vehicle-motion-plann/",
+        "url": "https://proceedings.neurips.cc/paper_files/paper/2025/hash/3369a3b268a86804237ef4702ac99ed3-Abstract-Conference.html",
         "year": 2025,
         "outcome": "no-evidence",
-        "note": "学校正式成果记录列六位作者、NeurIPS 2025 及同项 GitHub sgNicola/Redoubt，资助为香港研资局 CRF C1042-23GF、GRF11216323。区别于同组 NDSS 多传感器因果分析，前者验证感知，本文验证运动规划。本次已读公开摘要、名单、资助及正式版链接，未读全篇，未见14家企业具名参与的证据。"
+        "note": "补核NeurIPS正式全文PDF在真实Chrome渲染的首页：Shuguang Wang、Qian Zhou、Dapeng Wu、Jianping Wang署城大，Kui Wu署University of Victoria，Wei-Bin Lee署鸿海研究院信息安全中心及foxconn.com邮箱。鸿海不在14家范围企业；校方已有资助CRF C1042-23GF、GRF11216323。与NDSS感知因果分析是不同运动规划安全验证研究。正文PDF24页本轮仅查看首页，未声称全篇通读或把引用的开源驾驶系统厂商当作合作。"
       },
       {
         "title": "Global Regulation and Excitation via Attention Tuning for Stereo Matching",
@@ -71151,7 +71154,7 @@ const facultyPaperAudits = {
         "url": "https://www.biorxiv.org/content/10.1101/2025.02.04.636381v1.full",
         "year": 2025,
         "outcome": "no-evidence",
-        "note": "与个人ORCID导入书目对照后核读bioRxiv v1全文和Info/History，首公开2025-02-08而非DOI日期片段02-04。Qian Zhou明确署城大计算机系，贡献为药物推荐流程开发及软件测试；Shuai Wang署城大深圳研究院/计算机系及OmicLab Limited，其他作者署城大与福建医大。OmicLab不在14家范围企业，资助为深圳科技计划20220814183301001，致谢数据贡献者及制图建议，未见目标企业参与证据。不能凭研究领域不同直接剔除个人书目中的跨学科合作。"
+        "note": "原bioRxiv v1（2025-02-08）与Wiley改题正式全文A Scalable Framework for Comprehensive Typing of Polymorphic Immune Genes from Long-Read Data（10.1002/advs.202521531，2026-02-11）对照：均为SpecImmune同一迭代图单倍型流程、1019个1kGP样本及同一代码仓库，核心五作者一致，正式稿新增Lusheng Wang，按同一研究保留一项。已核正式全文逐人单位和贡献：Shuai Wang另署OmicLab，其余城大/福建医大；Li负责设计指导，Qian Zhou负责药物推荐流程与软件测试，新增Lusheng Wang参与软件。OmicLab不在14家范围企业，资助为深圳JCYJ20220818101201004与国自然32270687，没有目标企业参与证据。"
       }
     ],
     "note": "校方全部36条输出（含专利）与ORCID36条works逐项对照，ORCID另有预印本/重复及跨学科SpecImmune，不凭单一校方题录宣布闭合。尚有部分原稿全文、版本归并与元数据消歧待补，保持partial。本批在Chrome自有最小化窗口只读核查，连续导航及一次超时后实际window.state=minimized、focused=false。"
@@ -71190,7 +71193,20 @@ const facultyPaperAudits = {
       "https://github.com/fawnliu/GuideMe/commit/20cc6043f14022d32fb5ba115a89aa88b582e0fe",
       "https://scholars.cityu.edu.hk/en/publications/language-based-photo-color-adjustment-for-graphic-designs/",
       "https://zhenwwang.github.io/langrecol",
-      "https://scholars.cityu.edu.hk/en/persons/pghancke/publications/?page=1"
+      "https://scholars.cityu.edu.hk/en/persons/pghancke/publications/?page=1",
+      "https://openaccess.thecvf.com/content/CVPR2026/html/Liu_GenSplat_Bridging_the_Generalization_Gap_in_3DGS_Language_Comprehension_CVPR_2026_paper.html",
+      "https://fawnliu.github.io/project/gensplat/index.html",
+      "https://ieeexplore.ieee.org/document/11094887/",
+      "https://ieeexplore.ieee.org/document/11094887/authors",
+      "https://scholars.cityu.edu.hk/en/publications/boosting-weakly-supervised-referring-image-segmentation-via-progr/",
+      "https://proceedings.neurips.cc/paper_files/paper/2024/hash/a97f0218b49bc17ea3f121a0e724f028-Abstract-Conference.html",
+      "https://arxiv.org/html/2410.01544v3",
+      "https://scholars.cityu.edu.hk/en/publications/unleashing-the-potential-of-multimodal-llms-for-zero-shot-spatio-/",
+      "https://github.com/zaiquanyang/LLaVA_Next_STVG",
+      "https://arxiv.org/abs/2509.15178",
+      "https://arxiv.org/html/2509.15178v1",
+      "https://dl.acm.org/doi/10.1145/3641519.3657471",
+      "https://dl.acm.org/doi/fullHtml/10.1145/3641519.3657471"
     ],
     "papers": [
       {
@@ -71276,9 +71292,44 @@ const facultyPaperAudits = {
         "year": 2023,
         "outcome": "no-evidence",
         "note": "SIGGRAPH 2023/ACM TOG42(4)文章101，官方机构题录、作者原始项目页逐人单位和致谢均已核读。Zhenwei Wang、Gerhard Hancke、Rynson Lau属城大，Nanxuan Zhao属Adobe Research；作者项目页共同一作明确。存在Adobe企业作者，但Adobe在当前14家调查企业范围外，致谢为香港RGC GRF11205620，未见目标企业。"
+      },
+      {
+        "title": "GenSplat: Bridging the Generalization Gap in 3DGS Language Comprehension",
+        "url": "https://fawnliu.github.io/project/gensplat/index.html",
+        "year": 2026,
+        "outcome": "no-evidence",
+        "note": "CVPR 2026正式题录与作者项目页核对同一五人作品：Fang Liu、Yuhao Liu、Ke Xu、Gerhard Hancke、Rynson Lau全部署香港城市大学。作者本人项目页明确两位共同一作和两位共同通讯，未见14家企业具名参与；使用MLLM方法并非企业研究证明。本批未下载PDF。"
+      },
+      {
+        "title": "Language-Guided Salient Object Ranking",
+        "url": "https://ieeexplore.ieee.org/document/11094887/authors",
+        "year": 2025,
+        "outcome": "no-evidence",
+        "note": "CVPR 2025正式出版与IEEE同篇Authors完整页逐人核读，Fang Liu、Yuhao Liu、Ke Xu、Shuquan Ye、Gerhard Petrus Hancke、Rynson Lau全部为城大计算机系，没有目标企业作者。本批完整单位元数据已核，不声称核读未打开的PDF。"
+      },
+      {
+        "title": "Boosting Weakly-Supervised Referring Image Segmentation via Progressive Comprehension",
+        "url": "https://arxiv.org/html/2410.01544v3",
+        "year": 2024,
+        "outcome": "no-evidence",
+        "note": "NeurIPS 2024正式题录与arXiv 2410.01544v3（2024-12-04）同五作者原稿核对。Zaiquan Yang、Yuhao Liu、Jiaying Lin、Gerhard Hancke、Rynson Lau全部署城大计算机系，三名学生邮箱与两名导师邮箱对应，未见目标企业作者或同工作实习脚注。"
+      },
+      {
+        "title": "Unleashing the Potential of Multimodal LLMs for Zero-Shot Spatio-Temporal Video Grounding",
+        "url": "https://arxiv.org/html/2509.15178v1",
+        "year": 2025,
+        "outcome": "no-evidence",
+        "note": "2025-09-18原稿与NeurIPS 2025同四作者，校方题录、作者官方代码仓库和HTML原文核对：Zaiquan Yang、Yuhao Liu、Gerhard Hancke、Rynson Lau统一署城大计算机系与邮箱。未见目标企业作者；使用LLaVA、GPT分解与开源模型不是企业研究关系。"
+      },
+      {
+        "title": "ThemeStation: Generating Theme-Aware 3D Assets from Few Exemplars",
+        "url": "https://dl.acm.org/doi/fullHtml/10.1145/3641519.3657471",
+        "year": 2024,
+        "outcome": "no-evidence",
+        "note": "ACM SIGGRAPH 2024于2024-07-13上线，正式HTML全文逐人单位：Zhenwei Wang、Gerhard Hancke、Rynson Lau属城大，Tengfei Wang属上海人工智能实验室，Ziwei Liu属南洋理工。原文致谢国家研发计划、上海AILab及RGC GRF11205620。上海AILab超出14家企业范围，没有目标企业参与证据。"
       }
     ],
-    "note": "本批两项为已完成原始来源核读的新增同篇审计。另从校方书目page1确认2023末尾Wi-Fi Fine Time Measurement后已进入2022，尚有数十项原文与身份消歧未完成，不标exhausted。最后一次作者主页goto超时后发现window.focused:true，立即关闭自有标签，暂停新浏览器动作并汇报根代理。"
+    "note": "root授权恢复后使用本代理自有Chrome窗口，先update为minimized并get确认，再只读goto/DOM。所有后测均state:minimized和focused:false；无原生输入、下载、markHandoff，已关闭自有标签。本批5篇独立原始作者单位核读，尚未穷尽本人书目。"
   },
   "jQqTdHwAAAAJ": {
     "from": "2023-01-01",
@@ -71294,7 +71345,12 @@ const facultyPaperAudits = {
       "https://dl.acm.org/doi/10.1145/3839514",
       "https://dl.acm.org/doi/10.1145/3763144",
       "https://dl.acm.org/doi/10.1145/3776689",
-      "https://dl.acm.org/doi/10.1145/3828701"
+      "https://dl.acm.org/doi/10.1145/3828701",
+      "https://drops.dagstuhl.de/entities/document/10.4230/LIPIcs.ECOOP.2026.30",
+      "https://dl.acm.org/doi/10.1145/3772363.3798318",
+      "https://dl.acm.org/doi/epdf/10.1145/3772363.3798318",
+      "https://dl.acm.org/doi/10.1145/3830398.3830662",
+      "https://dl.acm.org/doi/epdf/10.1145/3830398.3830662"
     ],
     "papers": [
       {
@@ -71387,8 +71443,74 @@ const facultyPaperAudits = {
         "year": 2026,
         "outcome": "no-evidence",
         "note": "在自己最小化Chrome窗口通过正式ACM出版页核读完整作者单位（DOM Contributors）及出版日期2026-08-17，处于截止日2026-11-12内。Chun Kit Lam和Lionel Parreaux为HKUST，Florent Ferrari为ENS de Lyon；全名单未见14家范围企业署名作者，不能确认范围内教师—学生—企业同文关系。本项核读的是出版页作者/机构与公开书目信息，未声称读过受限全文或未见的实习脚注。"
+      },
+      {
+        "title": "A Simple Recipe for Writing Decent Recursive Descent Parsers (Pearl/Brave New Idea)",
+        "url": "https://doi.org/10.4230/LIPIcs.ECOOP.2026.30",
+        "year": 2026,
+        "outcome": "no-evidence",
+        "note": "真实最小化Chrome读取DROPS原出版页全部Author Details及日期：Luyu Cheng、Lionel Parreaux均为HKUST，出版2026-06-25。无14家范围企业署名作者，未形成关系。DROPS同页把10.4230/DARTS.12.1.17及10.4230/artifacts.26720列为本论文的软件/在线演示附属材料，不另计论文关系。此项核的是正式原出版页作者/单位及公开信息，未下载PDF或声称读到隐藏全文。"
+      },
+      {
+        "title": "“Live in the Editor”: Low-Tech In-Situ Feedback for Plain-Text Live Programming",
+        "url": "https://doi.org/10.1145/3830398.3830662",
+        "year": 2026,
+        "outcome": "no-evidence",
+        "note": "真实最小化Chrome核读ACM正式出版页和原始eReader第1–2页。CHI EA版10.1145/3772363.3798318出版2026-04-13，作者Luyu Cheng、Lionel Parreaux为HKUST，Bairui Su为NYU；UIST版10.1145/3830398.3830662出版2026-11-01，在此前3人基础上新增ETH Zürich的April Yi Wang。两版均无14家范围企业署名作者。两份原文前2页描述同一Recho系统及echo把运行结果写回源文件注释的架构，CHI稿列初步评估计划，UIST稿已有8人研究。保守按同一工作的初步/正式稿只记1条，保留两DOI；未发现明确版本声明，不仅凭同题/DOI猜测独立工作，也未声称读完全部页。"
       }
     ],
-    "note": "第二批5篇原出版页作者/机构与日期核读完成。两篇OOPSLA正式记录均2026-10-01，非截止日外作品；尚需核parser与Live in the Editor的CHI/UIST版本，且Selected列表与Scholar/独立书目仍未闭合，保持partial。"
+    "note": "第三批2个去重工作。已观察的官方Selected与DBLP中2023–2026完整论文/预印本候选已逐项处理：正式论文15个工作（8+5+2），附属artifact和技术报告不重复计；尚缺可读Google Scholar或等效独立完整书目闭合，维持partial。"
+  },
+  "HycDtOMAAAAJ": {
+    "from": "2023-01-01",
+    "through": "2026-11-12",
+    "exhausted": false,
+    "sources": [
+      "https://scholars.cityu.edu.hk/en/persons/shuaicheng-li(04c5b0fa-682a-4ccb-b14c-59bcb0d3d7b9).html",
+      "https://www.biorxiv.org/content/10.1101/2025.02.04.636381v1.full",
+      "https://www.biorxiv.org/content/10.1101/2025.02.04.636381v1.article-info",
+      "https://scholars.cityu.edu.hk/en/publications/a-scalable-framework-for-comprehensive-typing-of-polymorphic-immu/",
+      "https://advanced.onlinelibrary.wiley.com/doi/10.1002/advs.202521531",
+      "https://scholars.cityu.edu.hk/en/publications/combcr-co-learning-multi-modalities-of-bcrs-and-gene-expressions/",
+      "https://academic.oup.com/bioinformatics/article/doi/10.1093/bioinformatics/btag115/8512509"
+    ],
+    "papers": [
+      {
+        "title": "SpecImmune accurately genotypes diverse immune-related gene families using long-read data",
+        "url": "https://www.biorxiv.org/content/10.1101/2025.02.04.636381v1.full",
+        "year": 2025,
+        "outcome": "no-evidence",
+        "note": "原bioRxiv v1（2025-02-08）与Wiley改题正式全文A Scalable Framework for Comprehensive Typing of Polymorphic Immune Genes from Long-Read Data（10.1002/advs.202521531，2026-02-11）对照：均为SpecImmune同一迭代图单倍型流程、1019个1kGP样本及同一代码仓库，核心五作者一致，正式稿新增Lusheng Wang，按同一研究保留一项。已核正式全文逐人单位和贡献：Shuai Wang另署OmicLab，其余城大/福建医大；Li负责设计指导，Qian Zhou负责药物推荐流程与软件测试，新增Lusheng Wang参与软件。OmicLab不在14家范围企业，资助为深圳JCYJ20220818101201004与国自然32270687，没有目标企业参与证据。"
+      },
+      {
+        "title": "CoMBCR: Co-Learning Multi-Modalities of BCRs and Gene Expressions",
+        "url": "https://academic.oup.com/bioinformatics/article/doi/10.1093/bioinformatics/btag115/8512509",
+        "year": 2026,
+        "outcome": "no-evidence",
+        "note": "正式OUP开放全文在背景等待后自动加载，未操作验证。2026-03-09上线；Yiping Zou、Jiaqi Luo、Shuaicheng Li逐人均署城大计算机系及城大深圳研究院。贡献声明前两人负责软件/分析，Li负责设计、方法及指导；资助国自然32270687、国家重点研发2023YFC3403200，声明无利益冲突。正文为BCR/基因表达联合表征；CLIP等为方法引用，未见14家目标企业作者或本项实习参与证据。"
+      }
+    ],
+    "note": "官方个人页明确教授、Google Scholar HycDtOMAAAAJ与ORCID0000-0001-6246-6349，机构书目259项尚未穷尽；本批仅两项原始全文核读，保持partial。"
+  },
+  "rb0Rzp8AAAAJ": {
+    "from": "2023-01-01",
+    "through": "2026-11-12",
+    "exhausted": false,
+    "sources": [
+      "https://www.biorxiv.org/content/10.1101/2025.02.04.636381v1.full",
+      "https://www.biorxiv.org/content/10.1101/2025.02.04.636381v1.article-info",
+      "https://scholars.cityu.edu.hk/en/publications/a-scalable-framework-for-comprehensive-typing-of-polymorphic-immu/",
+      "https://advanced.onlinelibrary.wiley.com/doi/10.1002/advs.202521531"
+    ],
+    "papers": [
+      {
+        "title": "SpecImmune accurately genotypes diverse immune-related gene families using long-read data",
+        "url": "https://www.biorxiv.org/content/10.1101/2025.02.04.636381v1.full",
+        "year": 2025,
+        "outcome": "no-evidence",
+        "note": "原bioRxiv v1（2025-02-08）与Wiley改题正式全文A Scalable Framework for Comprehensive Typing of Polymorphic Immune Genes from Long-Read Data（10.1002/advs.202521531，2026-02-11）对照：均为SpecImmune同一迭代图单倍型流程、1019个1kGP样本及同一代码仓库，核心五作者一致，正式稿新增Lusheng Wang，按同一研究保留一项。已核正式全文逐人单位和贡献：Shuai Wang另署OmicLab，其余城大/福建医大；Li负责设计指导，Qian Zhou负责药物推荐流程与软件测试，新增Lusheng Wang参与软件。OmicLab不在14家范围企业，资助为深圳JCYJ20220818101201004与国自然32270687，没有目标企业参与证据。 本项为正式稿具名共同作者Lusheng Wang的逐篇处分，未据其共同作者身份推定任何学生导师或新增关系。"
+      }
+    ],
+    "note": "本批仅覆盖已核正式原稿中的SpecImmune共同作者记录；完整书目仍待逐篇核查，保持partial。"
   }
 };
