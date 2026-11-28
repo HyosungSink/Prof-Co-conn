@@ -56293,7 +56293,9 @@ const facultyPaperAudits = {
       "https://www.sigmobile.org/mobisys/2025/program/",
       "https://netaisys.github.io/",
       "https://dblp.org/pid/21/1550-1.html",
-      "https://scholars.cityu.edu.hk/en/studentTheses/enhancing-decision-intelligence-in-autonomous-driving-through-unc/"
+      "https://scholars.cityu.edu.hk/en/studentTheses/enhancing-decision-intelligence-in-autonomous-driving-through-unc/",
+      "https://scholars.cityu.edu.hk/en/persons/jianping-wang(0ff9fbf8-eeb5-4061-bcaf-029e3f282463).html",
+      "https://doi.org/10.1038/s41587-026-03188-z"
     ],
     "papers": [
       {
@@ -56624,6 +56626,13 @@ const facultyPaperAudits = {
         "url": "https://www.usenix.org/conference/usenixsecurity24/presentation/lou",
         "outcome": "no-evidence",
         "note": "2024-06 arXiv 2406.11707 和 USENIX 正式版同作；企业作者 Wei-Bin Lee 同署鸿海研究院及逢甲大学，前者非目标企业。"
+      },
+      {
+        "title": "High-quality phage assembly from metagenomes with PALACE",
+        "url": "https://doi.org/10.1038/s41587-026-03188-z",
+        "year": 2026,
+        "outcome": "no-evidence",
+        "note": "正式Published与Version of Record均2026-07-09，Received2023-11-11不是公开首发日期。完整5位作者均署城大计算机系：Ruo Han Wang、Guangze Pan、Shuai Wang、Jianping Wang、Shuai Cheng Li。分工明确李帅成构思，汪建平和李帅成共同监督，前两位开发方法/软件及实验，Shuai Wang负责匹配算法；资助仅香港RGC及C2004-23Y。完整公开作者单位、分工、利益声明、数据和代码披露未见目标企业具名参与；订阅技术全文未取得，不声称全文已通读。"
       }
     ],
     "note": "已核 47 篇，交叉港城大目录、导师与学生履历、正式出版作者机构与首稿；范围内其他可查书目继续核查。"
@@ -71969,7 +71978,11 @@ const facultyPaperAudits = {
       "https://doi.org/10.1038/s43856-026-01454-4",
       "https://doi.org/10.1093/nar/gkaf1433",
       "https://doi.org/10.1093/nar/gkaf1195",
-      "https://doi.org/10.1038/s41587-026-03188-z"
+      "https://doi.org/10.1038/s41587-026-03188-z",
+      "https://doi.org/10.1093/nar/gkaf1234",
+      "https://doi.org/10.1038/s41467-026-74718-1",
+      "https://www.nature.com/articles/s41467-026-75286-0",
+      "https://doi.org/10.1186/s40168-026-02467-w"
     ],
     "papers": [
       {
@@ -72027,6 +72040,34 @@ const facultyPaperAudits = {
         "year": 2026,
         "outcome": "no-evidence",
         "note": "正式Published与Version of Record均2026-07-09，Received2023-11-11不是公开首发日期。完整5位作者均署城大计算机系：Ruo Han Wang、Guangze Pan、Shuai Wang、Jianping Wang、Shuai Cheng Li。分工明确李帅成构思，汪建平和李帅成共同监督，前两位开发方法/软件及实验，Shuai Wang负责匹配算法；资助仅香港RGC及C2004-23Y。完整公开作者单位、分工、利益声明、数据和代码披露未见目标企业具名参与；订阅技术全文未取得，不声称全文已通读。"
+      },
+      {
+        "title": "MicrobialScope: an integrated genomic resource with rich annotations across bacteria, archaea, fungi, and viruses",
+        "url": "https://doi.org/10.1093/nar/gkaf1234",
+        "year": 2025,
+        "outcome": "no-evidence",
+        "note": "正式在线2025-11-20，2026年1月为卷期。完整7位作者单位、分工、致谢、资助及利益声明已核：Feng与Zheng为西工大，Yinhu Li、Xuhua Chen、Yu Chen为中科院深圳先进院相关实验室，Shuo Yang和李帅成为城大，李帅成另署深圳研究院。李帅成和Yu Chen负责构思/监督/资助，前四位负责数据、软件及分析，未见14家企业具名参与；SIAT-HKUST联合实验室及仪器技术支持属于所列学术机构，不能当作企业角色。已核摘要、引言及完整公开披露，全部技术正文和补充材料尚未逐段通读。"
+      },
+      {
+        "title": "Interpretable spatial multi-omics data integration and dimensionality reduction with SpaMV",
+        "url": "https://doi.org/10.1038/s41467-026-74718-1",
+        "year": 2026,
+        "outcome": "no-evidence",
+        "note": "正式公开2026-07-01，8月12日为Version of Record。完整12位作者单位均为香港浸会大学、四川大学、Vanderbilt、城大及港中大。Contributions明确Lu Zhang和Xin Maizie Zhou监督，Yang Liu开发方法/算法并实验，李帅成等参与概念讨论，不将共同署名自动当作李帅成指导学生的依据。公开致谢/资助为香港RGC、HKBU、卫生局及NIH，无目标企业具名科研参与。已核摘要和完整作者/分工/利益/资助披露，全部技术正文及补充材料尚未逐段通读。"
+      },
+      {
+        "title": "Invas: an inversion-aware method for transcriptome assembly",
+        "url": "https://www.nature.com/articles/s41467-026-75286-0",
+        "year": 2026,
+        "outcome": "no-evidence",
+        "note": "正式公开2026-07-11，8月18日为Version of Record；2025-09-03是收稿日期，不当作公开首发。完整5位作者为城大及深圳研究院的Xuedong Wang、Feiyue Wang、李帅成，以及华中科技大学同济医院的Chenzhao Feng、Chaoyang Sun。Contributions列李帅成设计/监督、Chaoyang Sun共同监督，前两人开发软件或分析，未见目标企业作者。致谢BioRender制图授权是工具使用，公共科研资助不构成企业合作。已核摘要及完整作者、分工、利益、资助和致谢，全部技术正文/补充材料未逐段通读。"
+      },
+      {
+        "title": "SEVA: structural and evolutionary feature integration for predicting virulence factors and antibiotic resistance genes",
+        "url": "https://doi.org/10.1186/s40168-026-02467-w",
+        "year": 2026,
+        "outcome": "no-evidence",
+        "note": "正式Published2026-07-18，10月13日为Version of Record，均在截止期内。完整5位作者为城大及深圳研究院、港中大医学单位与河南平舆疾控中心。分工列李帅成和Xianglilan Zhang提出/监督研究，Kaiqi Li开发评估模型及写作，Xin Peng和Xiuwei Qian设计实验和处理数据；没有目标企业具名作者或同项企业职责。致谢仅Boya Ji构建数据集，资助为深圳、港中大、香港RGC及C2004-23Y。已核摘要、完整作者/分工/资助/利益声明，全部技术正文和补充材料尚未逐段通读。"
       }
     ],
     "note": "已逐篇核对部分正式出版物的作者单位、资助和分工，当前书目、最早版本及剩余论文尚待独立对照，继续梳理。"
@@ -72429,7 +72470,18 @@ const facultyPaperAudits = {
       "https://arxiv.org/html/2607.07209v2",
       "https://arxiv.org/html/2610.41323v1",
       "https://eprint.iacr.org/2026/1273",
-      "https://eprint.iacr.org/2025/1340"
+      "https://eprint.iacr.org/2025/1340",
+      "https://eprint.iacr.org/2025/300",
+      "https://eprint.iacr.org/2024/1600",
+      "https://openreview.net/forum?id=yQcFniousM",
+      "https://eprint.iacr.org/2023/1900",
+      "https://dl.acm.org/doi/epdf/10.1145/3658644.3690264",
+      "https://eprint.iacr.org/2023/1574",
+      "https://eprint.iacr.org/2023/842",
+      "https://doi.org/10.1007/978-3-031-91098-2_11",
+      "https://doi.org/10.1145/3658644.3690264",
+      "https://doi.org/10.1007/978-3-031-58751-1_8",
+      "https://doi.org/10.4230/LIPIcs.ITCS.2024.103"
     ],
     "papers": [
       {
@@ -72501,9 +72553,44 @@ const facultyPaperAudits = {
         "year": 2025,
         "outcome": "no-evidence",
         "note": "IACR2025稿与IEEE S&P2026正式版按同一工作计1条；已读IACR摘要、作者单位、联系方式与历史元数据（2025-07-23 received、2025-12-04 revised）。全部作者署IIT Madras、港科大、北大及CMU，无范围企业作者。原文入口仅PDF，尚未核正文及致谢，不据元数据声称全文已核。"
+      },
+      {
+        "title": "Pseudorandom Functions with Weak Programming Privacy and Applications to Private Information Retrieval",
+        "url": "https://doi.org/10.1007/978-3-031-91098-2_11",
+        "year": 2025,
+        "outcome": "no-evidence",
+        "note": "已核IACR2025稿元数据及EUROCRYPT2025正式页的摘要、作者单位、2条技术注释和致谢。Ghoshal、Zhou、Shi署CMU，Bo Peng署北大；论文明确Peng在访问CMU期间贡献，并非企业实习说明。致谢Cisco、Samsung MSL等均非本库14家企业，未见范围企业作者。正式页为订阅预览，未读其完整技术正文；同一工作计1条。"
+      },
+      {
+        "title": "Pacmann: Efficient Private Approximate Nearest Neighbor Search",
+        "url": "https://eprint.iacr.org/2024/1600",
+        "year": 2024,
+        "outcome": "no-evidence",
+        "note": "IACR2024稿与ICLR2025论文按同一工作计1条。已核IACR摘要、作者单位及历史元数据，三名作者均署CMU；OpenReview正式记录列2025-01-22发布，确认同题同作者，并有双盲稿无致谢声明。未见范围企业作者；PDF正文及最终版致谢尚未读取，不能以双盲声明推出最终版没有资助。"
+      },
+      {
+        "title": "Conan: Distributed Proofs of Compliance for Anonymous Data Collection",
+        "url": "https://doi.org/10.1145/3658644.3690264",
+        "year": 2023,
+        "outcome": "no-evidence",
+        "note": "IACR2023/1900早稿旧题为Proof of Compliance for Anonymous, Unlinkable Messages，已与CCS2024正式论文合并为1项。已读IACR元数据、正式摘要及论文页1–2，三名作者署CMU，Zhou/Fanti另列IC3和CyLab Secure Blockchain Initiative；均非范围企业作者。正式元数据列NSF、ONR、DARPA资助。其余正文页和完整致谢尚未读取，不据学院项目联盟推定具名企业参与。"
+      },
+      {
+        "title": "Efficient Pre-processing PIR Without Public-Key Cryptography",
+        "url": "https://doi.org/10.1007/978-3-031-58751-1_8",
+        "year": 2023,
+        "outcome": "no-evidence",
+        "note": "IACR2023/1574稿与EUROCRYPT2024正式版合并为1项。已核公开正式HTML正文1–6节、技术注释、作者单位及致谢；三名作者全部署CMU，无范围企业作者。致谢为ONR、DARPA/SRI、Cisco、Samsung MSL和NSF等，不能形成范围内企业关系。PDF补充材料未读取，未把当前港科大任职倒推为写作时身份。"
+      },
+      {
+        "title": "Advanced Composition Theorems for Differential Obliviousness",
+        "url": "https://doi.org/10.4230/LIPIcs.ITCS.2024.103",
+        "year": 2023,
+        "outcome": "no-evidence",
+        "note": "IACR2023/842稿与ITCS2024正式版合并为1项。已核IACR摘要/完整作者单位/历史及DROPS正式摘要、作者详情、Funding。Zhou与Shi署CMU，Zhao与Chan署香港大学，均非范围企业作者；资助为ONR、Cisco、NSF、Packard、DARPA及香港RGC，无具名范围企业人员。公开入口仅PDF，未读取完整技术正文及其额外脚注。"
       }
     ],
-    "note": "已继续核查5项，累计10项。官方个人书目与独立DBLP目录已交叉；剩余论文与部分PDF正文、版本历史尚待核，继续保持梳理中。"
+    "note": "继续核查5项，官方书目与独立DBLP中同稿/正式版已按工作去重。尚有Piano、Mercury及名义2027工作的日期/版本缺口，保持梳理中；各项明确正文读取范围。"
   },
   "Q9AV25UAAAAJ": {
     "from": "2023-01-01",
@@ -72537,7 +72624,14 @@ const facultyPaperAudits = {
       "https://geardvfs.github.io/",
       "https://scholars.cityu.edu.hk/en/persons/zhenjili/supervised/",
       "https://scholars.cityu.edu.hk/en/studentTheses/mobile-based-human-computer-interaction-systems-with-energy-effic/",
-      "https://www.cs.cityu.edu.hk/~zhenjili/2023-MobiCom-GearDVFS.pdf"
+      "https://www.cs.cityu.edu.hk/~zhenjili/2023-MobiCom-GearDVFS.pdf",
+      "https://dl.acm.org/doi/10.1145/3774906.3802770",
+      "https://dl.acm.org/doi/10.1145/3795866.3844480",
+      "https://ieeexplore.ieee.org/document/11087622/authors",
+      "https://ieeexplore.ieee.org/document/11126981/authors",
+      "https://ieeexplore.ieee.org/document/11148834/authors",
+      "https://arxiv.org/abs/2412.09058v1",
+      "https://arxiv.org/abs/2412.09058"
     ],
     "papers": [
       {
@@ -72545,7 +72639,7 @@ const facultyPaperAudits = {
         "year": 2026,
         "url": "https://ieeexplore.ieee.org/document/11733478/authors",
         "outcome": "no-evidence",
-        "note": "2026-10-12在线，Jiesong Chen、Lixiang Han、Jiani Cao、Zhaoxi Yue、Zhenjiang Li五人全部署城大计算机系。IEEE正式Authors完整逐人单位已核读，未见14家目标企业作者。已核公开摘要与单位元数据，未核读PDF全文及致谢。导师本人课题组网页列Lixiang Han于2025博士毕业、现腾讯，尚无本项企业研究参与证据，不能把后续任职直接转移到本论文。"
+        "note": "已核2026-10-12 TMC作者单位，全部香港城市大学；另有2026-06-20四位共同作者的DVFSLM工作坊稿（不含Zhaoxi Yue），单位亦全部香港城市大学。正式扩展关系未读到声明，作为候选版本来源保留，不重复计算关系。两版原稿全文及致谢未通读。 TMC版的完整五人作者为Jiesong Chen、Lixiang Han、Jiani Cao、Zhaoxi Yue、Zhenjiang Li；不能按Han当前腾讯任职替代本篇城大单位。"
       },
       {
         "title": "Systematic Pruning and Acceleration for TinyML on Extremely Weak IoT Devices",
@@ -72602,8 +72696,50 @@ const facultyPaperAudits = {
         "year": 2023,
         "outcome": "lead",
         "note": "正式出版2023-07-10；本篇原出版单位及作者公开稿均明确Chengdong Lin双署城大与阿里达摩院，Kun Wang、Zhenjiang Li署城大，Yu Pu署阿里达摩院。城大博士论文目录明确Lin于2023-04-25获博士、李镇江指导，论文摘要包含相同workload-aware DVFS框架，研究在读期间已有；不可按7月出版日期断言届时仍在读，也不采用其后华为任职替换本篇单位。公开原稿首页无实习脚注，第13页致谢仅匿名审稿人/shepherd并列李镇江通讯作者。已读首页、结论/致谢及一页参考，未通读16页全文；仍缺学生在阿里同项研究的具名实习、项目职责或其他实质企业参与证据，保留线索。"
+      },
+      {
+        "title": "NeuroPath: Practically Adopting Motor Imagery Decoding through EEG Signals",
+        "url": "https://dl.acm.org/doi/10.1145/3774906.3802770",
+        "year": 2026,
+        "outcome": "no-evidence",
+        "note": "ACM于2026-05-10公开。已核公开正文、逐人单位及致谢：Jiani Cao、Kun Wang、Zhenjiang Li为香港城市大学，Yang Liu为佛罗里达州立大学。致谢仅香港RGC GRF CityU11205624和11213622，未见目标企业参与证据。"
+      },
+      {
+        "title": "NPUGen: NPU as KV Generator for Stable Long-Context Mobile LLM Inference",
+        "url": "https://dl.acm.org/doi/10.1145/3795866.3844480",
+        "year": 2026,
+        "outcome": "no-evidence",
+        "note": "ACM于2026-10-26公开。已核摘要及逐人单位：Kun Wang、Jiani Cao、Zhenjiang Li均为香港城市大学，未列目标企业作者。Qualcomm SoC仅实验设备平台，不能认定企业合作。原稿全文及致谢未通读。"
+      },
+      {
+        "title": "Spatio-Temporal Diffusion Model for Cellular Traffic Generation",
+        "url": "https://ieeexplore.ieee.org/document/11087622/authors",
+        "year": 2025,
+        "outcome": "no-evidence",
+        "note": "卷期2026年1月，首次在线2025-07-21。已核摘要、机构页资助及正式逐人单位：Xiaosi Liu为深圳大学；Xiaowen Xu、Zhidan Liu、Kaishun Wu为香港科技大学（广州）；Zhenjiang Li为香港城市大学。未列目标企业作者；NSFC、RGC及地方基金不能推成校企关系。原稿全文未通读。"
+      },
+      {
+        "title": "Towards Accurate Training Time Estimation for on-Device Heterogeneous Federated Learning",
+        "url": "https://ieeexplore.ieee.org/document/11126981/authors",
+        "year": 2025,
+        "outcome": "no-evidence",
+        "note": "卷期2026年1月，首次在线2025-08-15。已核摘要、机构页资助及逐人单位：Kun Wang与Zhenjiang Li为香港城市大学计算机系，Zimu Zhou为该校数据科学系；资助香港RGC GRF。未列目标企业作者。与LATTE2024的正式版本关系尚无已读原稿说明，不仅凭技术相似性认定同稿；原稿全文未通读。"
+      },
+      {
+        "title": "Bayesian Optimization for Online Bandit Model Partitioning in Split Federated Learning",
+        "url": "https://ieeexplore.ieee.org/document/11148834/authors",
+        "year": 2025,
+        "outcome": "no-evidence",
+        "note": "ICCC2025。已核摘要及逐人单位：Jun You、Jia Yan为香港科技大学（广州）智能交通学域；Liuqing Yang署该学域及香港科技大学电子及计算机工程系；Zhenjiang Li为香港城市大学。未列目标企业作者。与Adaptive Bayesian Optimization2026作者组一致，正式扩展声明未读到，候选版本链需谨慎去重；原稿全文及致谢未通读。"
+      },
+      {
+        "title": "AutoEmbed: LLM-driven Automated Software Development for Generic Embedded IoT Systems",
+        "url": "https://dl.acm.org/doi/10.1145/3774906.3800466",
+        "year": 2024,
+        "outcome": "no-evidence",
+        "note": "EmbedGenius预印本于2024-12-12公开；AutoEmbed正式版于2026-05-10公开。直接对照作者顺序、摘要方法、评测规模及全部关键指标一致，按同一工作保留一条。正式版单位均为香港城市大学或山东大学，公开正文及致谢未见目标企业参与证据。"
       }
     ],
-    "note": "继续逐项核读正式作者单位及可读原文，全部书目和版本仍待独立对照。"
+    "note": "第三批五篇；两个卷期2026期刊稿按首次在线改记2025。版本疑点明示，不以相似主题强行归并。"
   }
 };
