@@ -70140,7 +70140,16 @@ const facultyPaperAudits = {
       "https://dblp.org/pid/181/2626-10.html",
       "https://orcid.org/0000-0001-5855-3810",
       "https://fawnliu.github.io/project/guideme/",
-      "https://www.cs.cityu.edu.hk/~rynson/rs/rs.html"
+      "https://www.cs.cityu.edu.hk/~rynson/rs/rs.html",
+      "https://arxiv.org/html/2508.17754v1",
+      "https://openaccess.thecvf.com/content/CVPR2024/html/Li_Color_Shift_Estimation-and-Correction_for_Image_Enhancement_CVPR_2024_paper.html",
+      "https://arxiv.org/html/2405.17725",
+      "https://openaccess.thecvf.com/content/ICCV2023/html/Wang_Lighting_up_NeRF_via_Unsupervised_Decomposition_and_Enhancement_ICCV_2023_paper.html",
+      "https://arxiv.org/html/2307.10664",
+      "https://openaccess.thecvf.com/content/ICCV2023/html/Liu_Referring_Image_Segmentation_Using_Text_Supervision_ICCV_2023_paper.html",
+      "https://arxiv.org/html/2308.14575",
+      "https://arxiv.org/html/2301.03182",
+      "https://arxiv.org/html/2402.00341"
     ],
     "papers": [
       {
@@ -70230,9 +70239,51 @@ const facultyPaperAudits = {
         "outcome": "lead",
         "relationIds": [],
         "note": "CVPR 原文 Xin Tian 署华为技术，许可和 Rynson Lau 署香港城市大学且共同通讯。Lau 公开学生履历列 Tian 2023 已毕业，现任华为海思高级研究员。原文没有另一位具名学生，找不到能证明同项目在读阶段实研且有同篇企业员工的三方材料。"
+      },
+      {
+        "title": "DiffusionGS: Generative Search with Query Conditioned Diffusion in Kuaishou",
+        "url": "https://arxiv.org/html/2508.17754v1",
+        "year": 2025,
+        "outcome": "lead",
+        "note": "2025-08-25 首稿，第一作者 Qinyao Li 的具名脚注明确说明本项在快手实习期间完成，Ke Xu 以 kkangwing@gmail.com 和香港城市大学对应本人身份，Chenyi Lei 等列快手单位。尚未查得 Qinyao Li 同期在读学籍与具名导师，不能仅凭同篇通讯作者推定许可指导；因此留为线索。原稿 Received 5 June 2009 为模板残留，不用作首发日期。"
+      },
+      {
+        "title": "Color Shift Estimation-and-Correction for Image Enhancement",
+        "url": "https://arxiv.org/abs/2405.17725",
+        "year": 2024,
+        "outcome": "no-evidence",
+        "note": "CVPR 2024 正式题录与 arXiv 同四位作者原稿核对，Yiyu Li、Ke Xu、Gerhard Hancke、Rynson Lau 均署香港城市大学；致谢为香港创新科技署 ITF 资助，未见调查内企业具名参与。"
+      },
+      {
+        "title": "Lighting up NeRF via Unsupervised Decomposition and Enhancement",
+        "url": "https://arxiv.org/html/2307.10664",
+        "year": 2023,
+        "outcome": "no-evidence",
+        "note": "2023-07-20 首稿与 ICCV 2023 同名四作者版本归并。原稿中 Haoyuan Wang、Ke Xu、Rynson Lau 署香港城市大学，Xiaogang Xu 署浙江大学及之江实验室；未见调查内企业具名参与。后续同作者企业任职不用于倒推这篇。"
+      },
+      {
+        "title": "Referring Image Segmentation Using Text Supervision",
+        "url": "https://arxiv.org/html/2308.14575",
+        "year": 2023,
+        "outcome": "no-evidence",
+        "note": "2023-08-28 首稿与 ICCV 2023 正式版同八作者，原稿逐人单位为大连理工大学和香港城市大学；致谢列国家研发计划、中央高校经费和自然科学基金，未见调查内企业具名参与。"
+      },
+      {
+        "title": "Structure-Informed Shadow Removal Networks",
+        "url": "https://arxiv.org/abs/2301.03182",
+        "year": 2023,
+        "outcome": "no-evidence",
+        "note": "本人书目与 arXiv 原文同名八作者，2023 年首稿和更新版合为一项；本次核读正文没有查到目标企业具名研究参与。HTML 未完整显示作者单位脚注，故不据此声称所有作者都属于大学，也不作完整书目闭合依据。"
+      },
+      {
+        "title": "Recasting Regional Lighting for Shadow Removal",
+        "url": "https://arxiv.org/html/2402.00341",
+        "year": 2024,
+        "outcome": "no-evidence",
+        "note": "2024-02-01 公开原稿与 AAAI 2024 正式题目相同；六位作者署香港城市大学，原稿明确 Rynson Lau leads this project，Ke Xu 为共同通讯。致谢为校内 SRG 两项研究经费，未见目标企业具名参与。不能将共同通讯直接等同学生的博士指导。"
       }
     ],
-    "note": "许可于 2026 年入职中科大，早年按香港城市大学正式作品和该在读学生当期身份查。用自报 ORCID 和完整作者组排除同名 Ke Xu，逐篇查原文与学生的同一企业项目，待补完整公开书目。"
+    "note": "本批在用户指定的 Chrome 中逐篇核读原稿、正式出版页及本人书目。仅提交已读到原稿的六项增量，不以仅有摘要的其他书目充数；公开书目未穷尽，仍为梳理中。核查期保留 2023-01-01 至 2026-11-12。"
   },
   "ftIjnJkAAAAJ": {
     "from": "2023-01-01",
@@ -70377,7 +70428,10 @@ const facultyPaperAudits = {
       "https://doi.org/10.1109/TVCG.2024.3450699",
       "https://doi.org/10.1109/TVCG.2024.3370551",
       "https://doi.org/10.1111/cgf.15212",
-      "https://doi.org/10.1002/cav.2185"
+      "https://doi.org/10.1002/cav.2185",
+      "https://doi.org/10.1002/cav.2275",
+      "https://personal.ntu.edu.sg/yhe/index.html",
+      "https://github.com/Raining00/PGA-NeuS"
     ],
     "papers": [
       {
@@ -70645,8 +70699,67 @@ const facultyPaperAudits = {
         "year": 2023,
         "outcome": "no-evidence",
         "note": "Wiley 正式页记载 2023-05-16 首发，作者 Yunong Wang、Fei Hou、Wencheng Wang；将非矩形域泊松问题扩展至矩形，再结合代数多网格用 FFT 加速。页面提示有勘误，不另算新论文；公开摘要和数据声明可读，未读完整致谢，未见目标企业项目证据。"
+      },
+      {
+        "title": "Extracting Roads from Satellite Images via Enhancing Road Feature Investigation in Learning",
+        "url": "https://doi.org/10.1002/cav.2275",
+        "year": 2024,
+        "outcome": "no-evidence",
+        "note": "通过 ORCID 实名成果补出，此篇未在软件所精选论文页列出。Wiley 正式页记载 2024-06-12 首次上线，作者 Shiming Feng、Fei Hou、Jialu Chen、Wencheng Wang。以道路/非道路图块对比排除背景，再用条带卷积和注意力改善解码特征对齐。已核公开摘要、作者及数据声明；全文致谢未能读取，已读公开资料未见目标企业实研证据。"
       }
     ],
-    "note": "2026-11-28 通过不获焦点的 Chrome 窗口复核软件所中英文书目，以及 Wiley/IEEE 原始出版页；第一批新增六项，全文访问不足单独说明，尚未标完整。"
+    "note": "本批补漏一篇，尚有两篇出版社条目及全文证据待核，因此继续梳理中。"
+  },
+  "Tc65_YEAAAAJ": {
+    "from": "2023-01-01",
+    "through": "2026-11-12",
+    "exhausted": false,
+    "sources": [
+      "https://people.ucas.ac.cn/~wangwencheng",
+      "https://lcs.ios.ac.cn/~whn/",
+      "https://doi.org/10.1111/cgf.70294",
+      "https://doi.org/10.1109/TVCG.2024.3466242",
+      "https://doi.org/10.1111/cgf.15212",
+      "https://doi.org/10.1002/cav.2185",
+      "https://doi.org/10.1002/cav.2275"
+    ],
+    "papers": [
+      {
+        "title": "Adaptive Use of LBO Bases by Shape Feature Scales for High-Quality and Efficient Shape Correspondence",
+        "url": "https://doi.org/10.1111/cgf.70294",
+        "year": 2025,
+        "outcome": "no-evidence",
+        "note": "王文成为同篇正式作者，本轮已在 Chrome 核对出版社作者名单。Wiley 正式页记载 2025-11-30 首发，作者仅列 Chong Zhao、Wencheng Wang、Fei Hou；软件所书目虽仍标 accepted，但可按正式日期归档。方法以形状尺度为条件选择 LBO 基底。此次可核原始摘要和作者名单，全文与致谢未能读取，未在已读公开材料中发现目标企业证据，保留全书目梳理中。"
+      },
+      {
+        "title": "Reducing Search Regions for Fast Detection of Exact Point-to-Point Geodesic Paths on Meshes",
+        "url": "https://doi.org/10.1109/TVCG.2024.3466242",
+        "year": 2024,
+        "outcome": "no-evidence",
+        "note": "王文成为同篇正式作者，本轮已在 Chrome 核对出版社作者名单。IEEE 正式页记载 2024-09-23 首发、2025 年卷期，两版归并；作者 Shuai Ma、Wencheng Wang、Fei Hou。以简化网格近似测地线确定原网格搜索区域，和点云重建工作分列。公开摘要及引言未见目标企业证据；后续全文需登录，未将未读致谢认作无资助。"
+      },
+      {
+        "title": "Distinguishing Structures from Textures by Patch-based Contrasts around Pixels for High-quality and Efficient Texture Filtering",
+        "url": "https://doi.org/10.1111/cgf.15212",
+        "year": 2024,
+        "outcome": "no-evidence",
+        "note": "王文成为同篇正式作者，本轮已在 Chrome 核对出版社作者名单。Wiley 正式页记载 2024-11-04 首发、卷期标 October 2024，按上线年归档。作者 Shengchun Wang、Panpan Xu、Fei Hou、Wencheng Wang、Chong Zhao。通过邻域补丁的外观对比识别结构边缘并实时滤纹理；官方摘要给出代码 hefengxiyulu/MLPC。全文与完整致谢未读，已读公开材料未见目标企业实研证据。"
+      },
+      {
+        "title": "FFT-based Efficient Poisson Solver in Nonrectangular Domain",
+        "url": "https://doi.org/10.1002/cav.2185",
+        "year": 2023,
+        "outcome": "no-evidence",
+        "note": "王文成为同篇正式作者，本轮已在 Chrome 核对出版社作者名单。Wiley 正式页记载 2023-05-16 首发，作者 Yunong Wang、Fei Hou、Wencheng Wang；将非矩形域泊松问题扩展至矩形，再结合代数多网格用 FFT 加速。页面提示有勘误，不另算新论文；公开摘要和数据声明可读，未读完整致谢，未见目标企业项目证据。"
+      },
+      {
+        "title": "Extracting Roads from Satellite Images via Enhancing Road Feature Investigation in Learning",
+        "url": "https://doi.org/10.1002/cav.2275",
+        "year": 2024,
+        "outcome": "no-evidence",
+        "note": "王文成为同篇正式作者，本轮已在 Chrome 核对出版社作者名单。通过 ORCID 实名成果补出，此篇未在软件所精选论文页列出。Wiley 正式页记载 2024-06-12 首次上线，作者 Shiming Feng、Fei Hou、Jialu Chen、Wencheng Wang。以道路/非道路图块对比排除背景，再用条带卷积和注意力改善解码特征对齐。已核公开摘要、作者及数据声明；全文致谢未能读取，已读公开资料未见目标企业实研证据。"
+      }
+    ],
+    "note": "第一批核查与侯飞共同发表的五篇正式作品。国科大导师页明确研究员、博士生导师，并实名列赵冲、马帅、王盛春、封士明等学生。个人实验室主页最新书目停留约2020，不能用该页面视作当前全书目已经完整。"
   }
 };
