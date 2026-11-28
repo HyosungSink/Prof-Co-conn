@@ -71221,7 +71221,22 @@ const facultyPaperAudits = {
       "https://ieeexplore.ieee.org/document/10228886/authors",
       "https://ieeexplore.ieee.org/document/11225896/authors",
       "https://ieeexplore.ieee.org/document/11488266/authors",
-      "https://ieeexplore.ieee.org/document/11587522/authors"
+      "https://ieeexplore.ieee.org/document/11587522/authors",
+      "https://scholars.cityu.edu.hk/en/publications/adalos-a-domain-adaptive-uwb-nlos-identification-for-dynamic-sett/",
+      "https://scholars.cityu.edu.hk/en/publications/adaptive-resource-allocation-and-mode-switching-for-d2d-networks-/",
+      "https://scholars.cityu.edu.hk/en/publications/authentication-framework-with-enhanced-privacy-and-batch-verifiab/",
+      "https://scholars.cityu.edu.hk/en/publications/efficient-microservice-deployment-in-the-edge-cloud-networks-with/",
+      "https://scholars.cityu.edu.hk/en/publications/camera-planning-for-physical-safety-of-outdoor-electronic-devices/",
+      "https://doi.org/10.1109/JIOT.2025.3575562",
+      "https://doi.org/10.1109/OJVT.2024.3519135",
+      "https://doi.org/10.1109/TVT.2025.3587756",
+      "https://doi.org/10.1109/ACCESS.2024.3461149",
+      "https://doi.org/10.1109/JAS.2025.125129",
+      "https://ieeexplore.ieee.org/document/11020648/authors",
+      "https://ieeexplore.ieee.org/document/10804206/authors",
+      "https://ieeexplore.ieee.org/document/11077762/authors",
+      "https://ieeexplore.ieee.org/document/10680533/authors",
+      "https://ieeexplore.ieee.org/document/10916675/authors"
     ],
     "papers": [
       {
@@ -71377,9 +71392,44 @@ const facultyPaperAudits = {
         "year": 2026,
         "outcome": "no-evidence",
         "note": "ICC2026官方题录与IEEE Authors完整单位核读：Morgana Mo Zhou、Zhifu Zhang、Hao Liu、Gerhard Hancke属城大，Yucheng Liu和Jia Zhou属鹏城实验室。没有14家企业作者；校方资助为RGC和鹏城项目，不把cloud-hosted测试设施当云厂商关系。"
+      },
+      {
+        "title": "AdaLOS: A Domain Adaptive UWB NLOS Identification for Dynamic Settings",
+        "url": "https://ieeexplore.ieee.org/document/11020648/authors",
+        "year": 2025,
+        "outcome": "no-evidence",
+        "note": "2025-06-02在线发表，IEEE Authors页四作者Raphael Nkrow、Dutliff Boshoff、Bruno Silva、Gerhard Hancke全部署城大计算机系。Boshoff传记中的2022年VitruvianMD访研不属本项同期目标企业证据；无14家企业作者。"
+      },
+      {
+        "title": "Adaptive Resource Allocation and Mode Switching for D2D Networks with Imperfect CSI in AGV-Based Factory Automation",
+        "url": "https://ieeexplore.ieee.org/document/10804206/authors",
+        "year": 2024,
+        "outcome": "no-evidence",
+        "note": "2024-12-16在线首发、2025出卷。IEEE Authors完整单位和传记：Safiu Gbadamosi属尼日利亚Federal University of Technology Minna，Gerhard Hancke属城大且兼Pretoria，Adnan Abu-Mahfouz属Pretoria和南非CSIR；全部非目标企业。Hancke的2002/2003 Pretoria与2009 Cambridge学历明确是本人，不能仅因南非合作假设同名。"
+      },
+      {
+        "title": "Authentication Framework with Enhanced Privacy and Batch Verifiable Message Sharing in VANETs",
+        "url": "https://ieeexplore.ieee.org/document/11077762/authors",
+        "year": 2025,
+        "outcome": "no-evidence",
+        "note": "2025-07-10早发、12月出卷，IEEE Authors逐人：Sujash Naskar、Tingting Zhang、Mikael Gidlund属Mid Sweden University，Carlo Brunetta属Simula UiB，Gerhard Hancke属城大；未见范围内企业作者。校方资助为瑞典Knowledge Foundation NIIT，不作企业关系。"
+      },
+      {
+        "title": "Efficient Microservice Deployment in the Edge-Cloud Networks with Policy-Gradient Reinforcement Learning",
+        "url": "https://ieeexplore.ieee.org/document/10680533/authors",
+        "year": 2024,
+        "outcome": "no-evidence",
+        "note": "2024-09-16早发。机构库写Gerhard P. Jr. HANKE，IEEE也写Hanke Jr.，但同文正式传记明确2002/2003 Pretoria学历、2009 Cambridge博士、现城大计算机系教授，足以对应本名录Hancke，解除姓名变体疑问。Kevin Afachao属Pretoria在读硕士，Adnan Abu-Mahfouz属Pretoria/CSIR，Hancke属城大；无目标企业作者。不因Edge-Cloud标题推定云厂商参与。"
+      },
+      {
+        "title": "Camera Planning for Physical Safety of Outdoor Electronic Devices: Perspective and Analysis",
+        "url": "https://ieeexplore.ieee.org/document/10916675/authors",
+        "year": 2025,
+        "outcome": "no-evidence",
+        "note": "2025-03-07早发、8月出卷，IEEE Authors完整逐人八作者单位为南京农业大学、Lincoln大学、城大、江苏省农科院、南京大学和BITS Pilani；未见14家企业作者。作者Qin Su、Lei Shu、Gerhard Hancke、Kai Huang、Edmond Nurellari、Qingsong Zhao、Nikumani Choudhury、Anakhi Hazarika均已逐人核读，校方资助NSFC62072248。"
       }
     ],
-    "note": "本批5篇均经真实Chrome最小化自有窗口、公开出版社逐人完整作者单位核读。所有后测minimized+focused:false，关闭自有tab，无原生输入或下载。2023 ChirpKey及2025 TMC扩展保留来源，两项不产生重复关系；未宣称穷尽书目。"
+    "note": "本批5篇真实Chrome最小化窗口公开题录和IEEE Authors完整单位核读，所有检查minimized+focused:false。一次DOI导航超时后仍minimized+false且原文已载入，没有前台操作、下载或markHandoff，已关自有标签。尚未穷尽书目。"
   },
   "jQqTdHwAAAAJ": {
     "from": "2023-01-01",
@@ -71400,7 +71450,10 @@ const facultyPaperAudits = {
       "https://dl.acm.org/doi/10.1145/3772363.3798318",
       "https://dl.acm.org/doi/epdf/10.1145/3772363.3798318",
       "https://dl.acm.org/doi/10.1145/3830398.3830662",
-      "https://dl.acm.org/doi/epdf/10.1145/3830398.3830662"
+      "https://dl.acm.org/doi/epdf/10.1145/3830398.3830662",
+      "https://orcid.org/0000-0002-8805-0728",
+      "https://arxiv.org/html/2402.12637v1",
+      "https://arxiv.org/html/2410.02232v2"
     ],
     "papers": [
       {
@@ -71408,7 +71461,7 @@ const facultyPaperAudits = {
         "url": "https://doi.org/10.1145/3622812",
         "year": 2023,
         "outcome": "no-evidence",
-        "note": "Chrome 中读取 ACM 原出版页及作者单位：Ishan Bhanuka、Lionel Parreaux 为 HKUST，David Binder、Jonathan Immanuel Brachthäuser 为图宾根大学；出版日期 2023-10-16。未见14家范围企业署名作者，现有证据不构成关系。官方导师页列 Ishan 为2022–2024 MPhil学生；arXiv 2402.12637是同文后发技术报告，不另计。"
+        "note": "正式ACM记录出版2023-10-16；Ishan Bhanuka、Lionel Parreaux为HKUST，David Binder、Jonathan Immanuel Brachthäuser为图宾根大学。导师页列Ishan为2022–2024 MPhil学生。同文后发技术报告arXiv2402.12637v1的完整正文、附录及八条脚注已补核，未见14家范围企业、实习或同项目企业参与说明；报告未列独立致谢标题。不将技术报告另计研究关系。"
       },
       {
         "title": "super-Charging Object-Oriented Programming Through Precise Typing of Open Recursion",
@@ -71429,7 +71482,7 @@ const facultyPaperAudits = {
         "url": "https://doi.org/10.1145/3674634",
         "year": 2024,
         "outcome": "no-evidence",
-        "note": "Chrome 中读取 ACM 原出版页：Yijia Chen、Lionel Parreaux均为HKUST；出版日期2024-08-15。导师页列Chen为2022年起博士生；未见14家范围企业署名作者，不能确认关系。arXiv 2410.02232技术报告为同文版本，不另计。"
+        "note": "正式稿2024-08-15，Yijia Chen、Lionel Parreaux均署HKUST，导师页列Chen为2022年起博士。已补核同文技术报告arXiv2410.02232v2（2025-10-14更新）的正文、附录及十二条脚注，未见目标企业实习或同项目参与说明。性能表中的Minimax_lh是基准程序名，不能误判为MiniMax企业；报告无独立致谢标题，同文不重复计。"
       },
       {
         "title": "The Ultimate Conditional Syntax",
@@ -71478,21 +71531,21 @@ const facultyPaperAudits = {
         "url": "https://doi.org/10.1145/3763144",
         "year": 2025,
         "outcome": "no-evidence",
-        "note": "在自己最小化Chrome窗口通过正式ACM出版页核读完整作者单位（DOM Contributors）及出版日期2025-10-09，处于截止日2026-11-12内。Cunyuan Gao和Lionel Parreaux均为HKUST；全名单未见14家范围企业署名作者，不能确认范围内教师—学生—企业同文关系。本项核读的是出版页作者/机构与公开书目信息，未声称读过受限全文或未见的实习脚注。"
+        "note": "正式稿2025-10-09，Cunyuan Gao和Lionel Parreaux均署HKUST。完整作者单位、原出版社HTML正文、九条注释及致谢已核；致谢为审稿意见、同学协助及artifact帮助，未出现14家范围企业人员、实习或同项目参与证据。"
       },
       {
         "title": "The Simple Essence of Boolean-Algebraic Subtyping: Semantic Soundness for Algebraic Union, Intersection, Negation, and Equi-recursive Types",
         "url": "https://doi.org/10.1145/3776689",
         "year": 2026,
         "outcome": "no-evidence",
-        "note": "在自己最小化Chrome窗口通过正式ACM出版页核读完整作者单位（DOM Contributors）及出版日期2026-01-08，处于截止日2026-11-12内。Chun Yin Chau和Lionel Parreaux均为HKUST；全名单未见14家范围企业署名作者，不能确认范围内教师—学生—企业同文关系。本项核读的是出版页作者/机构与公开书目信息，未声称读过受限全文或未见的实习脚注。"
+        "note": "正式稿2026-01-08，Chun Yin Chau和Lionel Parreaux均署HKUST。已核原出版社完整HTML正文、十条注释及致谢，致谢为评审和学术反馈；未见14家范围企业、学生实习或在企业完成同项研究的说明。"
       },
       {
         "title": "First-Class Constrained Types: Elaboration, Type Inference, Approximation, and a Characterization of Termination",
         "url": "https://doi.org/10.1145/3828701",
         "year": 2026,
         "outcome": "no-evidence",
-        "note": "在自己最小化Chrome窗口通过正式ACM出版页核读完整作者单位（DOM Contributors）及出版日期2026-08-17，处于截止日2026-11-12内。Chun Kit Lam和Lionel Parreaux为HKUST，Florent Ferrari为ENS de Lyon；全名单未见14家范围企业署名作者，不能确认范围内教师—学生—企业同文关系。本项核读的是出版页作者/机构与公开书目信息，未声称读过受限全文或未见的实习脚注。"
+        "note": "正式稿2026-08-17，Chun Kit Lam和Lionel Parreaux为HKUST，Florent Ferrari为ENS de Lyon。原出版社完整HTML正文、七条注释及致谢已核，致谢列香港研资局26208821部分资助；未见14家范围企业人员或同项学生实研参与证据，不能把公共科研经费当作企业合作。"
       },
       {
         "title": "A Simple Recipe for Writing Decent Recursive Descent Parsers (Pearl/Brave New Idea)",
@@ -71509,7 +71562,7 @@ const facultyPaperAudits = {
         "note": "真实最小化Chrome核读ACM正式出版页和原始eReader第1–2页。CHI EA版10.1145/3772363.3798318出版2026-04-13，作者Luyu Cheng、Lionel Parreaux为HKUST，Bairui Su为NYU；UIST版10.1145/3830398.3830662出版2026-11-01，在此前3人基础上新增ETH Zürich的April Yi Wang。两版均无14家范围企业署名作者。两份原文前2页描述同一Recho系统及echo把运行结果写回源文件注释的架构，CHI稿列初步评估计划，UIST稿已有8人研究。保守按同一工作的初步/正式稿只记1条，保留两DOI；未发现明确版本声明，不仅凭同题/DOI猜测独立工作，也未声称读完全部页。"
       }
     ],
-    "note": "第三批2个去重工作。已观察的官方Selected与DBLP中2023–2026完整论文/预印本候选已逐项处理：正式论文15个工作（8+5+2），附属artifact和技术报告不重复计；尚缺可读Google Scholar或等效独立完整书目闭合，维持partial。"
+    "note": "本批补齐五项已登记论文的公开正文、脚注与致谢，不新增论文或关系。官方书目、DBLP与ORCID已交叉对照，仍继续补核其余原文，保持partial。"
   },
   "HycDtOMAAAAJ": {
     "from": "2023-01-01",
@@ -71581,7 +71634,12 @@ const facultyPaperAudits = {
       "https://arxiv.org/html/2503.23284v1",
       "https://arxiv.org/abs/2307.11335",
       "https://arxiv.org/html/2307.11335v1",
-      "https://wbhu.github.io/projects/Tri-MipRF/index.html"
+      "https://wbhu.github.io/projects/Tri-MipRF/index.html",
+      "https://openreview.net/profile?id=~Henglei_Lv1",
+      "https://geometrylearning.com/cn/",
+      "https://github.com/sagileo",
+      "https://github.com/IGLICT/GSHeadRelight",
+      "https://github.com/IGLICT/GSHeadRelight/commit/6a95706d686f75874ac3cafb82a187e9ccbd8f6b"
     ],
     "papers": [
       {
@@ -71596,14 +71654,14 @@ const facultyPaperAudits = {
         "url": "https://dl.acm.org/doi/10.1145/3721238.3730614",
         "year": 2025,
         "outcome": "lead",
-        "note": "已读取ACM正式公开HTML的作者、核心方法与完整致谢，2025-07-27出版，区别2026后上传arXiv版本。统一神经光辐射传输的高斯人头重光照；原文完整致谢列快手与CCF-快手大模型基金，但资助不能单独确证。项目页明确Henglei Lv署UCAS/计算所/雄安创新院，Jianzhu Guo、Xiaoqiang Liu、Pengfei Wan、Di Zhang署快手，高林为通讯作者。第一作者目前官网仅项目清单，未列具名导师及本项实习说明，尚缺同期学籍/正式指导和同项目企业参与方式。"
+        "note": "正式稿2025-07-27、项目页同七作者，具名快手作者为Jianzhu Guo、Xiaoqiang Liu、Pengfei Wan、Di Zhang。已补核Henglei Lv的同期在读及指导：OpenReview具名履历列ICT博士2024–2028、博士导师Lin Gao同期；高林本人中文主页在读博士名单列吕恒磊。公开代码IGLICT/GSHeadRelight以lvhenglei22s为联系人；原始提交6a95706（2025-08-14）由sagileo发布，账户本人页明确Henglei Lv、UCAS博士及同一邮箱，证明其参与本项训练/推理代码发布，不能把包含基础库的整批提交都称为其原创。论文致谢有快手及CCF-快手基金，但尚缺企业方同项项目职责或实习/联培说明，不仅凭共同作者与基金升级，保持线索。"
       },
       {
         "title": "JointLight: Human-Centric Video Relighting with Asynchronous RGB-Irradiance Joint Modeling",
         "url": "https://arxiv.org/html/2610.29780v1",
         "year": 2026,
         "outcome": "lead",
-        "note": "arXiv原始记录2026-10-21v1明确关联正式DOI10.1145/3829340.3842252，因此仍在11/12截止范围；已读取原稿公开HTML的作者、核心方法与完整致谢。异步RGB/辐照度联合去噪及synthetic-to-real域匹配，与GSHeadRelight的高斯头模型是独立研究。Henglei Lv、Yichen Wang署计算所/UCAS，Xiaoqiang Liu、Haoxian Zhang、Pengfei Wan署快手，高林通讯；完整致谢为国自然、北京重大项目、RoyalSociety和计算所基金。原文无本项实习脚注，导师和学生本项参与方式未闭合，保持线索。"
+        "note": "2026-10-21首稿与正式DOI10.1145/3829340.3842252明确互链；Henglei Lv、Yichen Wang署计算所/UCAS，Xiaoqiang Liu、Haoxian Zhang、Pengfei Wan署快手，高林通讯。已补核Henglei Lv在2024–2028为ICT在读博士，具名导师Lin Gao，导师本人在读名单也列吕恒磊，覆盖本稿时间。本文与GSHeadRelight为不同研究，不能把另一项目的代码贡献、资助或参与方式迁移到JointLight；原稿无本项实习脚注，仍缺具名对应企业实研方式，保持线索。"
       },
       {
         "title": "SketchVideo: Sketch-based Video Generation and Editing",
