@@ -70157,7 +70157,10 @@ const facultyPaperAudits = {
       "https://openaccess.thecvf.com/content/ICCV2023/papers/Xu_Learning_Image_Harmonization_in_the_Linear_Color_Space_ICCV_2023_paper.pdf",
       "https://ojs.aaai.org/index.php/AAAI/article/view/28148",
       "https://ojs.aaai.org/index.php/AAAI/article/view/28450",
-      "https://link.springer.com/article/10.1007/s11263-023-01838-2"
+      "https://link.springer.com/article/10.1007/s11263-023-01838-2",
+      "https://zhengdong.site/projects/SAILOR/",
+      "https://zhengdong.site/",
+      "https://zdlarry.github.io/projects/GSSHuman"
     ],
     "papers": [
       {
@@ -70324,9 +70327,23 @@ const facultyPaperAudits = {
         "year": 2023,
         "outcome": "no-evidence",
         "note": "Springer 正式全文 2023-07-12 上线，七位作者分别列大连理工大学、香港城市大学、西北工业大学；致谢为国家研发计划、自然科学基金及大连青年项目，未见范围内企业具名参与。本人书目及原文的 OPNet 对应，不把参考文献中的其他伪装目标论文作为本篇版本。"
+      },
+      {
+        "title": "SAILOR: Synergizing Radiance and Occupancy Fields for Live Human Performance Capture",
+        "url": "https://zhengdong.site/projects/SAILOR/",
+        "year": 2023,
+        "outcome": "no-evidence",
+        "note": "SIGGRAPH Asia 2023 同项第一作者项目页逐人列浙江大学、香港城市大学、港中大（深圳）及 Point Spread，后者在14家企业范围外；未见调查内企业研究参与。作者董政的公开履历列2019-09至2025-03浙江大学博士、导师许威威和Rynson Lau，不能迁移为许可指导。该项和2024 GSSHuman设计方法不同。"
+      },
+      {
+        "title": "Gaussian Surfel Splatting for Live Human Performance Capture",
+        "url": "https://zdlarry.github.io/projects/GSSHuman",
+        "year": 2024,
+        "outcome": "no-evidence",
+        "note": "SIGGRAPH Asia 2024 作者正式项目页逐人署浙江大学和香港城市大学；董政、Yaoan Gao、Hujun Bao、Weiwei Xu属浙大，许可、Rynson Lau属城大。方法为PRNet/SPNet点云和二维高斯surfel，明确把2023 SAILOR列为前序深度去噪组件，两篇分列。未见范围内企业参与，Azure Kinect是采集设备。"
       }
     ],
-    "note": "第二批补核两篇 CVF 正式全文、两篇 AAAI 出版社完整作者单位元数据及一篇 IJCV 正式全文，精确区分本人书目别名。新调用均用真实 Chrome 后台只读页面；原生 PDF 下载曾触发焦点变化，已即时关闭本代理标签并停止下载，随后只读 HTML 核查窗口保持后台。未完成整期书目。"
+    "note": "这一小批核读作者原始项目页与论文正文中的方法摘要及完整单位声明；未下载新的PDF。另三篇题录因不足以判断全文披露，单独待核，没有计成已读全文。"
   },
   "ftIjnJkAAAAJ": {
     "from": "2023-01-01",
@@ -70770,7 +70787,12 @@ const facultyPaperAudits = {
       "https://ieeexplore.ieee.org/document/10716804/authors",
       "https://ieeexplore.ieee.org/document/10824954/authors",
       "https://arxiv.org/html/2310.03431v1",
-      "https://arxiv.org/html/2408.17284v1"
+      "https://arxiv.org/html/2408.17284v1",
+      "https://arxiv.org/html/2303.15368v1",
+      "https://arxiv.org/html/2506.02938v1",
+      "https://arxiv.org/html/2411.05362v1",
+      "https://arxiv.org/html/2406.00346v1",
+      "https://arxiv.org/html/2505.23469v1"
     ],
     "papers": [
       {
@@ -70842,9 +70864,44 @@ const facultyPaperAudits = {
         "year": 2024,
         "outcome": "no-evidence",
         "note": "2024-08-30 首稿与2025 TVCG 10.1109/TVCG.2025.3588659 同篇。以自适应权重损失和拓扑修正改进 DCUDF，属于后续独立算法。原稿把张哲斌明确署OPPO美国研究中心，其余署软件所、国科大与南洋理工；OPPO在范围外，未见目标企业实研。"
+      },
+      {
+        "title": "2S-UDF: A Novel Two-stage UDF Learning Method for Robust Non-watertight Model Reconstruction from Multi-view Images",
+        "url": "https://arxiv.org/html/2303.15368v1",
+        "year": 2023,
+        "outcome": "no-evidence",
+        "note": "2023-03-27 首稿旧名 NeUDF，后改2S-UDF并于CVPR2024正式发表，同一编号版本并项。首稿王文成署软件所，其他作者亦署软件所或南洋理工。以近似无偏、遮挡感知的密度函数学习无符号距离场；未见目标企业具名参与。"
+      },
+      {
+        "title": "MIND: Material Interface Generation from UDFs for Non-Manifold Surface Reconstruction",
+        "url": "https://arxiv.org/html/2506.02938v1",
+        "year": 2025,
+        "outcome": "no-evidence",
+        "note": "2025-06-03 原稿与NeurIPS2025正式版同篇。构建多标签全局场及材料界面提取非流形曲面，区别DCUDF的双覆盖。逐人单位仅软件所/国科大、石溪大学、南洋理工，未见目标企业具名参与。"
+      },
+      {
+        "title": "From Transparent to Opaque: Rethinking Neural Implicit Surfaces with α-NeuS",
+        "url": "https://arxiv.org/html/2411.05362v1",
+        "year": 2024,
+        "outcome": "no-evidence",
+        "note": "2024-11-08 首稿与NeurIPS2024同篇。把透明表面对应的局部极小值与不透明零等值面统一重建；张浩然、陈序辉、侯飞、王文成均署软件所/国科大，明确企业作者陈谦署商汤研究院，商汤不在14家公司范围。未见目标企业具名参与。"
+      },
+      {
+        "title": "Details Enhancement in Unsigned Distance Field Learning for High-fidelity 3D Surface Reconstruction",
+        "url": "https://arxiv.org/html/2406.00346v1",
+        "year": 2024,
+        "outcome": "no-evidence",
+        "note": "2024-06-01 首稿与AAAI2025正式版同篇。以法向对齐、SIREN、加权Eikonal约束增强未定向点云的细节。王文成与徐骋、侯飞同署软件所，企业作者张哲斌明确为InnoPeak Technology（范围外）；未见目标企业项目。"
+      },
+      {
+        "title": "A Divide-and-Conquer Approach for Global Orientation of Non-Watertight Scene-Level Point Clouds Using 0-1 Integer Optimization",
+        "url": "https://arxiv.org/html/2505.23469v1",
+        "year": 2025,
+        "outcome": "no-evidence",
+        "note": "2025-05-29 首稿与SIGGRAPH/TOG2025正式稿同篇。作者单位仅软件所/国科大、西澳大学、南洋理工；原稿完整致谢为国家重点研发计划、软件所基础/重大项目、新加坡教育部项目，未列范围内企业。先分块定向，再以0-1整数优化整合，区别其他隐式场提取作品。"
       }
     ],
-    "note": "第二批继续核查。ORCID实名学籍和研究所相符；2023卷的两篇骨架/叶状Reeb工作，DOI含2022且首发日期仍待查。2026-12卷的Semi-Implicit Pairwise Descent需核对首次公开全文是否在截止前，因此不直接纳入。"
+    "note": "第三小批：在后台Chrome读取五篇原始arXiv HTML，初稿/会议/期刊版按同一作品合并，未宣告全书目完整。"
   },
   "jrGRNJUAAAAJ": {
     "from": "2023-01-01",
@@ -70859,7 +70916,10 @@ const facultyPaperAudits = {
       "https://scholars.cityu.edu.hk/en/publications/to-cooperate-or-not-to-cooperate-a-systematic-review-and-meta-ana/",
       "https://doi.org/10.14722/ndss.2025.240036",
       "https://scholars.cityu.edu.hk/en/publications/redoubt-duo-safety-validation-for-autonomous-vehicle-motion-plann/",
-      "https://openaccess.thecvf.com/content/ICCV2025/html/Li_Global_Regulation_and_Excitation_via_Attention_Tuning_for_Stereo_Matching_ICCV_2025_paper.html"
+      "https://openaccess.thecvf.com/content/ICCV2025/html/Li_Global_Regulation_and_Excitation_via_Attention_Tuning_for_Stereo_Matching_ICCV_2025_paper.html",
+      "https://ieeexplore.ieee.org/document/10849905/authors",
+      "https://doi.org/10.1109/MIPR67560.2025.00043",
+      "https://doi.org/10.1109/IE64880.2025.11130132"
     ],
     "papers": [
       {
@@ -70889,6 +70949,27 @@ const facultyPaperAudits = {
         "year": 2025,
         "outcome": "no-evidence",
         "note": "CVF 正式页与城大库同六位作者、ICCV2025页25539–25549，库中列 GRF11210622。机构库明确提示原稿机构信息不足，所以没有把部门归属当作全员任职。此次核对题录、摘要、原论文链接及资金记录；PDF未在本轮成功渲染，不能声称已读完整单位或全文，暂未见14家目标企业实研证据。"
+      },
+      {
+        "title": "360LiveCast: A Low-Latency and Bandwidth-Efficient Multicast Framework for Live 360 Video",
+        "url": "https://doi.org/10.1109/MIPR67560.2025.00043",
+        "year": 2025,
+        "outcome": "no-evidence",
+        "note": "IEEE 原始 Authors 页逐人列 Lingzhi Zhao、Bo Chen、Klara Nahrstedt 署 UIUC，Qian Zhou 署香港城市大学；Xplore登记日期2025-11-11，MIPR2025同一作品。大学机构库记录 NSF 三项资助。未见14家目标企业具名作者，未将实验网络或硬件供应商视作合作。"
+      },
+      {
+        "title": "Improving Multi-Camera View Recommendation with Temporal and Camera Embedding",
+        "url": "https://doi.org/10.1109/IE64880.2025.11130132",
+        "year": 2025,
+        "outcome": "no-evidence",
+        "note": "IEEE原始 Authors 页三位作者 Kuan-Ying Lee、Qian Zhou、Klara Nahrstedt 全部署 UIUC，Xplore登记2025-08-26；城大正式库将此篇纳入现任教师完整成果。未把现职倒推为当期任职；公开作者机构和NSF资助未见14家目标企业。"
+      },
+      {
+        "title": "Pseudo Dataset Generation for Out-of-domain Multi-Camera View Recommendation",
+        "url": "https://doi.org/10.1109/VCIP63160.2024.10849905",
+        "year": 2025,
+        "outcome": "no-evidence",
+        "note": "会议名为VCIP2024，但IEEE明确2025-01-27加入Xplore；未查到更早公开全文，按可核上线年归档。IEEE Authors 页列 Kuan-Ying Lee、Klara Nahrstedt 为UIUC，Qian Zhou为城大，三人均学术单位。研究由常规剪辑视频构造伪多机位标签，区别于2025时序和机位嵌入算法，暂未见14家目标企业参与证据。"
       }
     ],
     "note": "首批核查：港城大正式页的 Google Scholar 与 ORCID 同时确认周謙身份，列助理教授且接受博士生。完整机构目录36项含6项专利和早年论文，专利不作论文计数；仍有未读原稿，暂标梳理中。所有本批来源在 Chrome 后台打开并记录，普通来源标签已关。"
