@@ -71000,7 +71000,10 @@ const facultyPaperAudits = {
       "https://openaccess.thecvf.com/content/ICCV2025/html/Li_Global_Regulation_and_Excitation_via_Attention_Tuning_for_Stereo_Matching_ICCV_2025_paper.html",
       "https://ieeexplore.ieee.org/document/10849905/authors",
       "https://doi.org/10.1109/MIPR67560.2025.00043",
-      "https://doi.org/10.1109/IE64880.2025.11130132"
+      "https://doi.org/10.1109/IE64880.2025.11130132",
+      "https://ieeexplore.ieee.org/document/10473489/authors#authors",
+      "https://ieeexplore.ieee.org/document/10473518/authors#authors",
+      "https://ieeexplore.ieee.org/document/10473507/authors#authors"
     ],
     "papers": [
       {
@@ -71048,9 +71051,30 @@ const facultyPaperAudits = {
       {
         "title": "Pseudo Dataset Generation for Out-of-domain Multi-Camera View Recommendation",
         "url": "https://doi.org/10.1109/VCIP63160.2024.10849905",
-        "year": 2025,
+        "year": 2024,
         "outcome": "no-evidence",
-        "note": "会议名为VCIP2024，但IEEE明确2025-01-27加入Xplore；未查到更早公开全文，按可核上线年归档。IEEE Authors 页列 Kuan-Ying Lee、Klara Nahrstedt 为UIUC，Qian Zhou为城大，三人均学术单位。研究由常规剪辑视频构造伪多机位标签，区别于2025时序和机位嵌入算法，暂未见14家目标企业参与证据。"
+        "note": "IEEE将本篇列为2024年12月VCIP正式会议论文，2025-01-27字段是Date Added to IEEE Xplore（进入索引日），不能等同首次公开日，现把年份归还2024并区分登记时间。完整Authors页列 Kuan-Ying Lee、Klara Nahrstedt 为UIUC，Qian Zhou为城大；三人均学术单位。研究从剪辑视频生成伪多机位标签，不与2025时序嵌入工作并项，未见14家企业实研证据。"
+      },
+      {
+        "title": "360TripleView: 360-Degree Video View Management System Driven by Convergence Value of Viewing Preferences",
+        "url": "https://doi.org/10.1109/ISM59092.2023.00010",
+        "year": 2023,
+        "outcome": "no-evidence",
+        "note": "IEEE同一作品完整Authors页六位作者仅署UIUC与马萨诸塞大学阿默斯特分校，未见14家目标企业。会议实际为2023，Xplore另标2024-03-20才登记，不把索引登记日当作会议论文首次公开日。研究是每帧在人工与算法视点之间选择，并非SAVG360流式编码或多播LiveCast。"
+      },
+      {
+        "title": "Interactive Scene Graph Analysis for Future Intelligent Teleconferencing Systems",
+        "url": "https://doi.org/10.1109/ISM59092.2023.00048",
+        "year": 2023,
+        "outcome": "no-evidence",
+        "note": "IEEE完整Authors页十一位作者分别属于UIUC、马萨诸塞大学阿默斯特分校、新泽西理工学院，未见14家目标企业。ISM2023正式论文，Xplore登记为2024-03-20，登记日期不取代会议实际年份。研究在线会议中人的主动行为与被动环境的场景图，不与全景视点管理合并。"
+      },
+      {
+        "title": "SAVG360: Saliency-aware Viewport-guidance-enabled 360-video Streaming System",
+        "url": "https://doi.org/10.1109/ISM59092.2023.00011",
+        "year": 2023,
+        "outcome": "no-evidence",
+        "note": "IEEE同篇完整Authors页七位作者均署UIUC；ISM2023会议，2024-03-20为进入Xplore时间。未见14家目标企业具名参与。系统把对象检测、视点推荐和流式传输结合，区别于同会议360TripleView的视点模式选择机制。"
       }
     ],
     "note": "首批核查：港城大正式页的 Google Scholar 与 ORCID 同时确认周謙身份，列助理教授且接受博士生。完整机构目录36项含6项专利和早年论文，专利不作论文计数；仍有未读原稿，暂标梳理中。所有本批来源在 Chrome 后台打开并记录，普通来源标签已关。"
