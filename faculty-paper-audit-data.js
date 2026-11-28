@@ -70531,7 +70531,18 @@ const facultyPaperAudits = {
       "https://doi.org/10.1002/cav.2275",
       "https://personal.ntu.edu.sg/yhe/index.html",
       "https://github.com/Raining00/PGA-NeuS",
-      "https://dl.acm.org/doi/10.1145/3799902.3811139"
+      "https://dl.acm.org/doi/10.1145/3799902.3811139",
+      "https://arxiv.org/abs/2205.11880",
+      "https://link.springer.com/article/10.1007/s41095-022-0314-4",
+      "https://arxiv.org/abs/2204.01318",
+      "https://arxiv.org/html/2204.01318v1",
+      "https://www.sciopen.com/article/10.26599/CVM.2025.9450370",
+      "https://arxiv.org/abs/2505.12020",
+      "https://arxiv.org/html/2505.12020v1",
+      "https://arxiv.org/abs/2609.34784",
+      "https://arxiv.org/html/2609.34784v1",
+      "https://arxiv.org/abs/2610.13088",
+      "https://arxiv.org/html/2610.13088v1"
     ],
     "papers": [
       {
@@ -70696,13 +70707,6 @@ const facultyPaperAudits = {
         "outcome": "no-evidence"
       },
       {
-        "year": 2023,
-        "title": "Hierarchical Vectorization for Facial Images",
-        "url": "https://link.springer.com/article/10.1007/s41095-022-0314-4",
-        "note": "出版社记载 2023-11-30 首次在线，与 2024 卷版同篇。分层矢量表示实现人像语义改色和光影编辑。Linlin Liu 为南洋理工与阿里联培博士，学籍高校不在本项目 26 校范围；其他作者无阿里正式员工署名或记录。",
-        "outcome": "no-evidence"
-      },
-      {
         "year": 2024,
         "title": "UGrid: An Efficient-And-Rigorous Neural Multigrid Solver for Linear PDEs",
         "url": "https://raw.githubusercontent.com/mlresearch/v235/main/assets/han24a/han24a.pdf",
@@ -70721,13 +70725,6 @@ const facultyPaperAudits = {
         "title": "CtrlAvatar: Controllable Avatars Generation via Disentangled Invertible Networks",
         "url": "https://ojs.aaai.org/index.php/AAAI/article/download/32747/34902",
         "note": "AAAI 2025 10.1609/aaai.v39i7.32747，作者存档与正式稿对应。用可逆网络分离人体几何与纹理控制，实现可编辑化身。作者署高校、软件所与中关村实验室，原文致谢未列目标企业。",
-        "outcome": "no-evidence"
-      },
-      {
-        "year": 2025,
-        "title": "Intuitive User-Guided Portrait Image Editing with Asymmetric Conditional GAN",
-        "url": "https://www.sciopen.com/article/10.26599/CVM.2025.9450370",
-        "note": "2025 正式发表（2023 收稿及接受日期非公开日期）。PortraitACG 以非对称条件 GAN 完成几何、色彩和阴影控制，区别三层矢量化。仅出版页摘要、作者机构可直接读取；Linlin Liu 是南洋理工与阿里联培，在读高校超出范围，未见同篇另有符合要求的阿里正式员工。全文 PDF 尚未取得。",
         "outcome": "no-evidence"
       },
       {
@@ -70806,9 +70803,30 @@ const facultyPaperAudits = {
         "year": 2024,
         "outcome": "no-evidence",
         "note": "通过 ORCID 实名成果补出，此篇未在软件所精选论文页列出。Wiley 正式页记载 2024-06-12 首次上线，作者 Shiming Feng、Fei Hou、Jialu Chen、Wencheng Wang。以道路/非道路图块对比排除背景，再用条带卷积和注意力改善解码特征对齐。已核公开摘要、作者及数据声明；全文致谢未能读取，已读公开资料未见目标企业实研证据。"
+      },
+      {
+        "title": "GeoMaNO: Geometric Mamba Neural Operator for Partial Differential Equations",
+        "url": "https://arxiv.org/html/2505.12020v1",
+        "year": 2025,
+        "outcome": "no-evidence",
+        "note": "2025-05-17 arXiv2505.12020v1首公开。已读原稿公开HTML的作者、方法、结尾及附录资助关键词；Xi Han、Jingwei Zhang、Dimitris Samaras、Hong Qin均署石溪大学，侯飞署软件所。以几何修正的Mamba状态空间替代Transformer神经算子，针对Darcy/Navier–Stokes，并明确将UGrid列为前作，属不同研究。原稿未列研究致谢或目标企业具名人员；NVIDIA Quadro RTX8000仅为设备。未找到符合三身份证据的关系。"
+      },
+      {
+        "title": "Projective Normal Fields: A Convex Optimization Method for Constructing Smooth UDFs",
+        "url": "https://arxiv.org/html/2609.34784v1",
+        "year": 2026,
+        "outcome": "no-evidence",
+        "note": "2026-09-28 arXiv2609.34784v1首公开。已读原稿公开HTML的作者、方法、结尾及附录。Jiayi Kong和Ying He署NTU S-Lab，Chen Zong署南航数学，侯飞署软件所，Junhui Hou署港城大，Wenping Wang署Texas A&M。用秩一法向投影的半正定单位迹凸松弛及固定图强凸优化，再热扩散/Poisson积分构建UDF；正文及附录F.3明确区别VAD的Voronoi二分法向优化，非其更名版。原稿未列研究致谢及目标企业参与人；不迁移其他论文的企业或导师关系。"
+      },
+      {
+        "title": "Volume Rendering with Metric–Phase Fields for Thin Structures and Sign-Ambiguous Geometry",
+        "url": "https://arxiv.org/html/2610.13088v1",
+        "year": 2026,
+        "outcome": "no-evidence",
+        "note": "2026-10-09 arXiv2610.13088v1首公开。已读原稿公开HTML的作者、方法和结尾：PhaseSurf使用MPF为几何骨干并引入多视图光度监督及MPF特定约束；原文显式引用早前点云MPF为[10]并说明任务/损失不同，确认是独立后续研究。Junkai Deng、Jiayi Kong、Guanli Hou、Ying He署NTU，Xuhui Chen及侯飞署软件所/UCAS，另2作者为港城大/Texas A&M，未署目标企业；原稿未列研究致谢。不能把Focusing中陈序辉的字节参与迁移到此篇，未找到符合三身份证据的关系。"
       }
     ],
-    "note": "MegaNorm补充ACM完整HTML致谢核查；原仅读会议机构的限制现已消除，整位教师仍partial。"
+    "note": "逐项比对原始预印本和正式全文后，排除两项2022年已经首次公开的研究：画像向量化原稿2205.11880由原作者明确指向同一正式DOI；PortraitACG与2204.01318原稿的结构、输入、损失、数据和四作者一致。晚发表或改题不在2023起的窗口重复记入。TopoGen等版本疑点仍未改变；整位教师仍梳理中。"
   },
   "Tc65_YEAAAAJ": {
     "from": "2023-01-01",
@@ -71003,7 +71021,9 @@ const facultyPaperAudits = {
       "https://doi.org/10.1109/IE64880.2025.11130132",
       "https://ieeexplore.ieee.org/document/10473489/authors#authors",
       "https://ieeexplore.ieee.org/document/10473518/authors#authors",
-      "https://ieeexplore.ieee.org/document/10473507/authors#authors"
+      "https://ieeexplore.ieee.org/document/10473507/authors#authors",
+      "https://dl.acm.org/doi/10.1145/3694685",
+      "https://dl.acm.org/doi/epdf/10.1145/3694685"
     ],
     "papers": [
       {
@@ -71075,6 +71095,13 @@ const facultyPaperAudits = {
         "year": 2023,
         "outcome": "no-evidence",
         "note": "IEEE同篇完整Authors页七位作者均署UIUC；ISM2023会议，2024-03-20为进入Xplore时间。未见14家目标企业具名参与。系统把对象检测、视点推荐和流式传输结合，区别于同会议360TripleView的视点模式选择机制。"
+      },
+      {
+        "title": "ST-360: Spatial-Temporal Filtering-Based Low-Latency 360-Degree Video Analytics Framework",
+        "url": "https://doi.org/10.1145/3694685",
+        "year": 2024,
+        "outcome": "no-evidence",
+        "note": "ACM开放HTML和官方eReader原稿首页逐人列UIUC、George Mason与香港城市大学，共八人，资金为五项NSF经费，未见14家目标企业。出版社Publication History记Online AM2024-09-04，正式卷期2025-09-11，以可核早版年归档。全文涉及空间和时间过滤、消防员视频采集；仍需和NOSSDAV2023会议版作技术对应，本台账先仅登记此条，未另把疑似会议版计入。"
       }
     ],
     "note": "首批核查：港城大正式页的 Google Scholar 与 ORCID 同时确认周謙身份，列助理教授且接受博士生。完整机构目录36项含6项专利和早年论文，专利不作论文计数；仍有未读原稿，暂标梳理中。所有本批来源在 Chrome 后台打开并记录，普通来源标签已关。"
@@ -71129,5 +71156,76 @@ const facultyPaperAudits = {
       }
     ],
     "note": "当前生成的三项齐全合格队列确认本人为城大教授 Gerhard Petrus Hancke、Scholar C2iR3xUAAAAJ。本批从已逐篇核过原始全文/完整单位页且真实列Hancke署名的五项作品启动独立台账。尚未穷尽其2023-2026书目。校方身份链接来自既有合格名录，浏览器断连前尚未重新打开，不声称已重读该身份页。"
+  },
+  "jQqTdHwAAAAJ": {
+    "from": "2023-01-01",
+    "through": "2026-11-12",
+    "exhausted": false,
+    "sources": [
+      "https://cse.hkust.edu.hk/admin/people/faculty/profile/parreaux",
+      "https://cse.hkust.edu.hk/~parreaux/author/lionel-parreaux/",
+      "https://cse.hkust.edu.hk/~parreaux/publication/",
+      "https://dblp.org/search?q=Lionel%20Parreaux",
+      "https://dblp.org/pid/181/5785"
+    ],
+    "papers": [
+      {
+        "title": "Getting into the Flow: Towards Better Type Error Messages for Constraint-Based Type Inference",
+        "url": "https://doi.org/10.1145/3622812",
+        "year": 2023,
+        "outcome": "no-evidence",
+        "note": "Chrome 中读取 ACM 原出版页及作者单位：Ishan Bhanuka、Lionel Parreaux 为 HKUST，David Binder、Jonathan Immanuel Brachthäuser 为图宾根大学；出版日期 2023-10-16。未见14家范围企业署名作者，现有证据不构成关系。官方导师页列 Ishan 为2022–2024 MPhil学生；arXiv 2402.12637是同文后发技术报告，不另计。"
+      },
+      {
+        "title": "super-Charging Object-Oriented Programming Through Precise Typing of Open Recursion",
+        "url": "https://doi.org/10.4230/LIPIcs.ECOOP.2023.11",
+        "year": 2023,
+        "outcome": "no-evidence",
+        "note": "Chrome 中读取 DROPS 原出版页作者详情：Andong Fan、Lionel Parreaux均属HKUST；出版日期2023-07-11。未见14家范围企业署名作者。导师页列Andong为2022–2024 MPhil学生；该页所列2023 artifact及2022 Fan单作者研究摘要不作为另一条关系证据重复计数。"
+      },
+      {
+        "title": "When Subtyping Constraints Liberate: A Novel Type Inference Approach for First-Class Polymorphism",
+        "url": "https://doi.org/10.1145/3632890",
+        "year": 2024,
+        "outcome": "no-evidence",
+        "note": "Chrome 中读取 ACM 原出版页作者单位：Lionel Parreaux、Andong Fan、Chun Yin Chau为HKUST，Aleksander Boruch-Gruszecki为EPFL；出版日期2024-01-05。导师页可确认Fan、Chau培养关系，但无14家范围企业署名作者，不能仅因导师曾受邀赴华为报告便认定企业合作。"
+      },
+      {
+        "title": "The Long Way to Deforestation: A Type Inference and Elaboration Technique for Removing Intermediate Data Structures",
+        "url": "https://doi.org/10.1145/3674634",
+        "year": 2024,
+        "outcome": "no-evidence",
+        "note": "Chrome 中读取 ACM 原出版页：Yijia Chen、Lionel Parreaux均为HKUST；出版日期2024-08-15。导师页列Chen为2022年起博士生；未见14家范围企业署名作者，不能确认关系。arXiv 2410.02232技术报告为同文版本，不另计。"
+      },
+      {
+        "title": "The Ultimate Conditional Syntax",
+        "url": "https://doi.org/10.1145/3689746",
+        "year": 2024,
+        "outcome": "no-evidence",
+        "note": "Chrome 中读取 ACM 原出版页：Luyu Cheng、Lionel Parreaux均为HKUST；出版日期2024-10-08。导师页列Cheng为2021–2026博士生；未见14家范围企业署名作者。导师履历另列2022同名workshop talk，未将其自动当作已发表完整论文，也未另计。"
+      },
+      {
+        "title": "Fast and Optimal Extraction for Sparse Equality Graphs",
+        "url": "https://doi.org/10.1145/3689801",
+        "year": 2024,
+        "outcome": "no-evidence",
+        "note": "Chrome 中读取 ACM 原出版页：Amir Kafshdar Goharshady、Chun Kit Lam、Lionel Parreaux均属HKUST；出版日期2024-10-08。导师页列Lam为2022年起与Amir共同指导博士生；未见14家范围企业署名作者，现有信息不支持关系。"
+      },
+      {
+        "title": "Seamless Scope-Safe Metaprogramming through Polymorphic Subtype Inference (Short Paper)",
+        "url": "https://doi.org/10.1145/3689484.3690733",
+        "year": 2024,
+        "outcome": "no-evidence",
+        "note": "Chrome 中读取 ACM 原出版页：Cunyuan Gao、Lionel Parreaux均属HKUST；出版日期2024-10-21。导师页列Gao为2023年起博士生；未见14家范围企业署名作者，不凭代码仓库或邀请报告推断企业关系。"
+      },
+      {
+        "title": "Being Lazy When It Counts: Practical Constant-Time Memory Management for Functional Programming",
+        "url": "https://doi.org/10.1007/978-981-97-2300-3_11",
+        "year": 2024,
+        "outcome": "no-evidence",
+        "note": "Chrome 中读取 Springer 原出版页作者信息，全部作者为Chun Kit Lam和Lionel Parreaux，唯一署名单位HKUST；FLOPS2024。导师页可确认Lam培养关系；未见14家范围企业署名作者。Koka等外部系统仅作为方法比较，不构成企业人员参与证据。"
+      }
+    ],
+    "note": "首批8篇。官方TACO出版页明确是Selected Publications；已与DBLP独立书目比对，发现2026 Live in the Editor两种会议记录不在官方选择列表中，尚待原文核验及同题版本去重；2025及其他2026论文尚未完成，Google Scholar出现流量限制。不可标为全面完成。"
   }
 };
