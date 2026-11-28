@@ -71281,7 +71281,37 @@ const facultyPaperAudits = {
       "https://ieeexplore.ieee.org/document/10774457/authors",
       "https://scholars.cityu.edu.hk/en/publications/building-tof-resiliency-into-uwb-based-secure-distance-bounding-p/",
       "https://doi.org/10.1109/CNS62487.2024.10735656",
-      "https://ieeexplore.ieee.org/document/10735656/authors"
+      "https://ieeexplore.ieee.org/document/10735656/authors",
+      "https://scholars.cityu.edu.hk/en/publications/nlos-identification-and-mitigation-with-wifi-a-performance-evalua/",
+      "https://doi.org/10.1109/ICIT58233.2024.10540685",
+      "https://ieeexplore.ieee.org/document/10540685/authors",
+      "https://scholars.cityu.edu.hk/en/publications/persistent-distance-bounding-for-mobile-provers/",
+      "https://doi.org/10.1109/CNS62487.2024.10735582",
+      "https://ieeexplore.ieee.org/document/10735582/authors",
+      "https://scholars.cityu.edu.hk/en/publications/security-analysis-and-evaluation-of-denial-of-service-attack-in-l/",
+      "https://doi.org/10.1109/INDIN58382.2024.10774342",
+      "https://ieeexplore.ieee.org/document/10774342/authors",
+      "https://scholars.cityu.edu.hk/en/publications/synergies-of-operation-information-and-communication-technology-f/",
+      "https://doi.org/10.1109/MIE.2023.3321390",
+      "https://ieeexplore.ieee.org/document/10293153/authors",
+      "https://scholars.cityu.edu.hk/en/publications/throughput-optimized-lorawan-for-industry-40-driven-smart-agricul/",
+      "https://doi.org/10.1109/INDIN58382.2024.10774370",
+      "https://ieeexplore.ieee.org/document/10774370/authors",
+      "https://scholars.cityu.edu.hk/en/publications/transfer-learning-based-nlos-identification-for-uwb-in-dynamic-ob/",
+      "https://doi.org/10.1109/TII.2023.3329655",
+      "https://ieeexplore.ieee.org/document/10319116/authors",
+      "https://scholars.cityu.edu.hk/en/publications/using-ambient-sensors-for-proximity-and-relay-attack-detection-in/",
+      "https://doi.org/10.1109/ACCESS.2024.3479729",
+      "https://ieeexplore.ieee.org/document/10716396/authors",
+      "https://scholars.cityu.edu.hk/en/publications/a-standardized-edge-computing-infrastructure-of-lorawan-using-iee/",
+      "https://doi.org/10.1109/INDIN51400.2023.10218036",
+      "https://ieeexplore.ieee.org/document/10218036/authors",
+      "https://scholars.cityu.edu.hk/en/publications/complete-area-%CF%B5-probability-coverage-in-solar-insecticidal-lamps-/",
+      "https://doi.org/10.1109/JIOT.2023.3305030",
+      "https://ieeexplore.ieee.org/document/10221856/authors",
+      "https://scholars.cityu.edu.hk/en/publications/energy-efficient-multi-channel-hybrid-mac-protocol-for-iot-enable/",
+      "https://doi.org/10.1109/JSEN.2023.3322627",
+      "https://ieeexplore.ieee.org/document/10284585/authors"
     ],
     "papers": [
       {
@@ -71577,9 +71607,79 @@ const facultyPaperAudits = {
         "url": "https://ieeexplore.ieee.org/document/10735656/authors",
         "outcome": "no-evidence",
         "note": "CNS2024，Raphael Nkrow、Dutliff Boshoff、Bruno Silva和Gerhard Hancke属城大，Zhe Liu属之江实验室和南京航空航天大学。本批IEEE Authors完整逐人单位核读，无14家目标企业作者；只据公开正式题录、摘要和完整单位页，不声称通读未下载PDF。"
+      },
+      {
+        "title": "NLOS Identification and Mitigation with WiFi: A Performance Evaluation in Dynamic Environments",
+        "year": 2024,
+        "url": "https://ieeexplore.ieee.org/document/10540685/authors",
+        "outcome": "no-evidence",
+        "note": "ICIT2024，Raphael Nkrow、Bruno Silva、Dutliff Boshoff、Gerhard Hancke均城大计算机系。本批IEEE正式Authors完整逐人单位已核读，未见14家范围企业作者；不据工业、LoRaWAN、商用协议等词推断企业参与。正文只核公开摘要和单位元数据，不声称通读未下载PDF。"
+      },
+      {
+        "title": "Persistent Distance Bounding for Mobile Provers",
+        "year": 2024,
+        "url": "https://ieeexplore.ieee.org/document/10735582/authors",
+        "outcome": "no-evidence",
+        "note": "CNS2024，Raphael Nkrow、Dutliff Boshoff、Bruno Silva、Gerhard Hancke属城大，Zhe Liu属之江实验室和南京航空航天大学。本批IEEE正式Authors完整逐人单位已核读，未见14家范围企业作者；不据工业、LoRaWAN、商用协议等词推断企业参与。正文只核公开摘要和单位元数据，不声称通读未下载PDF。"
+      },
+      {
+        "title": "Security Analysis and Evaluation of Denial of Service Attack in LoRaWAN-Driven Automation",
+        "year": 2024,
+        "url": "https://ieeexplore.ieee.org/document/10774342/authors",
+        "outcome": "no-evidence",
+        "note": "INDIN2024，Morgana Mo Zhou署城大电机系，Zhifu Zhang、Yucheng Liu、Gerhard Hancke属城大计算机系。本批IEEE正式Authors完整逐人单位已核读，未见14家范围企业作者；不据工业、LoRaWAN、商用协议等词推断企业参与。正文只核公开摘要和单位元数据，不声称通读未下载PDF。"
+      },
+      {
+        "title": "Synergies of Operation, Information, and Communication Technology for Solving New Societal and Industrial Challenges: Future Directions",
+        "year": 2023,
+        "url": "https://ieeexplore.ieee.org/document/10293153/authors",
+        "outcome": "no-evidence",
+        "note": "2023-10-24在线、2024出卷。九位作者Wenbin Dai、Paulo Leitao、Kim Fung Tsang、Yang Shi、Gerhard Hancke、Lei Shu、Moris Behnam、Jan Haase、Valeriy Vyatkin逐人单位为上海交大、Braganca工学院/研究中心、城大、Victoria、南京农业/Lincoln、Malardalen、Nordakademie和Aalto大学。本批IEEE正式Authors完整逐人单位已核读，未见14家范围企业作者；不据工业、LoRaWAN、商用协议等词推断企业参与。正文只核公开摘要和单位元数据，不声称通读未下载PDF。"
+      },
+      {
+        "title": "Throughput-Optimized LoRaWAN for Industry 4.0-Driven Smart Agriculture",
+        "year": 2024,
+        "url": "https://ieeexplore.ieee.org/document/10774370/authors",
+        "outcome": "no-evidence",
+        "note": "INDIN2024，Zhifu Zhang、Yucheng Liu、Gerhard Hancke属城大计算机系，Mo Zhou属城大电机系。本批IEEE正式Authors完整逐人单位已核读，未见14家范围企业作者；不据工业、LoRaWAN、商用协议等词推断企业参与。正文只核公开摘要和单位元数据，不声称通读未下载PDF。"
+      },
+      {
+        "title": "Transfer Learning-Based NLOS Identification for UWB in Dynamic Obstructed Settings",
+        "year": 2023,
+        "url": "https://ieeexplore.ieee.org/document/10319116/authors",
+        "outcome": "no-evidence",
+        "note": "2023-11-15早发、2024出卷，Raphael Nkrow、Bruno Silva、Dutliff Boshoff、Gerhard Hancke全部城大计算机系。本批IEEE正式Authors完整逐人单位核读，未见14家范围企业作者。本批正文只核公开摘要与单位页，不声称通读未下载PDF。"
+      },
+      {
+        "title": "Using Ambient Sensors for Proximity and Relay Attack Detection in NFC Transactions: A Reproducibility Study",
+        "year": 2024,
+        "url": "https://ieeexplore.ieee.org/document/10716396/authors",
+        "outcome": "no-evidence",
+        "note": "2024-10-14早发，九位作者逐人单位为Royal Holloway、Brighton、TEKA Systems S.A.、Newcastle、Aberdeen、King Khalid、BUITEMS、Limoges与城大。Iakovos Gurulian署TEKA，存在企业但TEKA不属14家范围，不误写全部大学。本批IEEE正式Authors完整逐人单位核读，未见14家范围企业作者。本批正文只核公开摘要与单位页，不声称通读未下载PDF。"
+      },
+      {
+        "title": "A Standardized Edge Computing Infrastructure of LoRaWAN Using IEEE 2668",
+        "year": 2023,
+        "url": "https://ieeexplore.ieee.org/document/10218036/authors",
+        "outcome": "no-evidence",
+        "note": "INDIN2023，Zhifu Zhang、Gerhard Hancke属城大计算机系，Yucheng Liu、Kim Fung Tsang属城大电机系。本批IEEE正式Authors完整逐人单位核读，未见14家范围企业作者。本批正文只核公开摘要与单位页，不声称通读未下载PDF。"
+      },
+      {
+        "title": "Complete Area ε-Probability Coverage in Solar Insecticidal Lamps Internet of Things",
+        "year": 2023,
+        "url": "https://ieeexplore.ieee.org/document/10221856/authors",
+        "outcome": "no-evidence",
+        "note": "2023-08-17早发，Fan Yang、Na Duan属江苏师范，Lei Shu属南京农业/Lincoln，Xing Yang属南京农业，Gerhard Hancke属城大。本批IEEE正式Authors完整逐人单位核读，未见14家范围企业作者。本批正文只核公开摘要与单位页，不声称通读未下载PDF。"
+      },
+      {
+        "title": "Energy Efficient Multi-Channel Hybrid MAC Protocol for IoT Enabled WBAN Systems",
+        "year": 2023,
+        "url": "https://ieeexplore.ieee.org/document/10284585/authors",
+        "outcome": "no-evidence",
+        "note": "2023-10-12早发，Damilola Olatinwo、Hermanus Myburgh属Pretoria，Adnan Abu-Mahfouz属Pretoria/南非CSIR，Gerhard Hancke属城大。本批IEEE正式Authors完整逐人单位核读，未见14家范围企业作者。本批正文只核公开摘要与单位页，不声称通读未下载PDF。"
       }
     ],
-    "note": "真实Chrome最小化自有窗口只读，所有测量minimized+focused:false，无原生输入、下载或markHandoff，已关自有tab。本人书目仍有未闭合项目。"
+    "note": "真实Chrome最小化窗口公开原文单位核查，所有检查minimized+focused:false；已关闭自有tab，无原生输入、下载或markHandoff。尚未穷尽本人书目。"
   },
   "jQqTdHwAAAAJ": {
     "from": "2023-01-01",
@@ -71805,7 +71905,12 @@ const facultyPaperAudits = {
       "https://github.com/rabberk/glimpse-project",
       "https://rabberk.github.io/glimpse-project/",
       "https://arxiv.org/abs/2610.13706",
-      "https://arxiv.org/html/2610.13706v1"
+      "https://arxiv.org/html/2610.13706v1",
+      "https://yihua7.github.io/website/",
+      "https://drive.google.com/file/d/1pSI1nK0_OUjsmwlB3ZL-tDjSju3E0lJT/view?usp=sharing",
+      "https://github.com/yihua7/NeRF-Texture",
+      "https://github.com/yihua7/NeRF-Texture/commits/master/",
+      "https://dl.acm.org/doi/10.1145/3588432.3591484"
     ],
     "papers": [
       {
@@ -71862,7 +71967,7 @@ const facultyPaperAudits = {
         "url": "https://dl.acm.org/doi/fullHtml/10.1145/3588432.3591484",
         "year": 2023,
         "outcome": "lead",
-        "note": "已核SIGGRAPH2023正式HTML作者、方法、完整致谢和页尾脚注，会议为2023-08。原文Yi-Hua Huang署计算所/UCAS，Yan-Pei Cao及Ying Shan具名署腾讯，Yu-Kun Lai署Cardiff，高林通讯；导师中文毕业名录列黄熠华为其硕士毕业生、后赴港大博士，需另补2023同期在读证据与姓名对应。以粗形状/mesostructure解耦及latentpatch匹配合成NeRF纹理，致谢仅科研基金，脚注仅通讯作者，无同项目实习说明。后续TPAMI扩展不在此重复新增为独立作品。"
+        "note": "正式稿2023-07-23上线，8月为会议日期；原全文Yi-Hua Huang署计算所/UCAS，Yan-Pei Cao、Ying Shan署腾讯，Yu-Kun Lai署Cardiff，高林通讯；致谢只有公共科研基金，脚注仅通讯说明。作者本人互链主页/CV/代码与导师毕业名录补齐身份：CV明确2020年9月至2023年6月ICT硕士、导师Lin Gao，2023年9月起HKU博士、导师Xiaojuan Qi；同题代码2023-06-01已公开，相关研究早期确在硕士阶段。CV将腾讯ARC实习写为2023年9–12月，主页却称夏季2023，两种日期不一致；CV未将本作列为该实习项目。仓库16次提交均为本人，未补到腾讯人员同项技术协作印证；不能仅由后续实习与企业共同作者倒推原研究企业参与方式。2024 TPAMI扩展沿用同仓库，按同研究保留，不另增关系。"
       },
       {
         "title": "SketchFaceGS: Real-Time Sketch-Driven Face Editing and Generation with Gaussian Splatting",
