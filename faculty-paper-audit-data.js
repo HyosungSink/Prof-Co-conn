@@ -70160,7 +70160,18 @@ const facultyPaperAudits = {
       "https://link.springer.com/article/10.1007/s11263-023-01838-2",
       "https://zhengdong.site/projects/SAILOR/",
       "https://zhengdong.site/",
-      "https://zdlarry.github.io/projects/GSSHuman"
+      "https://zdlarry.github.io/projects/GSSHuman",
+      "https://ieeexplore.ieee.org/document/11673250",
+      "https://ieeexplore.ieee.org/document/10684046",
+      "https://ieeexplore.ieee.org/abstract/document/10833832",
+      "https://dl.acm.org/doi/10.1145/3763337",
+      "https://ieeexplore.ieee.org/document/11673250/authors",
+      "https://ieeexplore.ieee.org/document/10684046/authors",
+      "https://ieeexplore.ieee.org/abstract/document/10833832/authors",
+      "https://dl.acm.org/doi/epdf/10.1145/3763337",
+      "https://github.com/YT3DVision/GhostingNet",
+      "https://github.com/YT3DVision/APANet",
+      "https://github.com/HRC-Net/HRC-Net"
     ],
     "papers": [
       {
@@ -70341,9 +70352,37 @@ const facultyPaperAudits = {
         "year": 2024,
         "outcome": "no-evidence",
         "note": "SIGGRAPH Asia 2024 作者正式项目页逐人署浙江大学和香港城市大学；董政、Yaoan Gao、Hujun Bao、Weiwei Xu属浙大，许可、Rynson Lau属城大。方法为PRNet/SPNet点云和二维高斯surfel，明确把2023 SAILOR列为前序深度去噪组件，两篇分列。未见范围内企业参与，Azure Kinect是采集设备。"
+      },
+      {
+        "title": "Reflective Flare Removal Using Image Bursts",
+        "url": "https://ieeexplore.ieee.org/document/11673250",
+        "year": 2026,
+        "outcome": "no-evidence",
+        "note": "IEEE 2026-09-01 首次正式上线、12月出卷，五位作者在同文 Authors 公开页逐人属中科大、浙江理工大学、浙江大学和香港城市大学。许威威履历提到2005–2012微软工作，但不是本项目同期任职，也不在14家企业范围；未见目标企业作者。完整机构元数据已核，正文只读到公开引言，未称读到需登录的其余全文。"
+      },
+      {
+        "title": "GhostingNet: A Novel Approach for Glass Surface Detection With Ghosting Cues",
+        "url": "https://ieeexplore.ieee.org/document/10684046",
+        "year": 2024,
+        "outcome": "no-evidence",
+        "note": "IEEE 2024-09-18 早发，2025年卷号不作首发。八位作者在同文 Authors 页逐人署江南大学、香港城市大学和香港中文大学；公开作者传记将多名学生列为江南大学在读硕士。未见目标企业作者，不借用其他学校同名学生关系；原稿致谢未取得。"
+      },
+      {
+        "title": "APANet: Asymmetrical Parallax Attention Network For Efficient Stereo Image Deraining",
+        "url": "https://ieeexplore.ieee.org/abstract/document/10833832",
+        "year": 2025,
+        "outcome": "no-evidence",
+        "note": "IEEE 2025-01-08 首发，正式作者页逐人署江南大学、香港城市大学、中科大及穆罕默德·本·扎耶德人工智能大学。六位作者与第一作者官方代码仓库题录一致，未见目标企业作者；百度网盘仅为数据分发，不作企业参与。此批已补齐单位元数据，未核完整致谢。"
+      },
+      {
+        "title": "HRC-Net: Learning Visual Hypothesis, Representative, and Collaboration for Multi-Domain Image Inpainting",
+        "url": "https://dl.acm.org/doi/10.1145/3763337",
+        "year": 2025,
+        "outcome": "no-evidence",
+        "note": "ACM 2025-12-04 正式公开，按页面已有PDF/eReader入口核对原文首页：Xin Wang、Ji Du、Renjie Zhang、Ping Li属香港理工大学，Di Lin和Haotian Dong属天津大学，Wanchao Su属莫纳什大学，Jie Zhang属澳门理工大学，Ke Xu属香港城市大学，Qing Guo属南开大学。十人均高校，未见范围内企业作者。官方阅读器已读到前两页，未把它称为读完全部13页。"
       }
     ],
-    "note": "这一小批核读作者原始项目页与论文正文中的方法摘要及完整单位声明；未下载新的PDF。另三篇题录因不足以判断全文披露，单独待核，没有计成已读全文。"
+    "note": "第四批补齐四篇此前因完整单位未取得而暂存的论文。使用IEEE当前页面所示Authors真实链接导航，不点击展开、不绕登录；ACM通过已有eReader入口读到原稿首页所有作者单位，无新下载。对已读段落、未读致谢和阅读全文的界限逐篇明确，仍未穷尽全期书目。"
   },
   "ftIjnJkAAAAJ": {
     "from": "2023-01-01",
@@ -70491,7 +70530,8 @@ const facultyPaperAudits = {
       "https://doi.org/10.1002/cav.2185",
       "https://doi.org/10.1002/cav.2275",
       "https://personal.ntu.edu.sg/yhe/index.html",
-      "https://github.com/Raining00/PGA-NeuS"
+      "https://github.com/Raining00/PGA-NeuS",
+      "https://dl.acm.org/doi/10.1145/3799902.3811139"
     ],
     "papers": [
       {
@@ -70637,8 +70677,8 @@ const facultyPaperAudits = {
       {
         "year": 2026,
         "title": "MegaNorm: Local Patch Embeddings for Efficient and Robust Point Normal Orientation at Super-Large Scale",
-        "url": "https://s2026.conference-schedule.org/presentation/?id=papers_823&sess=sess153",
-        "note": "SIGGRAPH 2026 议程旧题 Local Patches Embedding 与正式 10.1145/3799902.3811139 同篇。用两个前馈网络定向局部点块并比较邻块，再优化全局翻转变量；区别仅用经典几何计算的 DACPO。导师页列首作者李卓栋，会议官方列国科大软件所和南洋理工；全文致谢未取得，公开项目页没有企业实研证据。",
+        "url": "https://dl.acm.org/doi/10.1145/3799902.3811139",
+        "note": "ACM正式页记载2026-07-19首发，与原会议议程同篇。已读完整公开HTML，两个局部网络分别预测法向及邻块一致性，再解0-1全局优化；NVIDIA RTX4090是设备。完整致谢为国家重点研发、软件所项目和新加坡教育部基金，没有目标企业具名参与。",
         "outcome": "no-evidence"
       },
       {
@@ -70768,7 +70808,7 @@ const facultyPaperAudits = {
         "note": "通过 ORCID 实名成果补出，此篇未在软件所精选论文页列出。Wiley 正式页记载 2024-06-12 首次上线，作者 Shiming Feng、Fei Hou、Jialu Chen、Wencheng Wang。以道路/非道路图块对比排除背景，再用条带卷积和注意力改善解码特征对齐。已核公开摘要、作者及数据声明；全文致谢未能读取，已读公开资料未见目标企业实研证据。"
       }
     ],
-    "note": "本批补漏一篇，尚有两篇出版社条目及全文证据待核，因此继续梳理中。"
+    "note": "MegaNorm补充ACM完整HTML致谢核查；原仅读会议机构的限制现已消除，整位教师仍partial。"
   },
   "Tc65_YEAAAAJ": {
     "from": "2023-01-01",
@@ -70792,7 +70832,13 @@ const facultyPaperAudits = {
       "https://arxiv.org/html/2506.02938v1",
       "https://arxiv.org/html/2411.05362v1",
       "https://arxiv.org/html/2406.00346v1",
-      "https://arxiv.org/html/2505.23469v1"
+      "https://arxiv.org/html/2505.23469v1",
+      "https://dl.acm.org/doi/10.1145/3649888",
+      "https://arxiv.org/html/2609.09834v1",
+      "https://www.ijcai.org/proceedings/2023/126",
+      "https://dl.acm.org/doi/10.1145/3811388",
+      "https://dl.acm.org/doi/10.1145/3799902.3811139",
+      "https://doi.org/10.1145/3829340.3842222"
     ],
     "papers": [
       {
@@ -70899,9 +70945,44 @@ const facultyPaperAudits = {
         "year": 2025,
         "outcome": "no-evidence",
         "note": "2025-05-29 首稿与SIGGRAPH/TOG2025正式稿同篇。作者单位仅软件所/国科大、西澳大学、南洋理工；原稿完整致谢为国家重点研发计划、软件所基础/重大项目、新加坡教育部项目，未列范围内企业。先分块定向，再以0-1整数优化整合，区别其他隐式场提取作品。"
+      },
+      {
+        "title": "A Dual-Particle Approach for Incompressible SPH Fluids",
+        "url": "https://dl.acm.org/doi/10.1145/3649888",
+        "year": 2024,
+        "outcome": "no-evidence",
+        "note": "ACM正式页明确2024-04-09首发（卷期6月）；王文成与刘树森、何晓伟、郭禹仲、常悦同篇。公开完整HTML描述在真实流体粒子外增加压力虚粒子以缓解拉伸不稳定，区别后续SIPD的超弹性接触框架。完整致谢仅感谢评审；未见14家企业参与证据。"
+      },
+      {
+        "title": "Semi-Implicit Pairwise Descent for Nonlocal Continuum Mechanics",
+        "url": "https://arxiv.org/html/2609.09834v1",
+        "year": 2026,
+        "outcome": "no-evidence",
+        "note": "虽ACM正式版标2026-11-30出版，但2026-09-09已有原始arXiv全文，故纳入截止日前范围。原稿六位作者均署软件所/国科大；完整致谢仅国家科技重大专项、国家自然科学基金及软件所基础项目。通过非局部成对力表达避免Hessian并统一接触与摩擦，区别Dual-Particle流体方案；未见范围内企业证据。"
+      },
+      {
+        "title": "Image Composition with Depth Registration",
+        "url": "https://www.ijcai.org/proceedings/2023/126",
+        "year": 2023,
+        "outcome": "no-evidence",
+        "note": "IJCAI2023官方条目同名列李赞、王文成、侯飞，10.24963/ijcai.2023/126。通过深度配准与逐像素深度比较处理合成遮挡，Photoshop为性能比较工具而非企业参与。正式原始摘要和作者可读；本轮未下载PDF，未把未读全文致谢认作不存在资助。未见范围内企业实研。"
+      },
+      {
+        "title": "Dual Contouring over Expanded Cubes (DCx) for Zero-Level Set Extraction from Neural Unsigned Distance Functions",
+        "url": "https://dl.acm.org/doi/10.1145/3811388",
+        "year": 2026,
+        "outcome": "no-evidence",
+        "note": "ACM原页记载2026-07-03首发，鲍庆超、陈序辉、尹景鹏、侯飞、王文成、秦洪、何颖同篇。以2×2×2体素块和查表连接模板扩展双轮廓算法，区别DCUDF的偏移面投影。公开原始摘要可读、全文仅PDF格式，本轮不下载；未见可确认企业实研的公开证据。"
+      },
+      {
+        "title": "MegaNorm: Local Patch Embeddings for Efficient and Robust Point Normal Orientation at Super-Large Scale",
+        "url": "https://dl.acm.org/doi/10.1145/3799902.3811139",
+        "year": 2026,
+        "outcome": "no-evidence",
+        "note": "ACM正式页记载2026-07-19首发，与原会议议程同篇。已读完整公开HTML，两个局部网络分别预测法向及邻块一致性，再解0-1全局优化；NVIDIA RTX4090是设备。完整致谢为国家重点研发、软件所项目和新加坡教育部基金，没有目标企业具名参与。"
       }
     ],
-    "note": "第三小批：在后台Chrome读取五篇原始arXiv HTML，初稿/会议/期刊版按同一作品合并，未宣告全书目完整。"
+    "note": "第四小批5篇；SIPD用2026-09-09首稿纳入，尽管正式出版晚于范围。保持partial。"
   },
   "jrGRNJUAAAAJ": {
     "from": "2023-01-01",
@@ -70973,5 +71054,56 @@ const facultyPaperAudits = {
       }
     ],
     "note": "首批核查：港城大正式页的 Google Scholar 与 ORCID 同时确认周謙身份，列助理教授且接受博士生。完整机构目录36项含6项专利和早年论文，专利不作论文计数；仍有未读原稿，暂标梳理中。所有本批来源在 Chrome 后台打开并记录，普通来源标签已关。"
+  },
+  "C2iR3xUAAAAJ": {
+    "from": "2023-01-01",
+    "through": "2026-11-12",
+    "exhausted": false,
+    "sources": [
+      "https://arxiv.org/html/2308.14575",
+      "https://openaccess.thecvf.com/content/ICCV2023/html/Sun_Adaptive_Illumination_Mapping_for_Shadow_Detection_in_Raw_Images_ICCV_2023_paper.html",
+      "https://openaccess.thecvf.com/content/ICCV2023/html/Xu_Learning_Image_Harmonization_in_the_Linear_Color_Space_ICCV_2023_paper.html",
+      "https://ieeexplore.ieee.org/document/11673250",
+      "https://ieeexplore.ieee.org/document/11673250/authors",
+      "https://scholars.cityu.edu.hk/en/persons/gerhard-petrus-hancke(9e59c8eb-ba32-4075-97f7-e44e82367742).html"
+    ],
+    "papers": [
+      {
+        "title": "Color Shift Estimation-and-Correction for Image Enhancement",
+        "url": "https://arxiv.org/abs/2405.17725",
+        "year": 2024,
+        "outcome": "no-evidence",
+        "note": "CVPR 2024 正式题录与 arXiv 同四位作者原稿核对，Yiyu Li、Ke Xu、Gerhard Hancke、Rynson Lau 均署香港城市大学；致谢为香港创新科技署 ITF 资助，未见调查内企业具名参与。 本批原始材料明确列 Gerhard Hancke/Gerhard Petrus Hancke 为同篇作者；这里只登记其本人作品，不转移许可的学生指导判断。"
+      },
+      {
+        "title": "Referring Image Segmentation Using Text Supervision",
+        "url": "https://arxiv.org/html/2308.14575",
+        "year": 2023,
+        "outcome": "no-evidence",
+        "note": "2023-08-28 首稿与 ICCV 2023 正式版同八作者，原稿逐人单位为大连理工大学和香港城市大学；致谢列国家研发计划、中央高校经费和自然科学基金，未见调查内企业具名参与。 本批原始材料明确列 Gerhard Hancke/Gerhard Petrus Hancke 为同篇作者；这里只登记其本人作品，不转移许可的学生指导判断。"
+      },
+      {
+        "title": "Adaptive Illumination Mapping for Shadow Detection in Raw Images",
+        "url": "https://openaccess.thecvf.com/content/ICCV2023/html/Sun_Adaptive_Illumination_Mapping_for_Shadow_Detection_in_Raw_Images_ICCV_2023_paper.html",
+        "year": 2023,
+        "outcome": "no-evidence",
+        "note": "ICCV 2023 正式全文首页七位作者仅署大连理工大学和香港城市大学，致谢只有国家自然科学基金 62276046；未见范围内企业具名参与。已核读浏览器保存的正式 PDF，非只据摘要。 本批原始材料明确列 Gerhard Hancke/Gerhard Petrus Hancke 为同篇作者；这里只登记其本人作品，不转移许可的学生指导判断。"
+      },
+      {
+        "title": "Learning Image Harmonization in the Linear Color Space",
+        "url": "https://openaccess.thecvf.com/content/ICCV2023/html/Xu_Learning_Image_Harmonization_in_the_Linear_Color_Space_ICCV_2023_paper.html",
+        "year": 2023,
+        "outcome": "no-evidence",
+        "note": "ICCV 2023 正式全文的 Ke Xu、Gerhard Petrus Hancke、Rynson W.H. Lau 三位均署香港城市大学；致谢为 RGC GRF 与城大经费。作者名单及技术方向与 2022 Harmonizer 分开，未见范围内企业具名参与。 本批原始材料明确列 Gerhard Hancke/Gerhard Petrus Hancke 为同篇作者；这里只登记其本人作品，不转移许可的学生指导判断。"
+      },
+      {
+        "title": "Reflective Flare Removal Using Image Bursts",
+        "url": "https://ieeexplore.ieee.org/document/11673250",
+        "year": 2026,
+        "outcome": "no-evidence",
+        "note": "IEEE 2026-09-01 首次正式上线、12月出卷，五位作者在同文 Authors 公开页逐人属中科大、浙江理工大学、浙江大学和香港城市大学。许威威履历提到2005–2012微软工作，但不是本项目同期任职，也不在14家企业范围；未见目标企业作者。完整机构元数据已核，正文只读到公开引言，未称读到需登录的其余全文。 本批原始材料明确列 Gerhard Hancke/Gerhard Petrus Hancke 为同篇作者；这里只登记其本人作品，不转移许可的学生指导判断。"
+      }
+    ],
+    "note": "当前生成的三项齐全合格队列确认本人为城大教授 Gerhard Petrus Hancke、Scholar C2iR3xUAAAAJ。本批从已逐篇核过原始全文/完整单位页且真实列Hancke署名的五项作品启动独立台账。尚未穷尽其2023-2026书目。校方身份链接来自既有合格名录，浏览器断连前尚未重新打开，不声称已重读该身份页。"
   }
 };
