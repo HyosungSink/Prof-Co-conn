@@ -72141,7 +72141,18 @@ const facultyPaperAudits = {
       "https://yuci-gpt.github.io/In-Context-Brush/",
       "https://dl.acm.org/doi/10.1145/3757377.3763820",
       "https://arxiv.org/html/2602.01335v1",
-      "https://zyxelsa.github.io/"
+      "https://zyxelsa.github.io/",
+      "https://dl.acm.org/doi/10.1145/3799902.3811039",
+      "https://ieeexplore.ieee.org/document/11589425/",
+      "https://ieeexplore.ieee.org/document/11589425/authors",
+      "https://arxiv.org/html/2509.11275v1",
+      "https://ieeexplore.ieee.org/abstract/document/11699186/",
+      "https://ieeexplore.ieee.org/abstract/document/11699186/authors",
+      "https://link.springer.com/article/10.1007/s44267-024-00042-1",
+      "https://ieeexplore.ieee.org/document/10964878/",
+      "https://ieeexplore.ieee.org/document/10964878/authors",
+      "https://ieeexplore.ieee.org/document/10964878/footnotes",
+      "https://orca.cardiff.ac.uk/id/eprint/177906/1/DeferredGS_TPAMI%20%282%29.pdf"
     ],
     "papers": [
       {
@@ -72303,14 +72314,14 @@ const facultyPaperAudits = {
         "url": "https://arxiv.org/html/2404.09412v2",
         "year": 2024,
         "outcome": "lead",
-        "note": "arXiv2404.09412v1首发2024-04-15，v2为2024-05-06；高林主页2025 TPAMI题名将Editable改为Relightable，同六位作者和延迟着色技术，不重复计数。Tong Wu、Jia-Mu Sun、Yu-Kun Lai、Yuewen Ma、Leif Kobbelt与高林共同署名，原稿用SDF法线蒸馏、可学习环境图与逐像素延迟着色解耦几何/材质/光照。已读原稿方法、结论，原稿HTML无作者单位且未列独立致谢，仅标高林通讯作者。Yue-Wen Ma在2025另一篇IEEE正式简介为PICO负责人，尚不能据此锁定2024本篇任职，也未闭合学生对应企业项目职责；保留待补证线索。"
+        "note": "arXiv2404.09412首发2024-04-15；同作TPAMI正式题名改Relightable，DOI10.1109/TPAMI.2025.3560933，IEEE记2025-04-14在线、8月卷期，六名作者及延迟着色/SDF法线蒸馏/环境图方法一致，仅计一次。正式本篇作者单位现已明确：Tong Wu、Jia-Mu Sun与高林为计算所/UCAS，Yuewen Ma为ByteDance Pico且为3D重建负责人，Yu-Kun Lai为Cardiff、Leif Kobbelt为RWTH。高林本人列吴桐为毕业博士，Jia-Mu Sun本人明确2021-09至2024-07为高林指导UCAS硕士；不能将终稿沿用的在读简介延长到2025年。原稿已读方法与结论、未列独立致谢；正式完整正文和脚注尚未取得，仍缺学生在PICO同项科研工作的具名职责证据，保持线索。另已核Cardiff公开接收稿14页PDF的封面、论文首页、第11页结论及第13页作者简介：首页仅高林通讯脚注，结论后直接进入参考文献，无独立致谢；作者简介仍沿用Jia-Mu Sun硕士在读和Tong Wu博士在读，不能替代本人有明确日期的毕业履历。中间全部技术页未逐页通读。"
       },
       {
         "title": "DMiT: Deformable Mipmapped Tri-Plane Representation for Dynamic Scenes",
         "url": "https://link.springer.com/chapter/10.1007/978-3-031-73001-6_25",
         "year": 2024,
         "outcome": "lead",
-        "note": "ECCV2024，Springer首在线2024-11-27，引用年份2025为书目年份。正式作者单位列Jing-Wen Yang、Jia-Mu Sun与高林为计算所/UCAS，Ying Shan与Yan-Pei Cao为腾讯AI Lab，后者另署VAST；完整致谢含Rhino-Bird Focused Research Program RBFR2023001。Jia-Mu Sun本人主页明确UCAS硕士2021-09至2024-07、导师高林，9月起UCSD博士导师Ravi Ramamoorthi；本人腾讯实习仅2020年、字节实习2025年，均未明确对应DMiT，不能迁入本项研究。尚缺该项目企业科研职责及精确研究参与时点，保留线索。"
+        "note": "ECCV2024，Springer首在线2024-11-27，引用年份2025为书目年份。正式单位列Jing-Wen Yang、Jia-Mu Sun和高林为计算所/UCAS，Ying Shan与Yan-Pei Cao为腾讯AI Lab，后者另VAST；完整致谢含Rhino-Bird RBFR2023001。Jing-Wen Yang在后续MesoSplats正式IEEE简介被明确为高林指导的计算所硕士，具体学位起止日期未列。Jia-Mu Sun本人明确2021-09至2024-07为高林指导UCAS硕士、9月起UCSD博士；其2020腾讯实习及2025字节实习均未说明对应DMiT。仍缺同项学生企业科研职责及准确研究参与时点，保持线索。"
       },
       {
         "title": "NeRFFaceLighting: Implicit and Disentangled Face Lighting Representation Leveraging Generative Prior in Neural Radiance Fields",
@@ -72353,6 +72364,41 @@ const facultyPaperAudits = {
         "year": 2026,
         "outcome": "lead",
         "note": "arXiv2602.01335v1日期2026-02-01，已在截止期内公开，不能仅因SIGGRAPHAsia2026正式会议较晚遗漏。首稿明确Chunyu Wang为Tencent Hunyuan；Yu Xu、Juan Cao、高林为UCAS，Oliver Deussen为Konstanz，Tong-Yee Lee为成功大学，Yuxin Zhang与Fan Tang的单位未在HTML完整映射。以Schema Grammar和感知/迁移/生成/诊断代理转移视觉隐喻逻辑；原稿结论后直接参考文献，无独立致谢。Yuxin Zhang本人履历写2025-07起字节正式研究员、博士导师Changsheng Xu和Weiming Dong，不能当作高林在读学生。尚缺其他学生具名高林指导和腾讯同项职责，保留线索。"
+      },
+      {
+        "title": "FLASHand: Feed-forward reLightable and Animatable Single-view Hand Reconstruction",
+        "url": "https://dl.acm.org/doi/10.1145/3799902.3811039",
+        "year": 2026,
+        "outcome": "no-evidence",
+        "note": "ACM正式出版2026-07-19，Article43、11页。Ling-Xiao Zhang、高林署计算所/UCAS，Wei-Hong He、Yu-Xuan Yang、Yunbing Xing署计算所，Yu-Kun Lai署Cardiff；本篇结合NIMBLE参数先验、网格绑定解耦2DGS、跨注意力属性预测和PBR重光照实现单图前馈手部重建。完整致谢仅国自然、北京科技计划、EPSRC和ICT，唯一编号脚注为PolyHaven资源。使用已有基础模型和公共资源不构成目标企业的具名三方关系。"
+      },
+      {
+        "title": "MesoSplats: Texture Synthesis With Gaussian Splatting",
+        "url": "https://ieeexplore.ieee.org/document/11589425/",
+        "year": 2026,
+        "outcome": "no-evidence",
+        "note": "IEEE正式在线2026-06-30，TVCG32(9)7951–7964。Jing-Wen Yang正式简介明确其计算所硕士由Prof.Lin Gao指导；Jie Yang为2022年已获博士的计算所助理教授，Yi-Hua Huang为港大在读博士，Yong-Liang Yang为Bath，Yan-Pei Cao在本篇署VAST、为其联合创始人。网格/高斯混合表示、隐式局部特征与一致性调节、可平铺补丁匹配合成中尺度纹理。尚未取得完整正文资助/脚注，现有原出版单位没有腾讯任职映射，不能迁入DMiT中Yan-Pei Cao的旧腾讯双署名。"
+      },
+      {
+        "title": "ROS-GS: Relightable Outdoor Scenes With Gaussian Splatting",
+        "url": "https://arxiv.org/html/2509.11275v1",
+        "year": 2025,
+        "outcome": "no-evidence",
+        "note": "arXiv2509.11275v1日期2025-09-14，高林主页2026期刊条目为同作，仅计一次。原稿地址明确Lianjun Liao、Chunhui Zhang为北方工业大学，Tong Wu、Henglei Lv、高林为计算所/UCAS，Bailin Deng为Cardiff。先用2DGS和单目法线重建，再以球面高斯太阳及SH天空分解材质/光照，渐进优化支持室外重光照。原稿结论后直接参考文献、无独立致谢，未见目标企业具名任职或学生项目参与；不能把吴桐毕业后华为工作迁入此稿。"
+      },
+      {
+        "title": "MeshSeqGen: Zero-shot Mesh Animation based on a Large Video Generation Model",
+        "url": "https://ieeexplore.ieee.org/abstract/document/11699186/",
+        "year": 2026,
+        "outcome": "no-evidence",
+        "note": "IEEE EarlyAccess首在线2026-09-21，DOI10.1109/TVCG.2026.3735839，处于截止期内。正式作者单位Yun-Peng Xiao与Yong-Liang Yang为Bath、Jie Yang及高林为计算所、Chuan Li为LambdaInc.。摘要描述用大视频生成及多视图模型作为时空引导，结合网格高斯表示学习结构一致的变形。现阶段已核正式摘要与全部作者单位，完整正文和贡献/资助尚待取得；没有目标企业具名员工及高林在读学生同项角色证据，不据模型使用或Lambda署名确证。"
+      },
+      {
+        "title": "Recent advances in implicit representation-based 3D shape generation",
+        "url": "https://link.springer.com/article/10.1007/s44267-024-00042-1",
+        "year": 2024,
+        "outcome": "no-evidence",
+        "note": "VisualIntelligence2:9，正式在线2024-03-25。Jia-Mu Sun、Tong Wu与高林均双署计算所/UCAS；文章按SDF、辐射场和三平面等表示及生成架构梳理隐式3D形状生成。完整Contributions说明作者参与文献收集、审阅、撰写和修改，完整致谢感谢Yu-Jie Yuan文献整理建议、Funding仅国自然和北京基金。没有具名企业任职或同项企业科研角色，引用企业论文不能当作本篇合作。"
       }
     ]
   },
@@ -72372,7 +72418,18 @@ const facultyPaperAudits = {
       "https://arxiv.org/html/2605.29524v3",
       "https://arxiv.org/html/2609.34597v1",
       "https://arxiv.org/html/2512.05958v2",
-      "https://arxiv.org/html/2509.21057v2"
+      "https://arxiv.org/html/2509.21057v2",
+      "https://dblp.org/pid/251/5365",
+      "https://arxiv.org/abs/2602.01225",
+      "https://arxiv.org/abs/2602.01225v1",
+      "https://arxiv.org/abs/2607.07209",
+      "https://openreview.net/forum?id=XfmTSEvETM",
+      "https://arxiv.org/abs/2610.41323",
+      "https://arxiv.org/html/2602.01225v1",
+      "https://arxiv.org/html/2607.07209v2",
+      "https://arxiv.org/html/2610.41323v1",
+      "https://eprint.iacr.org/2026/1273",
+      "https://eprint.iacr.org/2025/1340"
     ],
     "papers": [
       {
@@ -72409,9 +72466,44 @@ const facultyPaperAudits = {
         "year": 2025,
         "outcome": "no-evidence",
         "note": "最早公开稿为2025-09-25，后列ICLR2026；已核2026-03-02 v2正文、附录、脚注及致谢，按同一工作计1条。作者全部署港科大、港科大广州、北大、清华及NUS等高校；致谢为港科大广州Red Bird MPhil Program支持，未见范围企业作者或同项企业科研参与依据。"
+      },
+      {
+        "title": "Bifrost: A Much Simpler Secure Two-Party Data Join Protocol for Secure Data Analytics",
+        "url": "https://arxiv.org/html/2602.01225v1",
+        "year": 2026,
+        "outcome": "no-evidence",
+        "note": "首发2026-02-01，已核v1正文、附录及脚注。全部作者署复旦大学或港科大，未见范围企业作者及同项企业实习说明；采用Visa Research代码是工具来源，不构成范围企业合作。2026-02-05 v2摘要已核，v2 HTML返回406，未以未读版本正文作结论。"
+      },
+      {
+        "title": "Continual Learning With Participation Privacy: An Auditable Buffering-Aggregation Recipe",
+        "url": "https://arxiv.org/html/2607.07209v2",
+        "year": 2026,
+        "outcome": "no-evidence",
+        "note": "已核2026-08-25 v2正文、附录和脚注，arXiv v1于2026-07-08公开；该版明确修正ICML2026前会稿的技术条件，按同一工作计1条。完整作者署香港大学、CMU及港科大，未见范围企业作者或具名同项企业科研参与依据。OpenReview会稿页面触发验证，未核其正文，不能据此补出其他披露。"
+      },
+      {
+        "title": "OrionLink: Single Sign-On with Oblivious Identity Brokers",
+        "url": "https://arxiv.org/html/2610.41323v1",
+        "year": 2026,
+        "outcome": "no-evidence",
+        "note": "虽列NDSS2027，已有2026-10-30公开稿，按2026年同一工作计1条。已核v1正文、附录、通讯脚注与致谢；作者全部署北航、中科大、港科大和北邮。Yijia Fang有北航/港科大双重署名，但没有范围企业作者；致谢为北京及国家自然科学基金和中央高校经费，不能确认企业关系。"
+      },
+      {
+        "title": "Achieving Tight Space-Time Tradeoff and Practical Performance in Preprocessing PIR with Multi-level Recursion",
+        "url": "https://eprint.iacr.org/2026/1273",
+        "year": 2026,
+        "outcome": "lead",
+        "note": "IACR作者元数据明确Zhechen Li、Cheng Hong署蚂蚁集团，Chang Shi、Bo Peng署北京大学，Mingxun Zhou署港科大，具备企业合著线索。已读摘要及作者/联系元数据；页面历史为2026-06-17 received、2026-07-08 revised，未把received等同首次公开。原文仅提供PDF、版本历史页触发验证，尚未核正文、实习脚注及具体指导关系；不能由北大学生邮箱或共同署名推定周铭洵指导及学生参与蚂蚁同项科研。"
+      },
+      {
+        "title": "Zelda: Efficient Multi-server Preprocessing PIR with Unconditional Security",
+        "url": "https://eprint.iacr.org/2025/1340",
+        "year": 2025,
+        "outcome": "no-evidence",
+        "note": "IACR2025稿与IEEE S&P2026正式版按同一工作计1条；已读IACR摘要、作者单位、联系方式与历史元数据（2025-07-23 received、2025-12-04 revised）。全部作者署IIT Madras、港科大、北大及CMU，无范围企业作者。原文入口仅PDF，尚未核正文及致谢，不据元数据声称全文已核。"
       }
     ],
-    "note": "首批核读5项原始论文。本人官方个人页与院系页匹配，完整独立书目及剩余工作尚未闭合，保持梳理中；年份按已核最早公开稿。"
+    "note": "已继续核查5项，累计10项。官方个人书目与独立DBLP目录已交叉；剩余论文与部分PDF正文、版本历史尚待核，继续保持梳理中。"
   },
   "Q9AV25UAAAAJ": {
     "from": "2023-01-01",
@@ -72435,7 +72527,17 @@ const facultyPaperAudits = {
       "https://ieeexplore.ieee.org/document/11429613/authors",
       "https://scholars.cityu.edu.hk/en/publications/adaptive-bayesian-optimization-for-online-bandit-model-partitioni/",
       "https://doi.org/10.1109/TMC.2026.3674795",
-      "https://ieeexplore.ieee.org/document/11437533/authors"
+      "https://ieeexplore.ieee.org/document/11437533/authors",
+      "https://dl.acm.org/doi/10.1145/3745756.3809222",
+      "https://dl.acm.org/doi/10.1145/3774906.3800466",
+      "https://dl.acm.org/doi/10.1145/3812836.3814753",
+      "https://dl.acm.org/doi/10.1145/3795866.3844471",
+      "https://dl.acm.org/doi/10.1145/3774906.3802753",
+      "https://dl.acm.org/doi/10.1145/3570361.3592524",
+      "https://geardvfs.github.io/",
+      "https://scholars.cityu.edu.hk/en/persons/zhenjili/supervised/",
+      "https://scholars.cityu.edu.hk/en/studentTheses/mobile-based-human-computer-interaction-systems-with-energy-effic/",
+      "https://www.cs.cityu.edu.hk/~zhenjili/2023-MobiCom-GearDVFS.pdf"
     ],
     "papers": [
       {
@@ -72472,8 +72574,36 @@ const facultyPaperAudits = {
         "url": "https://ieeexplore.ieee.org/document/11437533/authors",
         "outcome": "no-evidence",
         "note": "2026-03-17早发，Jun You双署港科大广州/城大，Jia Yan和Liuqing Yang属港科大广州，Zhenjiang Li属城大。IEEE正式Authors完整逐人单位已核读，未见14家目标企业作者。已核公开摘要与单位元数据，未核读PDF全文及致谢。"
+      },
+      {
+        "title": "Reliable Metal Foreign Object Detection for Mobile Wireless Charging via Harmonic Fingerprinting",
+        "url": "https://dl.acm.org/doi/10.1145/3745756.3809222",
+        "year": 2026,
+        "outcome": "no-evidence",
+        "note": "ACM正式页于2026-06-20公开。已核摘要及逐人作者单位：Shenyao Jiang、Lixiang Han、Zhenjiang Li为香港城市大学；Yang Liu为佛罗里达州立大学；Xinyu Wang、Hao Zhou为中国科学技术大学。该版本未列目标企业作者；Lixiang Han毕业后任职腾讯的信息不能迁移为本篇企业署名。原稿全文和致谢尚未通读。"
+      },
+      {
+        "title": "ExoMem: OS-Governed Memory for Local Large-LLM Inference on Mobile Edge Devices",
+        "url": "https://dl.acm.org/doi/10.1145/3795866.3844471",
+        "year": 2026,
+        "outcome": "no-evidence",
+        "note": "ACM正式页于2026-10-26公开。已核摘要与完整作者单位：Jun You、Kun Wang、Jiesong Chen、Zhenjiang Li为香港城市大学，Zhidan Liu为香港科技大学（广州），未列目标企业作者。正式版本确实包含Jiesong Chen，个人主页的简略书目漏列该人，按正式版本保留。原稿全文及致谢未通读。"
+      },
+      {
+        "title": "Longan: Ultra-Low-Power, Long-Range LoRa Receiver for LPWANs",
+        "url": "https://dl.acm.org/doi/10.1145/3774906.3802753",
+        "year": 2026,
+        "outcome": "no-evidence",
+        "note": "ACM正式页于2026-05-10公开。已核公开正文、逐人作者单位与致谢：Mingzhe Li、Zhenjiang Li为香港城市大学，Tao Chen在本篇署名为美国得州Plano独立研究员。致谢仅香港RGC GRF CityU11202623，未见目标企业参与证据；不得用Tao Chen其他时期的Samsung工作信息替换本篇单位。"
+      },
+      {
+        "title": "A Workload-Aware DVFS Robust to Concurrent Tasks for Mobile Devices",
+        "url": "https://dl.acm.org/doi/10.1145/3570361.3592524",
+        "year": 2023,
+        "outcome": "lead",
+        "note": "正式出版2023-07-10；本篇原出版单位及作者公开稿均明确Chengdong Lin双署城大与阿里达摩院，Kun Wang、Zhenjiang Li署城大，Yu Pu署阿里达摩院。城大博士论文目录明确Lin于2023-04-25获博士、李镇江指导，论文摘要包含相同workload-aware DVFS框架，研究在读期间已有；不可按7月出版日期断言届时仍在读，也不采用其后华为任职替换本篇单位。公开原稿首页无实习脚注，第13页致谢仅匿名审稿人/shepherd并列李镇江通讯作者。已读首页、结论/致谢及一页参考，未通读16页全文；仍缺学生在阿里同项研究的具名实习、项目职责或其他实质企业参与证据，保留线索。"
       }
     ],
-    "note": "官方和本人主页匹配为城大计算机教授李镇江。本人组员名单列有具名在读及毕业年，但不把共同作者自动认作本篇在读学生。首批5项已核公开摘要和完整作者单位，技术全文、完整书目与版本仍待对照。"
+    "note": "继续逐项核读正式作者单位及可读原文，全部书目和版本仍待独立对照。"
   }
 };
