@@ -71206,7 +71206,22 @@ const facultyPaperAudits = {
       "https://arxiv.org/abs/2509.15178",
       "https://arxiv.org/html/2509.15178v1",
       "https://dl.acm.org/doi/10.1145/3641519.3657471",
-      "https://dl.acm.org/doi/fullHtml/10.1145/3641519.3657471"
+      "https://dl.acm.org/doi/fullHtml/10.1145/3641519.3657471",
+      "https://scholars.cityu.edu.hk/en/publications/chirp-level-information-based-collaborative-key-generation-for-lo/",
+      "https://scholars.cityu.edu.hk/en/publications/chirpkey-a-chirp-level-information-based-key-generation-scheme-fo/",
+      "https://scholars.cityu.edu.hk/en/publications/cross-device-firmware-bug-detection-in-deployed-iot-systems-based/",
+      "https://scholars.cityu.edu.hk/en/publications/secure-and-reliable-indoor-ranging-an-analysis-of-industry-protoc/",
+      "https://scholars.cityu.edu.hk/en/publications/towards-zero-trust-security-in-healthcare-gcn-driven-ddos-detecti/",
+      "https://doi.org/10.1109/TMC.2025.3591298",
+      "https://doi.org/10.1109/INFOCOM53939.2023.10228886",
+      "https://doi.org/10.1109/TCE.2025.3628894",
+      "https://doi.org/10.1109/TII.2026.3680098",
+      "https://doi.org/10.1109/ICC59461.2026.11587522",
+      "https://ieeexplore.ieee.org/document/11087630/authors",
+      "https://ieeexplore.ieee.org/document/10228886/authors",
+      "https://ieeexplore.ieee.org/document/11225896/authors",
+      "https://ieeexplore.ieee.org/document/11488266/authors",
+      "https://ieeexplore.ieee.org/document/11587522/authors"
     ],
     "papers": [
       {
@@ -71327,9 +71342,44 @@ const facultyPaperAudits = {
         "year": 2024,
         "outcome": "no-evidence",
         "note": "ACM SIGGRAPH 2024于2024-07-13上线，正式HTML全文逐人单位：Zhenwei Wang、Gerhard Hancke、Rynson Lau属城大，Tengfei Wang属上海人工智能实验室，Ziwei Liu属南洋理工。原文致谢国家研发计划、上海AILab及RGC GRF11205620。上海AILab超出14家企业范围，没有目标企业参与证据。"
+      },
+      {
+        "title": "Chirp-level Information-based Collaborative Key Generation for LoRa Networks via Perturbed Compressed Sensing",
+        "url": "https://ieeexplore.ieee.org/document/11087630/authors",
+        "year": 2025,
+        "outcome": "no-evidence",
+        "note": "2025-07-22首发、2026年1月出卷，不把卷号当首发。IEEE Authors逐人完整单位及传记核读，Huanqi Yang、Zehua Sun、Gerhard Hancke、Weitao Xu属城大/城大深圳院，Hongbo Liu属电子科大，Xianjin Xia属港理工，Yu Zhang和Tao Gu属Macquarie；无目标企业。与INFOCOM2023同八作者ChirpKey同项目技术脉络，2025摘要新增超范围中继和星/链式群组密钥，版本关系保留说明，未计任何重复关系。"
+      },
+      {
+        "title": "ChirpKey: A Chirp-level Information-based Key Generation Scheme for LoRa Networks via Perturbed Compressed Sensing",
+        "url": "https://ieeexplore.ieee.org/document/10228886/authors",
+        "year": 2023,
+        "outcome": "no-evidence",
+        "note": "INFOCOM2023正式题录与IEEE Authors页独立逐人核读：八人单位全部城大/城大深圳院、电子科大、港理工及Macquarie，未见目标企业作者。校方记录所载资助为NSFC、RGC、深圳科研与城大经费，不将LoRa设备/标准当企业关系。与2025 TMC扩展稿不重复计关系；本条保留原始会议文献的版本来源。"
+      },
+      {
+        "title": "Cross-Device Firmware Bug Detection in Deployed IoT Systems Based on Twisted-CodeBERT-GCN Semantic Learning",
+        "url": "https://ieeexplore.ieee.org/document/11225896/authors",
+        "year": 2025,
+        "outcome": "no-evidence",
+        "note": "2025-11-04在线公开，2026年2月出卷。IEEE Authors完整逐人单位及传记：Hao Liu为东南大学/城大联合博士，Yucheng Liu为鹏城实验室，Yinghua Jiang、Liquan Chen为东南大学，Zhifu Zhang与Gerhard Petrus Hancke为城大。鹏城实验室不在当前14家企业范围；没有范围企业作者。原稿致谢只读校方转录的RGC、NSFC和鹏城项目，不声称通读PDF。"
+      },
+      {
+        "title": "Secure and Reliable Indoor Ranging: An Analysis of Industry Protocols, Attacks, and Defences",
+        "url": "https://ieeexplore.ieee.org/document/11488266/authors",
+        "year": 2026,
+        "outcome": "no-evidence",
+        "note": "2026-04-20在线公开、8月出卷。四作者Dutliff Boshoff、Raphael Nkrow、Bruno Silva、Gerhard Hancke的IEEE正式单位全部城大；传记提到Boshoff现为Streli Technology技术负责人（调查外），Silva2013–2014 ABB访研不属于本项同期目标企业。未见14家企业参与；不把标题industry protocols或使用商用无线标准认作企业作者。"
+      },
+      {
+        "title": "Towards Zero-Trust Security in Healthcare: GCN-Driven DDoS Detection in an Edge-Cloud Architecture",
+        "url": "https://ieeexplore.ieee.org/document/11587522/authors",
+        "year": 2026,
+        "outcome": "no-evidence",
+        "note": "ICC2026官方题录与IEEE Authors完整单位核读：Morgana Mo Zhou、Zhifu Zhang、Hao Liu、Gerhard Hancke属城大，Yucheng Liu和Jia Zhou属鹏城实验室。没有14家企业作者；校方资助为RGC和鹏城项目，不把cloud-hosted测试设施当云厂商关系。"
       }
     ],
-    "note": "root授权恢复后使用本代理自有Chrome窗口，先update为minimized并get确认，再只读goto/DOM。所有后测均state:minimized和focused:false；无原生输入、下载、markHandoff，已关闭自有标签。本批5篇独立原始作者单位核读，尚未穷尽本人书目。"
+    "note": "本批5篇均经真实Chrome最小化自有窗口、公开出版社逐人完整作者单位核读。所有后测minimized+focused:false，关闭自有tab，无原生输入或下载。2023 ChirpKey及2025 TMC扩展保留来源，两项不产生重复关系；未宣称穷尽书目。"
   },
   "jQqTdHwAAAAJ": {
     "from": "2023-01-01",
@@ -71512,5 +71562,63 @@ const facultyPaperAudits = {
       }
     ],
     "note": "本批仅覆盖已核正式原稿中的SpecImmune共同作者记录；完整书目仍待逐篇核查，保持partial。"
+  },
+  "_RIupXUAAAAJ": {
+    "from": "2023-01-01",
+    "through": "2026-11-12",
+    "exhausted": false,
+    "sources": [
+      "https://people.ucas.ac.cn/~ict_gaolin",
+      "http://geometrylearning.com/lin/",
+      "https://dl.acm.org/doi/10.1145/3799902.3811048",
+      "https://rabberk.github.io/CameraSquad/",
+      "https://dl.acm.org/doi/10.1145/3721238.3730614",
+      "https://sagileo.github.io/GSHeadRelight/",
+      "https://sagileo.github.io/JointLight/",
+      "https://arxiv.org/abs/2610.29780",
+      "https://arxiv.org/html/2610.29780v1",
+      "https://arxiv.org/abs/2503.23284",
+      "https://arxiv.org/html/2503.23284v1",
+      "https://arxiv.org/abs/2307.11335",
+      "https://arxiv.org/html/2307.11335v1",
+      "https://wbhu.github.io/projects/Tri-MipRF/index.html"
+    ],
+    "papers": [
+      {
+        "title": "CameraSquad: Achieving Content Consistency in Parallel Multi-Trajectory Camera-Controlled Video Generation",
+        "url": "https://dl.acm.org/doi/10.1145/3799902.3811048",
+        "year": 2026,
+        "outcome": "lead",
+        "note": "已读取ACM正式公开HTML的作者、核心方法与完整致谢，2026-07-19出版，同一项目作者官网将Zhufeng Xu署计算所/UCAS，Xuan Gao署计算所/UCAS交叉学院；Yikang Ding、Xiaoqiang Liu、Haoxian Zhang、Pengfei Wan具名署快手Kling团队。方法为PRoPE相机/内容解耦及双模跨视角注意力。完整致谢仅国自然、北京重大项目、RoyalSociety和计算所创新基金。未取得学生的同期学籍/具名高林指导及其本项企业工作方式证据，故保留线索，不将署名直接确证。"
+      },
+      {
+        "title": "GSHeadRelight: Fast Relightability for 3D Gaussian Head Synthesis",
+        "url": "https://dl.acm.org/doi/10.1145/3721238.3730614",
+        "year": 2025,
+        "outcome": "lead",
+        "note": "已读取ACM正式公开HTML的作者、核心方法与完整致谢，2025-07-27出版，区别2026后上传arXiv版本。统一神经光辐射传输的高斯人头重光照；原文完整致谢列快手与CCF-快手大模型基金，但资助不能单独确证。项目页明确Henglei Lv署UCAS/计算所/雄安创新院，Jianzhu Guo、Xiaoqiang Liu、Pengfei Wan、Di Zhang署快手，高林为通讯作者。第一作者目前官网仅项目清单，未列具名导师及本项实习说明，尚缺同期学籍/正式指导和同项目企业参与方式。"
+      },
+      {
+        "title": "JointLight: Human-Centric Video Relighting with Asynchronous RGB-Irradiance Joint Modeling",
+        "url": "https://arxiv.org/html/2610.29780v1",
+        "year": 2026,
+        "outcome": "lead",
+        "note": "arXiv原始记录2026-10-21v1明确关联正式DOI10.1145/3829340.3842252，因此仍在11/12截止范围；已读取原稿公开HTML的作者、核心方法与完整致谢。异步RGB/辐照度联合去噪及synthetic-to-real域匹配，与GSHeadRelight的高斯头模型是独立研究。Henglei Lv、Yichen Wang署计算所/UCAS，Xiaoqiang Liu、Haoxian Zhang、Pengfei Wan署快手，高林通讯；完整致谢为国自然、北京重大项目、RoyalSociety和计算所基金。原文无本项实习脚注，导师和学生本项参与方式未闭合，保持线索。"
+      },
+      {
+        "title": "SketchVideo: Sketch-based Video Generation and Editing",
+        "url": "https://arxiv.org/html/2503.23284v1",
+        "year": 2025,
+        "outcome": "lead",
+        "note": "2025-03-30 arXiv2503.23284v1首公开，CVPR2025。已读取原稿公开HTML的作者、核心方法与完整致谢，包括跳层DiT草图控制、跨帧注意力和latentfusion编辑以及完整致谢。原文列计算所/UCAS、港科大及快手，作者Feng-Lin Liu、Hongbo Fu、Xintao Wang、Weicai Ye、Pengfei Wan、Di Zhang、高林；致谢列CCF-快手基金与公共科研项目。HTML未保留全部作者-单位上标映射，未读取PDF；不能仅凭资助或未核上标确认学生/企业参与。项目网站客户端阻止未绕过，本项具体学生、指导及参与方式待进一步具名源核对。"
+      },
+      {
+        "title": "Tri-MipRF: Tri-Mip Representation for Efficient Anti-Aliasing Neural Radiance Fields",
+        "url": "https://arxiv.org/html/2307.11335v1",
+        "year": 2023,
+        "outcome": "no-evidence",
+        "note": "2023-07-21 arXiv2307.11335v1首公开，ICCV2023。已读原稿公开HTML及作者项目页；三正交mipmap编码和cone-casting实现抗混叠。项目页明确Wenbo Hu、Lin Ma、Bangbang Yang、Xiao Liu、Yuewen Ma为字节PICO，Yuling Wang署清华，高林署计算所；原稿另列Yuling双署PICO/清华。没有可识别的高林UCAS在读学生，也未取得其指导清华Yuling Wang的具名证据，不把此篇企业共作等同于本项目教师-学生-员工三方关系；原稿无研究致谢/实习声明。"
+      }
+    ]
   }
 };
