@@ -72202,7 +72202,30 @@ const facultyPaperAudits = {
       "https://ieeexplore.ieee.org/document/10964878/",
       "https://ieeexplore.ieee.org/document/10964878/authors",
       "https://ieeexplore.ieee.org/document/10964878/footnotes",
-      "https://orca.cardiff.ac.uk/id/eprint/177906/1/DeferredGS_TPAMI%20%282%29.pdf"
+      "https://orca.cardiff.ac.uk/id/eprint/177906/1/DeferredGS_TPAMI%20%282%29.pdf",
+      "https://arxiv.org/html/2302.10237v1",
+      "https://dl.acm.org/doi/10.1145/3632947",
+      "https://dl.acm.org/doi/epdf/10.1145/3632947",
+      "http://geometrylearning.com/VideoRelighting/",
+      "https://arxiv.org/html/2410.18355v1",
+      "https://ieeexplore.ieee.org/document/11184660/",
+      "https://ieeexplore.ieee.org/document/11184660/authors",
+      "https://geometrylearning.com/bibtex/cvm2024.txt",
+      "https://doi.org/10.1007/s41095-024-0436-y",
+      "https://ieeexplore.ieee.org/document/10897713/authors",
+      "https://arxiv.org/html/2403.11134v1",
+      "https://ieeexplore.ieee.org/ielx8/10750449/10897710/10897713.pdf?tp=&arnumber=10897713&isnumber=10897710&ref=",
+      "https://arxiv.org/abs/2311.13297",
+      "https://arxiv.org/html/2311.13297v2",
+      "https://link.springer.com/chapter/10.1007/978-3-031-72949-2_16",
+      "https://arxiv.org/abs/2403.01414",
+      "https://arxiv.org/html/2403.01414v2",
+      "https://geometrylearning.com/MuNeRF/",
+      "https://ieeexplore.ieee.org/document/10443587/authors",
+      "https://link.springer.com/chapter/10.1007/978-981-97-2092-7_11",
+      "https://cg.cs.tsinghua.edu.cn/jittor/news/2023-09-16-08-50-00-00-e3sym/",
+      "https://github.com/renwuli/je3sym",
+      "https://openaccess.thecvf.com/content/ICCV2023/papers/Li_E3Sym_Leveraging_E3_Invariance_for_Unsupervised_3D_Planar_Reflective_Symmetry_ICCV_2023_paper.pdf"
     ],
     "papers": [
       {
@@ -72449,6 +72472,76 @@ const facultyPaperAudits = {
         "year": 2024,
         "outcome": "no-evidence",
         "note": "VisualIntelligence2:9，正式在线2024-03-25。Jia-Mu Sun、Tong Wu与高林均双署计算所/UCAS；文章按SDF、辐射场和三平面等表示及生成架构梳理隐式3D形状生成。完整Contributions说明作者参与文献收集、审阅、撰写和修改，完整致谢感谢Yu-Jie Yuan文献整理建议、Funding仅国自然和北京基金。没有具名企业任职或同项企业科研角色，引用企业论文不能当作本篇合作。"
+      },
+      {
+        "title": "SceneHGN: Hierarchical Graph Networks for 3D Indoor Scene Generation with Fine-Grained Geometry",
+        "url": "https://arxiv.org/abs/2302.10237",
+        "year": 2023,
+        "outcome": "no-evidence",
+        "note": "原始投稿首发2023-02-16；已核原文作者单位、分层场景生成方法及完整致谢。高林、孙嘉木、杨洁署名计算所/国科大，Kaichun Mo与Leonidas Guibas署名斯坦福，Yu-Kun Lai署名卡迪夫。资助为北京/国家自然科学基金、中科院青年项目，以及美方ARL、Vannevar Bush与Adobe赠款；未见范围内企业具名参与或学生同项企业职责证据。"
+      },
+      {
+        "title": "Haisor: Human-aware Indoor Scene Optimization via Deep Reinforcement Learning",
+        "url": "https://dl.acm.org/doi/10.1145/3632947",
+        "year": 2023,
+        "outcome": "no-evidence",
+        "note": "出版历史列2023-11-18在线作者稿，早于TOG正式出版2024-01-03，按2023年同一作品计一次。已核普通全文的方法、实验与结论及原文首页完整脚注：孙嘉木/高林为计算所与国科大，杨洁为计算所，Kaichun Mo为斯坦福与NVIDIA Research，Guibas为斯坦福，Lai为卡迪夫。方法以两层场景图、DQN和MCTS优化人类可达性；脚注为公共项目及Adobe赠款，未见范围内企业的学生同项职责。"
+      },
+      {
+        "title": "Real-time 3D-aware Portrait Video Relighting",
+        "url": "https://arxiv.org/abs/2410.18355",
+        "year": 2024,
+        "outcome": "no-evidence",
+        "note": "作者项目页确认CVPR2024，同年10-24的arXiv版本为同一作品。已核原文方法、实验、结论和完整致谢；双编码器分离反照率/光照三平面，时序Transformer减少闪烁。项目页将全部作者映射到计算所、北交大、UCSD、卡迪夫、港城大/港科大、国科大与北大；完整致谢为公共资助、北交大并行计算协助和Yu-Ying Yeh比较数据支持，未见范围内企业具名参与。"
+      },
+      {
+        "title": "SeG-Gaussian: Segmentation-Guided 3D Gaussian Optimization for Novel View Synthesis",
+        "url": "https://ieeexplore.ieee.org/document/11184660/",
+        "year": 2025,
+        "outcome": "no-evidence",
+        "note": "TVCG首发2025-09-29，31(12):10815–10827，DOI10.1109/TVCG.2025.3615421。已核正式摘要、引言预览与全部作者简介；以分割信息指导Gaussian分裂/克隆及排斥、平滑正则。Ling-Xiao Zhang/高林为计算所与国科大，陈博江为McGill在读博士，简介明确曾由高林指导计算所科研实习，Lai为卡迪夫；公开单位中未见范围内企业。正文与致谢需要登录，仍保留全文核查缺口。"
+      },
+      {
+        "title": "Recent Advances in 3D Gaussian Splatting",
+        "url": "https://doi.org/10.1007/s41095-024-0436-y",
+        "year": 2024,
+        "outcome": "confirmed",
+        "note": "原稿于2024-03-17首发，正式CVM2024 10(4):613–642为同一作品。正式PDF第613页明确Yan-Pei Cao双署Tencent AI Lab与VAST；第629页贡献声明逐名列Tong Wu文献梳理和初稿，Yu-Jie Yuan等研究分析/部分写作，Cao与Lin Gao等确定选题范围并改进写作。第641页明确Tong和Yuan同期为计算所在读博士；高林本人毕业博士名录具名列出两人，闭合指导关系。原稿Cao仅署VAST，企业身份以正式原文补列为准；Rhino-Bird资助仅为补充，决定依据是各方具名同项实际任务，不推定实习或雇佣身份。确认高林—腾讯关系并记录两位学生分支，同一论文去重只新增1项。已独立核正式PDF首页、贡献/声明及作者简介，未逐页通读全部30页技术正文；原稿完整综述分类/声明由并行核读补足。"
+      },
+      {
+        "title": "Retargeting Visual Data with Deformation Fields",
+        "url": "https://arxiv.org/abs/2311.13297",
+        "year": 2023,
+        "outcome": "no-evidence",
+        "note": "原始投稿首发2023-11-22；2024-08-05修订与ECCV2024正式章节合并计一次。已核原文前半部的连续形变场方法，以及正式出版页2024-10-31日期、全部作者单位；吴桐与高林为国科大，其余为RWTH Aachen，未见范围内企业署名。arXiv HTML转换在3.3节后截断，正式正文为订阅预览，后半部实验、结论和致谢仍需原稿补读。"
+      },
+      {
+        "title": "Unsigned Orthogonal Distance Fields: An Accurate Neural Implicit Representation for Diverse 3D Shapes",
+        "url": "https://arxiv.org/abs/2403.01414",
+        "year": 2024,
+        "outcome": "no-evidence",
+        "note": "原始投稿首发2024-03-03，2024-04-01版与CVPR2024同作。已核原文首页、三方向无符号距离场方法、实验/局限/结论及附录目录；单位为东华大学、自动化所、计算所和国科大。首页完整资助脚注为国家自然科学基金、上海自然科学基金和中央高校经费；结论后直接参考文献，未见独立企业致谢或范围内企业具名参与。"
+      },
+      {
+        "title": "MuNeRF: Robust Makeup Transfer in Neural Radiance Fields",
+        "url": "https://ieeexplore.ieee.org/document/10443587/",
+        "year": 2024,
+        "outcome": "no-evidence",
+        "note": "TVCG首发2024-02-22，31(3):1746–1757（2025卷期），DOI10.1109/TVCG.2024.3368443。已核作者项目页的两阶段NeRF/妆容模块与UV补丁判别器、正式摘要/引言预览、资助和所有简介。原署名均计算所/国科大与惠灵顿；袁宇杰同期在读博士、Xinyang Han为国科大本科生，Yue He简介写已获本硕学位并现就职Ant Group，不能反推其仍为参与该公司项目的学生。资助为公共项目；正式全文需要登录，未据后来任职确证关系。"
+      },
+      {
+        "title": "Multi-level Patch Transformer for Style Transfer with Single Reference Image",
+        "url": "https://link.springer.com/chapter/10.1007/978-981-97-2092-7_11",
+        "year": 2024,
+        "outcome": "no-evidence",
+        "note": "CVM2024正式首发2024-03-30，LNCS14593:221–239。已核正式摘要、全部作者单位和完整致谢；CycleTransformer以多尺度补丁Transformer、全局特征和动态滤波解码器配合循环一致训练处理单参考图风格迁移。Yue He/袁宇杰/陈姝宇/高林为计算所与国科大；Lan Chen为自动化所与国科大。致谢仅北京自然科学基金、国家自然科学基金和中科院青年项目，未见范围内企业具名参与。正式正文为订阅预览，尚未通读。"
+      },
+      {
+        "title": "E3Sym: Leveraging E(3) Invariance for Unsupervised 3D Planar Reflective Symmetry Detection",
+        "url": "https://openaccess.thecvf.com/content/ICCV2023/papers/Li_E3Sym_Leveraging_E3_Invariance_for_Unsupervised_3D_Planar_Reflective_Symmetry_ICCV_2023_paper.pdf",
+        "year": 2023,
+        "outcome": "no-evidence",
+        "note": "ICCV2023正式原文与团队技术说明、官方代码互证。已核原文首页、消融实验、结论和完整致谢：Ren-Wu Li与高林为计算所/国科大，Ling-Xiao Zhang、Chunpeng Li为计算所，Lai为卡迪夫；方法以E(3)不变点特征和SymGroup聚合无监督检测任意数量对称平面。完整致谢为国家重点研发、北京和国家自然科学基金及中科院青年项目，未见范围内企业具名参与。"
       }
     ]
   },
@@ -72676,7 +72769,14 @@ const facultyPaperAudits = {
       "https://ieeexplore.ieee.org/document/11044560/authors",
       "https://scholars.cityu.edu.hk/en/publications/poster-powering-iot-sensor-nodes-with-weak-light-sources/",
       "https://doi.org/10.1109/INFOCOMWKSHPS65812.2025.11152987",
-      "https://dl.acm.org/doi/10.1145/3680207.3765675"
+      "https://dl.acm.org/doi/10.1145/3680207.3765675",
+      "https://ieeexplore.ieee.org/document/10521621/authors",
+      "https://ieeexplore.ieee.org/document/10381803/authors",
+      "https://ieeexplore.ieee.org/document/10623717/authors",
+      "https://ieeexplore.ieee.org/document/10682854/authors",
+      "https://ieeexplore.ieee.org/document/10328465/authors",
+      "https://ieeexplore.ieee.org/document/10621387/authors",
+      "https://doi.org/10.1109/INFOCOM52122.2024.10621387"
     ],
     "papers": [
       {
@@ -72691,7 +72791,7 @@ const facultyPaperAudits = {
         "year": 2026,
         "url": "https://ieeexplore.ieee.org/document/11603432/authors",
         "outcome": "no-evidence",
-        "note": "2026-07-10早发、11月出卷，Jiani Cao、Lixiang Han、Kun Wang、Zhen Xiao、Zhenjiang Li五人全部城大计算机系。摘要明确DTMM方法，与2024同组会议工作有技术延续，未重复计关系。IEEE正式Authors完整逐人单位已核读，未见14家目标企业作者。已核公开摘要与单位元数据，未核读PDF全文及致谢。课题组网页列Han现腾讯、Xiao现华为；原稿署名全城大，未据现任职倒推本项企业参与。"
+        "note": "2026-07-10期刊早发、11月卷期，正式五作者Jiani Cao、Lixiang Han、Kun Wang、Zhen Xiao、Zhenjiang Li全部城大计算机系；不能把Han/Xiao之后腾讯或华为任职迁入本篇。已补核DTMM INFOCOM2024版本摘要与完整单位：Lixiang Han、Zhen Xiao、Zhenjiang Li均为香港城市大学，未列目标企业。早期三作者稿与2026后续五作者TinyML期刊稿使用同DTMM技术线，具体扩展声明尚未读到；先合为候选版本来源，不独立新增、不重复计算关系。 两版技术全文与完整致谢尚未通读。"
       },
       {
         "title": "ChronoCache: Adaptive KV State Management for Constant-Memory Edge LLM Inference",
@@ -72811,8 +72911,105 @@ const facultyPaperAudits = {
         "year": 2025,
         "outcome": "no-evidence",
         "note": "INFOCOM2025论文。已核摘要、逐人作者单位及机构页资助：Mingzhe Li、Zhen Xiao、Zhenjiang Li为香港城市大学；Cui Zhao为西安交通大学；未列目标企业。机构页列国家重点研发、NSFC及香港RGC。两页同作者Poster: Powering IoT Sensor Nodes with Weak Light Sources明确介绍近期WISE工作，机构资助段称与近期工作相关，作为同项目海报来源保留，不重复计算关系。原稿正文、致谢未通读。"
+      },
+      {
+        "title": "Enabling Multi-Frequency and Wider-band RFID Sensing using COTS Device",
+        "url": "https://ieeexplore.ieee.org/document/10521621/authors",
+        "year": 2024,
+        "outcome": "no-evidence",
+        "note": "首次在线2024-05-06。已核摘要、机构页资助及完整作者单位：Cui Zhao、Han Ding、Ge Wang、Wei Xi、Jizhong Zhao为西安交通大学，Zhenjiang Li为香港城市大学。资助为香港RGC、NSFC、中国博士后科学基金等，未列目标企业作者。原稿全文、致谢未通读；RF-Wise早期工作仅作为技术沿革，不凭同系统判定本文首发日期。"
+      },
+      {
+        "title": "Enhancing the Applicability of Sign Language Translation",
+        "url": "https://ieeexplore.ieee.org/document/10381803/authors",
+        "year": 2024,
+        "outcome": "no-evidence",
+        "note": "首次在线2024-01-05。已核摘要、机构页资助及完整单位：Jiao Li为香港城市大学/南科大，Jiakai Xu为香港城市大学/哥伦比亚大学，Yang Liu为剑桥大学，Weitao Xu、Zhenjiang Li为香港城市大学。未列目标企业作者。GASLA系统的早期会议稿发表于范围外，不能仅因系统名相同将本期刊稿直接改记2022；正式扩展说明和本文其余全文未读。"
+      },
+      {
+        "title": "Finger Tracking Using Wrist-Worn EMG Sensors",
+        "url": "https://ieeexplore.ieee.org/document/10623717/authors",
+        "year": 2024,
+        "outcome": "no-evidence",
+        "note": "首次在线2024-08-06。已核摘要、机构页资助及逐人作者单位：Jiani Cao、Lixiang Han、Zhenjiang Li为香港城市大学，Yang Liu为剑桥大学。资助为香港RGC GRF与CityU SRG，未列目标企业作者；不将Han后来的腾讯任职迁入本篇。原稿全文、致谢未通读。"
+      },
+      {
+        "title": "FreAuth: Novel Frequency Feature-Based Device Authentication for Magnetic Wireless Charging",
+        "url": "https://ieeexplore.ieee.org/document/10682854/authors",
+        "year": 2024,
+        "outcome": "no-evidence",
+        "note": "IWQoS2024。已核摘要及完整作者单位：Shenyao Jiang、Wangqiu Zhou、Hao Zhou、Jialin Deng、Haisheng Tan署中科大及中科院相关重点实验室、德清阿尔法创新研究院；Zhi Liu为日本电气通信大学；Zhenjiang Li为香港城市大学，未列目标企业作者。Shenyao在2024年9月前为中科大硕士，不能用之后城大博士学籍倒推本稿时的李镇江导师关系。FreAuth+后续稿是候选版本链，正式扩展声明未读到；原稿全文和致谢未读。"
+      },
+      {
+        "title": "Greta: Towards a General Roadside Unit Deployment Framework",
+        "url": "https://ieeexplore.ieee.org/document/10328465/authors",
+        "year": 2023,
+        "outcome": "no-evidence",
+        "note": "卷期2024年7月，首次在线2023-11-23。已核摘要、机构页资助及作者单位：Xianjing Wu为香港城市大学/同济大学，Zhidan Liu为深圳大学，Zhenjiang Li为香港城市大学，Shengjie Zhao为同济及教育部相关实验室。未列目标企业作者；科研项目资助不能代替企业员工参与证据。原稿全文、致谢未通读。"
       }
     ],
-    "note": "第四批四项独立工作；弱光供电海报合入同项目，不单独新增。"
+    "note": "第五批五项；Greta按首次在线2023记录，候选版本关系均明示边界。"
+  },
+  "BIFGeoUAAAAJ": {
+    "from": "2023-01-01",
+    "through": "2026-11-12",
+    "exhausted": false,
+    "sources": [
+      "https://cse.hkust.edu.hk/admin/people/faculty/profile/junxianh",
+      "https://jxhe.github.io/",
+      "https://jxhe.github.io/publications/",
+      "https://jxhe.github.io/group/",
+      "https://lockon-n.github.io/",
+      "https://vicent0205.github.io/",
+      "https://vicent0205.github.io/cv/",
+      "https://arxiv.org/abs/2502.07316",
+      "https://arxiv.org/abs/2503.18892",
+      "https://arxiv.org/abs/2312.15685",
+      "https://arxiv.org/abs/2509.06501",
+      "https://arxiv.org/abs/2412.17256",
+      "https://arxiv.org/html/2502.07316v4",
+      "https://arxiv.org/html/2503.18892v3",
+      "https://arxiv.org/html/2312.15685v2",
+      "https://arxiv.org/html/2509.06501v3",
+      "https://arxiv.org/html/2412.17256v2"
+    ],
+    "papers": [
+      {
+        "title": "CodeI/O: Condensing Reasoning Patterns via Code Input-Output Prediction",
+        "url": "https://arxiv.org/html/2502.07316v4",
+        "year": 2025,
+        "outcome": "existing",
+        "note": "首发2025-02-11，已核2025-05-21 v4正文、附录、脚注与致谢，原文明确研究在DeepSeek实习期间完成，Junlong Li与Daya Guo等具名企业作者同篇。主库已有何俊贤—DeepSeek本篇关系，本轮不重复新增。学生履历明确当时为上海交大硕士、2025-09才入港科大读博；主库以同期项目发布的具名跨校学术指导说明为依据，不能把此后的博士关系倒推到首稿。"
+      },
+      {
+        "title": "SimpleRL-Zoo: Investigating and Taming Zero Reinforcement Learning for Open Base Models in the Wild",
+        "url": "https://arxiv.org/html/2503.18892v3",
+        "year": 2025,
+        "outcome": "existing",
+        "note": "首发2025-03-24，已核2025-08-06 v3正文、附录和全部脚注。主库已有黄裕振—何俊贤—TikTok本篇关系及学生/企业导师同期履历，按既有关系核对而不重复新增。原文另有Keqing He署美团，但本稿脚注仅说明共同贡献，不能把TikTok实习证据移用于美团分支；该分支仍需独立同项科研参与依据。"
+      },
+      {
+        "title": "What Makes Good Data for Alignment? A Comprehensive Study of Automatic Data Selection in Instruction Tuning",
+        "url": "https://arxiv.org/html/2312.15685v2",
+        "year": 2023,
+        "outcome": "lead",
+        "note": "首发2023-12-25，ICLR2024正式版按同一工作计1条。已核v2正文、附录、脚注及致谢；Keqing He署美团、Yong Jiang署阿里，Wei Liu和Weihao Zeng的脚注明确工作在访问HKUST期间完成。该访问说明未将学生具体参与对应至企业同项科研，故保留合著线索。腾讯WeiXin Group仅在资助致谢中出现，不能据此确证腾讯关系。"
+      },
+      {
+        "title": "WebExplorer: Explore and Evolve for Training Long-Horizon Web Agents",
+        "url": "https://arxiv.org/html/2509.06501v3",
+        "year": 2025,
+        "outcome": "existing",
+        "note": "首发2025-09-08，已核v3正文、附录及完整作者单位，主库已有何俊贤—MiniMax关系，不重复新增。学生Junteng Liu履历进一步明确2024起在港科大读博、导师何俊贤；2025-02至2026-02在MiniMax实习，并在该实习条目中具名说明开发WebExplorer及开展长程搜索Agent的RL训练。该具体项目参与与论文MiniMax作者相互对应。"
+      },
+      {
+        "title": "B-STaR: Monitoring and Balancing Exploration and Exploitation in Self-Taught Reasoners",
+        "url": "https://arxiv.org/html/2412.17256v2",
+        "year": 2024,
+        "outcome": "lead",
+        "note": "首发2024-12-23，已核2025-03-04 v2正文、附录及脚注。Yijun Wang、Zifei Shan明确署腾讯，Lulu Zhao署BAAI；Weihao Zeng、Yuzhen Huang及Junxian He的港科大信息可核。当前课题组列前两人为博士生，但该论文脚注仅说明共同贡献，尚缺把具名学生在研究当时对应到腾讯同项科研的独立实习/项目说明，暂保留线索。"
+      }
+    ],
+    "note": "官方任职、学术ID及课题组身份已匹配，首批5篇原始论文已核，对已有confirmed工作只记existing而不重复计数。个人发表页明确为代表作选择，独立完整书目及其他论文尚待梳理，保持梳理中。"
   }
 };
