@@ -71048,15 +71048,19 @@ const facultyPaperAudits = {
       "https://dl.acm.org/doi/epdf/10.1145/3592473.3592568",
       "https://www.biorxiv.org/content/10.1101/2025.02.04.636381v1",
       "https://www.biorxiv.org/content/10.1101/2025.02.04.636381v1.full",
-      "https://www.biorxiv.org/content/10.1101/2025.02.04.636381v1.article-info"
+      "https://www.biorxiv.org/content/10.1101/2025.02.04.636381v1.article-info",
+      "https://dl.acm.org/doi/10.1145/3772318.3791151",
+      "https://dl.acm.org/doi/epdf/10.1145/3772318.3791151",
+      "https://arxiv.org/abs/2509.15891",
+      "https://arxiv.org/html/2509.15891v1"
     ],
     "papers": [
       {
         "title": "To Cooperate or Not to Cooperate: A Systematic Review and Meta-Analysis of Human Driving Behavior in Interactions with Autonomous Vehicles",
-        "url": "https://scholars.cityu.edu.hk/en/publications/to-cooperate-or-not-to-cooperate-a-systematic-review-and-meta-ana/",
+        "url": "https://dl.acm.org/doi/10.1145/3772318.3791151",
         "year": 2026,
         "outcome": "no-evidence",
-        "note": "学校机构库核对 CHI 2026 的四位作者、2026-04-13 正式日期、DOI 10.1145/3772318.3791151 及完整资助说明，均未提供14家目标企业的具名研究参与证据。研究是对人类驾驶者与自动驾驶互动的元分析；本批未读完整 PDF，不把机构库部门标签推广至每个人的全部任职。"
+        "note": "补核正式ACM完整HTML正文与官方eReader首页，四位作者Yilin Kou、Qian Zhou、Jianping Wang、Nancy Xiaonan Yu均署香港城市大学，无企业单位。正文为24篇研究的元分析，致谢GRF CityU11214925、江苏BZ2024062及Yang Gu研究筛选/编码和Jianhua Hou反馈，未见14家范围企业参与该项研究证据。文中Waymo、Lyft等是被讨论的数据来源/既有文献，不能移作本篇企业合作。正式日期2026-04-13。"
       },
       {
         "title": "Interventional Root Cause Analysis of Failures in Multi-Sensor Fusion Perception Systems",
@@ -71074,10 +71078,10 @@ const facultyPaperAudits = {
       },
       {
         "title": "Global Regulation and Excitation via Attention Tuning for Stereo Matching",
-        "url": "https://openaccess.thecvf.com/content/ICCV2025/html/Li_Global_Regulation_and_Excitation_via_Attention_Tuning_for_Stereo_Matching_ICCV_2025_paper.html",
+        "url": "https://arxiv.org/html/2509.15891v1",
         "year": 2025,
         "outcome": "no-evidence",
-        "note": "CVF 正式页与城大库同六位作者、ICCV2025页25539–25549，库中列 GRF11210622。机构库明确提示原稿机构信息不足，所以没有把部门归属当作全员任职。此次核对题录、摘要、原论文链接及资金记录；PDF未在本轮成功渲染，不能声称已读完整单位或全文，暂未见14家目标企业实研证据。"
+        "note": "从CVF正式页可见arXiv链接进入2025-09-19首稿并核读完整HTML，补齐原先未读到的逐人单位：Jiahao Li、Xinhong Chen、Zhengmin Jiang、Qian Zhou、Jianping Wang均署城大，Yung-Hui Li署Hon Hai Research Institute。致谢香港RGC GRF11210622；Hon Hai/鸿海不在当前14家范围企业，未见范围内企业同项目实研脚注。与ICCV2025正式题录同六作者及GREAT-Stereo方法，合并同项，不能把实验比较模型或代码引用当作关系。"
       },
       {
         "title": "360LiveCast: A Low-Latency and Bandwidth-Efficient Multicast Framework for Live 360 Video",
@@ -71285,7 +71289,12 @@ const facultyPaperAudits = {
       "https://cse.hkust.edu.hk/~parreaux/author/lionel-parreaux/",
       "https://cse.hkust.edu.hk/~parreaux/publication/",
       "https://dblp.org/search?q=Lionel%20Parreaux",
-      "https://dblp.org/pid/181/5785"
+      "https://dblp.org/pid/181/5785",
+      "https://dl.acm.org/doi/10.1145/3839500",
+      "https://dl.acm.org/doi/10.1145/3839514",
+      "https://dl.acm.org/doi/10.1145/3763144",
+      "https://dl.acm.org/doi/10.1145/3776689",
+      "https://dl.acm.org/doi/10.1145/3828701"
     ],
     "papers": [
       {
@@ -71343,8 +71352,43 @@ const facultyPaperAudits = {
         "year": 2024,
         "outcome": "no-evidence",
         "note": "Chrome 中读取 Springer 原出版页作者信息，全部作者为Chun Kit Lam和Lionel Parreaux，唯一署名单位HKUST；FLOPS2024。导师页可确认Lam培养关系；未见14家范围企业署名作者。Koka等外部系统仅作为方法比较，不构成企业人员参与证据。"
+      },
+      {
+        "title": "Programming with Composable Recursive Patterns and Transformations",
+        "url": "https://doi.org/10.1145/3839500",
+        "year": 2026,
+        "outcome": "no-evidence",
+        "note": "在自己最小化Chrome窗口通过正式ACM出版页核读完整作者单位（DOM Contributors）及出版日期2026-10-01，处于截止日2026-11-12内。Luyu Cheng和Lionel Parreaux为HKUST，Florent Ferrari为ENS de Lyon，Michael D. Adams为NUS；全名单未见14家范围企业署名作者，不能确认范围内教师—学生—企业同文关系。本项核读的是出版页作者/机构与公开书目信息，未声称读过受限全文或未见的实习脚注。"
+      },
+      {
+        "title": "Modular Type Safety for Traits with Extensible Variants and Deep Pattern Matching",
+        "url": "https://doi.org/10.1145/3839514",
+        "year": 2026,
+        "outcome": "no-evidence",
+        "note": "在自己最小化Chrome窗口通过正式ACM出版页核读完整作者单位（DOM Contributors）及出版日期2026-10-01，处于截止日2026-11-12内。Andong Fan和Ningning Xie为多伦多大学，Lionel Parreaux为HKUST；全名单未见14家范围企业署名作者，不能确认范围内教师—学生—企业同文关系。本项核读的是出版页作者/机构与公开书目信息，未声称读过受限全文或未见的实习脚注。"
+      },
+      {
+        "title": "A Lightweight Type-and-Effect System for Invalidation Safety: Tracking Permanent and Temporary Invalidation with Constraint-Based Subtype Inference",
+        "url": "https://doi.org/10.1145/3763144",
+        "year": 2025,
+        "outcome": "no-evidence",
+        "note": "在自己最小化Chrome窗口通过正式ACM出版页核读完整作者单位（DOM Contributors）及出版日期2025-10-09，处于截止日2026-11-12内。Cunyuan Gao和Lionel Parreaux均为HKUST；全名单未见14家范围企业署名作者，不能确认范围内教师—学生—企业同文关系。本项核读的是出版页作者/机构与公开书目信息，未声称读过受限全文或未见的实习脚注。"
+      },
+      {
+        "title": "The Simple Essence of Boolean-Algebraic Subtyping: Semantic Soundness for Algebraic Union, Intersection, Negation, and Equi-recursive Types",
+        "url": "https://doi.org/10.1145/3776689",
+        "year": 2026,
+        "outcome": "no-evidence",
+        "note": "在自己最小化Chrome窗口通过正式ACM出版页核读完整作者单位（DOM Contributors）及出版日期2026-01-08，处于截止日2026-11-12内。Chun Yin Chau和Lionel Parreaux均为HKUST；全名单未见14家范围企业署名作者，不能确认范围内教师—学生—企业同文关系。本项核读的是出版页作者/机构与公开书目信息，未声称读过受限全文或未见的实习脚注。"
+      },
+      {
+        "title": "First-Class Constrained Types: Elaboration, Type Inference, Approximation, and a Characterization of Termination",
+        "url": "https://doi.org/10.1145/3828701",
+        "year": 2026,
+        "outcome": "no-evidence",
+        "note": "在自己最小化Chrome窗口通过正式ACM出版页核读完整作者单位（DOM Contributors）及出版日期2026-08-17，处于截止日2026-11-12内。Chun Kit Lam和Lionel Parreaux为HKUST，Florent Ferrari为ENS de Lyon；全名单未见14家范围企业署名作者，不能确认范围内教师—学生—企业同文关系。本项核读的是出版页作者/机构与公开书目信息，未声称读过受限全文或未见的实习脚注。"
       }
     ],
-    "note": "首批8篇。官方TACO出版页明确是Selected Publications；已与DBLP独立书目比对，发现2026 Live in the Editor两种会议记录不在官方选择列表中，尚待原文核验及同题版本去重；2025及其他2026论文尚未完成，Google Scholar出现流量限制。不可标为全面完成。"
+    "note": "第二批5篇原出版页作者/机构与日期核读完成。两篇OOPSLA正式记录均2026-10-01，非截止日外作品；尚需核parser与Live in the Editor的CHI/UIST版本，且Selected列表与Scholar/独立书目仍未闭合，保持partial。"
   }
 };
