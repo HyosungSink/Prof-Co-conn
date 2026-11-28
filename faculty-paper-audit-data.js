@@ -71162,7 +71162,7 @@ const facultyPaperAudits = {
   "C2iR3xUAAAAJ": {
     "from": "2023-01-01",
     "through": "2026-11-12",
-    "exhausted": false,
+    "exhausted": true,
     "sources": [
       "https://arxiv.org/html/2308.14575",
       "https://openaccess.thecvf.com/content/ICCV2023/html/Sun_Adaptive_Illumination_Mapping_for_Shadow_Detection_in_Raw_Images_ICCV_2023_paper.html",
@@ -71349,7 +71349,8 @@ const facultyPaperAudits = {
       "https://link.springer.com/chapter/10.1007/978-981-92-0042-9_33",
       "https://scholars.cityu.edu.hk/en/publications/a-classifications-framework-for-continuous-biometric-authenticati/",
       "https://www.sciencedirect.com/science/article/abs/pii/S0167404824005911?via%3Dihub",
-      "https://api.crossref.org/works/10.1016/j.cose.2024.104285"
+      "https://api.crossref.org/works/10.1016/j.cose.2024.104285",
+      "https://scholar.google.com/citations?user=C2iR3xUAAAAJ&hl=en&cstart=0&pagesize=100&sortby=pubdate"
     ],
     "papers": [
       {
@@ -71805,10 +71806,10 @@ const facultyPaperAudits = {
         "url": "https://www.sciencedirect.com/science/article/abs/pii/S0167404824005911?via%3Dihub",
         "year": 2024,
         "outcome": "no-evidence",
-        "note": "校方记录2024-12-19在线、2025年3月卷。出版社公开预览仅列Dutliff Boshoff和Gerhard P. Hancke两位作者；CRediT明确前者数据/方法/撰写、后者监督/验证/资助，利益声明与致谢只列香港RGC CityU11214620和11217721。未见14家企业具名研究参与。Crossref正式注册两作者ORCID分别0000-0002-9513-5981与0000-0002-2388-3542，后者与城大本人一致。具体作者单位在已读预览未展示，未核读订阅全文；结论限已读作者、分工、声明及致谢。"
+        "note": "正式出版页完整作者单位已补齐：Dutliff Boshoff和Gerhard P. Hancke共享香港城市大学计算机系、Kowloon Hong Kong。Available online为2024-12-19、Version of Record为12-29，2025年3月为卷期；2022-04-29的Received只表示收稿，不等于已公开。公开摘要、引言和章节片段、CRediT、利益声明及致谢已核：Boshoff负责数据/方法/撰写，Hancke负责监督/验证/资助；声明及致谢仅列香港RGC CityU11214620、11217721。未见14家目标企业作者或具名同项实研参与，订阅全文仍未通读，不能将综述中引用的企业技术当作本项关系。"
       }
     ],
-    "note": "独立Scholar按年份100项已对照至2022/2020边界，没有发现当前核心书目外的遗漏。该篇已读作者/分工/利益声明/致谢，具体单位与订阅全文仍未核；BMVC CSD原文首页由根代理另核，不重复计入本批。是否已全面梳理应保留这些阅读边界。"
+    "note": "已对照校方2023–2026的69项输出，排除3项前言/编辑说明与1项实际2022首发，范围内保留65项逐篇处分；独立Google学术按年份目录的62项与校方差异已逐一核对，未发现额外遗漏。各篇完整作者单位及可读原文/分工/资助已记录，GuideMe为尚缺学生企业项目职责的线索，其余未见符合三方口径的证据。部分订阅正文或全部技术页未取得，各条保留真实阅读边界；已完成当前可追溯窗口书目的梳理。"
   },
   "jQqTdHwAAAAJ": {
     "from": "2023-01-01",
@@ -72070,7 +72071,27 @@ const facultyPaperAudits = {
       "https://dl.acm.org/doi/fullHtml/10.1145/3588432.3591483",
       "https://dl.acm.org/doi/10.1145/3610548.3618143",
       "https://dl.acm.org/doi/fullHtml/10.1145/3610548.3618143",
-      "https://arxiv.org/html/2405.06461v1"
+      "https://arxiv.org/html/2405.06461v1",
+      "https://github.com/IGLICT/HumanLift",
+      "https://dl.acm.org/doi/10.1145/3757377.3763839",
+      "https://arxiv.org/abs/2404.05220",
+      "https://arxiv.org/html/2404.05220v1",
+      "https://arxiv.org/html/2404.05220v3",
+      "https://dl.acm.org/doi/10.1145/3687757",
+      "https://dl.acm.org/doi/epdf/10.1145/3687757",
+      "https://dl.acm.org/doi/10.1145/3687769",
+      "https://dl.acm.org/doi/epdf/10.1145/3687769",
+      "https://dl.acm.org/doi/10.1145/3592100",
+      "https://dl.acm.org/doi/epdf/10.1145/3592100",
+      "https://arxiv.org/html/2603.16133v1",
+      "http://geometrylearning.com/GaussianMesh/",
+      "https://arxiv.org/abs/2402.04796",
+      "https://arxiv.org/html/2402.04796v1",
+      "https://arxiv.org/abs/2404.09412",
+      "https://arxiv.org/html/2404.09412v2",
+      "https://link.springer.com/chapter/10.1007/978-3-031-73001-6_25",
+      "https://dl.acm.org/doi/10.1145/3597300",
+      "https://78ij.github.io/"
     ],
     "papers": [
       {
@@ -72177,7 +72198,134 @@ const facultyPaperAudits = {
         "year": 2024,
         "outcome": "no-evidence",
         "note": "2024-05-10 arXiv2405.06461v1。Feng-Lin Liu与高林署计算所/UCAS，Hongbo Fu署港城大/港科大，Yu-Kun Lai署Cardiff；草图多视图扩散、深度对应和3DControlNet进行NeRF生成，再由粗到细进行局部编辑。完整致谢仅国自然和北京市科研基金，无目标企业具名参与，不能迁移刘锋林后续SketchVideo/IM-Animation的快手合著。"
+      },
+      {
+        "title": "Single-Image 3D Human Reconstruction with 3D-Aware Diffusion Priors and Facial Enhancement",
+        "url": "https://dl.acm.org/doi/10.1145/3757377.3763839",
+        "year": 2025,
+        "outcome": "no-evidence",
+        "note": "HumanLift项目，ACM正式出版2025-12-14，Article33、13页。Jie Yang、Bo-Tao Zhang、Feng-Lin Liu与高林署计算所/UCAS，Hongbo Fu署港科大，Yu-Kun Lai署Cardiff。通过HumanWan-DiT与SMPL-X先验生成多视图RGB/法线，再重建高斯并增强人脸。完整致谢为国自然、ICT、北京及博士后基金、EPSRC与计算平台；Wan基础模型的使用不构成阿里具名合作角色，未发现目标企业员工/学生同项参与证据。"
+      },
+      {
+        "title": "StylizedGS: Controllable Stylization for 3D Gaussian Splatting",
+        "url": "https://arxiv.org/abs/2404.05220",
+        "year": 2024,
+        "outcome": "no-evidence",
+        "note": "arXiv2404.05220v1首发2024-04-08，2025-09-02的v3及TPAMI版本属同一作品。Dingxi Zhang、Zhuoxun Chen、Yu-Jie Yuan、高林、Zhenliang He和Shiguang Shan署UCAS/计算所，Fang-Lue Zhang署惠灵顿维多利亚大学。用高斯滤波、最近邻风格特征与几何/颜色优化控制深度保真、颜色、尺度和局部区域。v3所列资助为国自然、北京、ICT和VUW基金，未见目标企业具名角色，不将作者其他时期任职迁入本篇。"
+      },
+      {
+        "title": "NU-NeRF: Neural Reconstruction of Nested Transparent Objects with Uncontrolled Capture Environment",
+        "url": "https://dl.acm.org/doi/10.1145/3687757",
+        "year": 2024,
+        "outcome": "no-evidence",
+        "note": "ACM正式出版2024-11-19，TOG43(6)Article262。原文明确Jia-Mu Sun双署计算所与KIRI Innovations，Tong Wu和高林署计算所/UCAS，Ling-Qi Yan署UCSB。先学习外表面SDF及反射折射场，再显式追踪内部透明嵌套几何。完整致谢列公共基金、Ling-Qi Yan的Adobe/Intel/Lintex/Meta/XVerse赠款及KIRI的数据采集支持；这些材料未闭合本网站目标企业的具名员工和在读学生同项科研角色，不能据赠款或KIRI署名确证。"
+      },
+      {
+        "title": "DreamUDF: Generating Unsigned Distance Fields from A Single Image",
+        "url": "https://dl.acm.org/doi/10.1145/3687769",
+        "year": 2024,
+        "outcome": "lead",
+        "note": "ACM正式出版2024-11-19，TOG43(6)Article261、21页。原文列Yu-Tao Liu、Xuan Gao与高林为计算所/UCAS，Weikai Chen、Xiaoxu Meng、Bo Yang为Tencent Games DCC Algorithm Research Center，Jie Yang为计算所。联合NeRF生成与UDF重建，以场耦合器和交替优化让多视图数据先验及几何先验互相增强，支持开放/封闭拓扑。原文脚注只标高林为通讯作者，完整致谢仅国自然、ICT、北京及博士后基金。Yu-Tao Liu在另一篇正式IEEE作者简介被明确为高林学生，但本项研究对应的腾讯实习、联培、具名项目职责或技术贡献材料仍缺，暂保留线索。"
+      },
+      {
+        "title": "SketchFaceNeRF: Sketch-based Facial Generation and Editing in Neural Radiance Fields",
+        "url": "https://dl.acm.org/doi/10.1145/3592100",
+        "year": 2023,
+        "outcome": "no-evidence",
+        "note": "ACM正式出版2023-07-26，8月为卷期日期。高林、Feng-Lin Liu、Shu-Yu Chen、Chunpeng Li署计算所，Feng-Lin Liu另署UCAS，Kaiwen Jiang双署计算所/北京交大，Yu-Kun Lai与Hongbo Fu分别署Cardiff和港城大。用草图三平面预测、三维掩码融合和空间损失生成/多视图编辑人脸NeRF。完整致谢列北京、国自然、博士后、香港RGC、Chow Sang Sang Group Research Fund和CityU ACIM；没有目标企业具名员工与学生同项科研角色，基金或软件引用不能当作该关系。"
+      },
+      {
+        "title": "DualPrim: Compact 3D Reconstruction with Positive and Negative Primitives",
+        "url": "https://arxiv.org/html/2603.16133v1",
+        "year": 2026,
+        "outcome": "no-evidence",
+        "note": "arXiv2603.16133v1日期2026-03-17。原文Zhongmin Chen和高林署计算所/UCAS，Xiaoxu Meng与Weikai Chen以Independent Researcher署名，Bo Yang署Waymo、Weixiao Liu署Lucid Motors；Weikai Chen脚注明确为个人研究、不关联任职机构。用正/负超二次曲面与可微布尔差构造紧凑几何，致谢仅国自然及两位比较实验协助者。不能把Xiaoxu Meng、Weikai Chen、Bo Yang在2024 DreamUDF的腾讯任职迁移到本篇；当前材料未闭合目标企业三方关系。"
+      },
+      {
+        "title": "Mesh-based Gaussian Splatting for Real-time Large-scale Deformation",
+        "url": "https://arxiv.org/html/2402.04796v1",
+        "year": 2024,
+        "outcome": "no-evidence",
+        "note": "arXiv2402.04796v1首发2024-02-07；本人项目页把同一原稿链接为SIGGRAPHAsia2024正式题名Real-time Large-scale Deformation of Gaussian Splatting，仅计一篇。原稿高林、Bo-Tao Zhang、Jia-Mu Sun、Yu-Jie Yuan及Jie Yang署计算所/UCAS，Hongbo Fu为港城大、Yu-Kun Lai为Cardiff；项目页Hongbo Fu后改港科大。核心是网格与高斯双向绑定、自适应细化及变形梯度，实现实时大变形。已读原稿方法、结论与作者地址，原稿未列独立致谢；正式终稿的完整脚注/资助仍待复核，现有材料未见目标企业具名参与。"
+      },
+      {
+        "title": "DeferredGS: Decoupled and Editable Gaussian Splatting with Deferred Shading",
+        "url": "https://arxiv.org/html/2404.09412v2",
+        "year": 2024,
+        "outcome": "lead",
+        "note": "arXiv2404.09412v1首发2024-04-15，v2为2024-05-06；高林主页2025 TPAMI题名将Editable改为Relightable，同六位作者和延迟着色技术，不重复计数。Tong Wu、Jia-Mu Sun、Yu-Kun Lai、Yuewen Ma、Leif Kobbelt与高林共同署名，原稿用SDF法线蒸馏、可学习环境图与逐像素延迟着色解耦几何/材质/光照。已读原稿方法、结论，原稿HTML无作者单位且未列独立致谢，仅标高林通讯作者。Yue-Wen Ma在2025另一篇IEEE正式简介为PICO负责人，尚不能据此锁定2024本篇任职，也未闭合学生对应企业项目职责；保留待补证线索。"
+      },
+      {
+        "title": "DMiT: Deformable Mipmapped Tri-Plane Representation for Dynamic Scenes",
+        "url": "https://link.springer.com/chapter/10.1007/978-3-031-73001-6_25",
+        "year": 2024,
+        "outcome": "lead",
+        "note": "ECCV2024，Springer首在线2024-11-27，引用年份2025为书目年份。正式作者单位列Jing-Wen Yang、Jia-Mu Sun与高林为计算所/UCAS，Ying Shan与Yan-Pei Cao为腾讯AI Lab，后者另署VAST；完整致谢含Rhino-Bird Focused Research Program RBFR2023001。Jia-Mu Sun本人主页明确UCAS硕士2021-09至2024-07、导师高林，9月起UCSD博士导师Ravi Ramamoorthi；本人腾讯实习仅2020年、字节实习2025年，均未明确对应DMiT，不能迁入本项研究。尚缺该项目企业科研职责及精确研究参与时点，保留线索。"
+      },
+      {
+        "title": "NeRFFaceLighting: Implicit and Disentangled Face Lighting Representation Leveraging Generative Prior in Neural Radiance Fields",
+        "url": "https://dl.acm.org/doi/10.1145/3597300",
+        "year": 2023,
+        "outcome": "no-evidence",
+        "note": "ACM正式在线2023-06-09，TOG42(3)Article35、18页。公开作者单位逐位核对：Kaiwen Jiang为计算所/北京交大，Shu-Yu Chen为计算所，Hongbo Fu为港城大，高林为计算所/UCAS。以生成先验把外观与光照从单三平面蒸馏到双三平面，条件判别器与正则实现重光照和解耦控制。完整正文致谢仅OneITLab使用建议及Lingjie Liu讨论，没有目标企业具名员工/学生同项角色；不能把2025 NeRFFaceShop中的快手署名迁入本篇。"
       }
     ]
+  },
+  "N3k-0vsAAAAJ": {
+    "from": "2023-01-01",
+    "through": "2026-11-12",
+    "exhausted": false,
+    "sources": [
+      "https://cse.hkust.edu.hk/admin/people/faculty/profile/mingxunz",
+      "https://wuwuz.github.io/",
+      "https://arxiv.org/abs/2605.25796",
+      "https://arxiv.org/abs/2605.29524",
+      "https://arxiv.org/abs/2609.34597",
+      "https://arxiv.org/abs/2512.05958",
+      "https://arxiv.org/abs/2509.21057",
+      "https://arxiv.org/html/2605.25796v3",
+      "https://arxiv.org/html/2605.29524v3",
+      "https://arxiv.org/html/2609.34597v1",
+      "https://arxiv.org/html/2512.05958v2",
+      "https://arxiv.org/html/2509.21057v2"
+    ],
+    "papers": [
+      {
+        "title": "SAMark: A Self-Anchored Text Watermarking with Paragraph-Level Paraphrase Robustness",
+        "url": "https://arxiv.org/html/2605.25796v3",
+        "year": 2026,
+        "outcome": "no-evidence",
+        "note": "首发2026-05-25；已核截至截止日之前的2026-07-16 v3正文、附录和脚注。全部作者单位为港科大、港科大广州、UIC及NUS，未见范围企业作者或同项企业实习说明，不能确认关系。2026-11-14 v4晚于截止日，不以该版内容作核验依据。"
+      },
+      {
+        "title": "KBF: Knowledge Boundary as Fingerprint for Language Model and Black-Box API Auditing",
+        "url": "https://arxiv.org/html/2605.29524v3",
+        "year": 2026,
+        "outcome": "no-evidence",
+        "note": "首发2026-05-28，已核2026-09-30 v3正文、附录及脚注。Yijia Fang与Mingxun Zhou署港科大，Yiqing Feng署西电，Bingyu Li署北航，无范围企业作者。阿里、DeepSeek、Kimi、腾讯等名称出现在被测模型或API端点中，不能由实验对象推出合作关系。"
+      },
+      {
+        "title": "AuxMark: Defending Against Unauthorized Agent Distillation via Auxiliary Behavioral Watermarking",
+        "url": "https://arxiv.org/html/2609.34597v1",
+        "year": 2026,
+        "outcome": "no-evidence",
+        "note": "首发2026-09-28，已核v1正文、附录及脚注；完整作者单位均为西电、浙江大学、中山大学、上海交大及港科大等高校。未见范围企业作者或同项企业科研参与说明；DeepSeek、MiniMax等是实验使用的模型，文中的teacher/student模型术语不构成具名师生关系。"
+      },
+      {
+        "title": "MaxShapley: Towards Incentive-compatible Generative Search with Fair Context Attribution",
+        "url": "https://arxiv.org/html/2512.05958v2",
+        "year": 2025,
+        "outcome": "no-evidence",
+        "note": "首发2025-12-05，已核2026-05-19 v2正文、附录、脚注及致谢。Sara Patel、Mingxun Zhou、Giulia Fanti的署名机构为CMU及港科大，没有范围企业作者。致谢列NSF项目CCF-2338772、IC3/CyLab及其行业赞助，泛称资助不足以核实具体企业人员与学生同项研究。"
+      },
+      {
+        "title": "PMark: Towards Robust and Distortion-free Semantic-level Watermarking with Channel Constraints",
+        "url": "https://arxiv.org/html/2509.21057v2",
+        "year": 2025,
+        "outcome": "no-evidence",
+        "note": "最早公开稿为2025-09-25，后列ICLR2026；已核2026-03-02 v2正文、附录、脚注及致谢，按同一工作计1条。作者全部署港科大、港科大广州、北大、清华及NUS等高校；致谢为港科大广州Red Bird MPhil Program支持，未见范围企业作者或同项企业科研参与依据。"
+      }
+    ],
+    "note": "首批核读5项原始论文。本人官方个人页与院系页匹配，完整独立书目及剩余工作尚未闭合，保持梳理中；年份按已核最早公开稿。"
   }
 };
