@@ -70858,7 +70858,8 @@ const facultyPaperAudits = {
       "https://dl.acm.org/doi/10.1145/3799902.3811139",
       "https://doi.org/10.1145/3829340.3842222",
       "https://dblp.org/pid/25/3415-1",
-      "https://proceedings.mlr.press/v306/chen26cn.html"
+      "https://proceedings.mlr.press/v306/chen26cn.html",
+      "https://www.tandfonline.com/doi/full/10.1080/13658816.2023.2284908"
     ],
     "papers": [
       {
@@ -71007,6 +71008,13 @@ const facultyPaperAudits = {
         "year": 2026,
         "outcome": "lead",
         "note": "ICML2026正式PMLR条目列王文成为作者，深度剔除潜在体素的view-consistent sparse-voxel VAE训练。重读国科大具名导师页，陈序辉为王文成现指导博士；沿用同篇侯飞审计中已记录的正式稿双署名事实：陈序辉署软件所/UCAS/字节且与具名字节作者合作，但未找到字节对其本项实习/参与方式的具名证据，故仅线索，不迁移其他项目指导或将双署名直接确证。较早匿名ICLR版本同一研究，首次公开日仍待核；本项2026为已核正式发表年份，不能凭此宣布版本闭合。"
+      },
+      {
+        "title": "Hexagon-based adaptive hierarchies for efficient point-in-spherical-polygon tests on GPUs",
+        "url": "https://www.tandfonline.com/doi/full/10.1080/13658816.2023.2284908",
+        "year": 2023,
+        "outcome": "no-evidence",
+        "note": "原T&F验证页在等待其他独立核查后自然显示完整HTML，未操作验证。原页明确2023-11-30在线、2024卷期。已读方法、作者贡献、致谢、资助及每人简介：Jing Li为动物所工程师，王文成为软件所研究员，Lulu Li/Qiang Ding为动物所在读博士，Ming Bai为动物所研究员。将AHHG构建拆成GPU并行子任务与适配层级；作者贡献逐人列明，致谢Han Zhang软件所提供多边形，资助仅国自然、国家重点研发、科技基础资源调查及东北亚生物多样性中心。Google S2等为对比/引用，未列目标企业具名参与，不能确证关系。"
       }
     ],
     "note": "第四小批5篇；SIPD用2026-09-09首稿纳入，尽管正式出版晚于范围。保持partial。"
@@ -71032,7 +71040,15 @@ const facultyPaperAudits = {
       "https://ieeexplore.ieee.org/document/10473518/authors#authors",
       "https://ieeexplore.ieee.org/document/10473507/authors#authors",
       "https://dl.acm.org/doi/10.1145/3694685",
-      "https://dl.acm.org/doi/epdf/10.1145/3694685"
+      "https://dl.acm.org/doi/epdf/10.1145/3694685",
+      "https://scholars.cityu.edu.hk/en/publications/when-who-and-why-exploring-occupants-demand-of-explanations-from-/",
+      "https://www.tandfonline.com/doi/full/10.1080/10447318.2025.2544229",
+      "https://scholars.cityu.edu.hk/en/publications/latency-aware-360-degree-video-analytics-framework-for-first-resp/",
+      "https://dl.acm.org/doi/10.1145/3592473.3592568",
+      "https://dl.acm.org/doi/epdf/10.1145/3592473.3592568",
+      "https://www.biorxiv.org/content/10.1101/2025.02.04.636381v1",
+      "https://www.biorxiv.org/content/10.1101/2025.02.04.636381v1.full",
+      "https://www.biorxiv.org/content/10.1101/2025.02.04.636381v1.article-info"
     ],
     "papers": [
       {
@@ -71111,9 +71127,30 @@ const facultyPaperAudits = {
         "year": 2024,
         "outcome": "no-evidence",
         "note": "ACM开放HTML和官方eReader原稿首页逐人列UIUC、George Mason与香港城市大学，共八人，资金为五项NSF经费，未见14家目标企业。出版社Publication History记Online AM2024-09-04，正式卷期2025-09-11，以可核早版年归档。全文涉及空间和时间过滤、消防员视频采集；仍需和NOSSDAV2023会议版作技术对应，本台账先仅登记此条，未另把疑似会议版计入。"
+      },
+      {
+        "title": "When, Who, and Why: Exploring Occupants' Demand of Explanations from Autonomous Vehicles",
+        "url": "https://www.tandfonline.com/doi/full/10.1080/10447318.2025.2544229",
+        "year": 2025,
+        "outcome": "no-evidence",
+        "note": "正式页公开摘要及六位作者简介已核读：Yilin Kou与Shuguang Wang为城大在读博士，周謙、Nancy Yu、Jianping Wang为城大教研人员，Zhicong Lu为George Mason助理教授；未列目标企业。原页Online为2025-08-27，校方题录为08-26、卷期为2026，本账采用已核在线年份2025，不把卷期当首次公开。公开贡献者资料和利益声明可读，正文仍需机构权限，未宣称已通读付费全文或全面排除未公开企业参与。"
+      },
+      {
+        "title": "Latency-Aware 360-Degree Video Analytics Framework for First Responders Situational Awareness",
+        "url": "https://dl.acm.org/doi/10.1145/3592473.3592568",
+        "year": 2023,
+        "outcome": "no-evidence",
+        "note": "NOSSDAV正式页明确2023-06-07，官方eReader首页八位作者逐人单位均为UIUC或George Mason，周謙当时署UIUC；未列14家范围企业。原会议稿Responders-360提出Dynamic Selection与object cohesion优化投影/检测；后续同八作者ST-360为边缘端空间/时间过滤及网络传输，已对照技术内容但未找到显式版本互链，保留两个具名稿件的核读记录，不据同作者即新增或重复计算关系。eReader已读前部及单位，未宣称通读全部七页。"
+      },
+      {
+        "title": "SpecImmune accurately genotypes diverse immune-related gene families using long-read data",
+        "url": "https://www.biorxiv.org/content/10.1101/2025.02.04.636381v1.full",
+        "year": 2025,
+        "outcome": "no-evidence",
+        "note": "与个人ORCID导入书目对照后核读bioRxiv v1全文和Info/History，首公开2025-02-08而非DOI日期片段02-04。Qian Zhou明确署城大计算机系，贡献为药物推荐流程开发及软件测试；Shuai Wang署城大深圳研究院/计算机系及OmicLab Limited，其他作者署城大与福建医大。OmicLab不在14家范围企业，资助为深圳科技计划20220814183301001，致谢数据贡献者及制图建议，未见目标企业参与证据。不能凭研究领域不同直接剔除个人书目中的跨学科合作。"
       }
     ],
-    "note": "首批核查：港城大正式页的 Google Scholar 与 ORCID 同时确认周謙身份，列助理教授且接受博士生。完整机构目录36项含6项专利和早年论文，专利不作论文计数；仍有未读原稿，暂标梳理中。所有本批来源在 Chrome 后台打开并记录，普通来源标签已关。"
+    "note": "校方全部36条输出（含专利）与ORCID36条works逐项对照，ORCID另有预印本/重复及跨学科SpecImmune，不凭单一校方题录宣布闭合。尚有部分原稿全文、版本归并与元数据消歧待补，保持partial。本批在Chrome自有最小化窗口只读核查，连续导航及一次超时后实际window.state=minimized、focused=false。"
   },
   "C2iR3xUAAAAJ": {
     "from": "2023-01-01",
