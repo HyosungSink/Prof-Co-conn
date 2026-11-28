@@ -71311,7 +71311,22 @@ const facultyPaperAudits = {
       "https://ieeexplore.ieee.org/document/10221856/authors",
       "https://scholars.cityu.edu.hk/en/publications/energy-efficient-multi-channel-hybrid-mac-protocol-for-iot-enable/",
       "https://doi.org/10.1109/JSEN.2023.3322627",
-      "https://ieeexplore.ieee.org/document/10284585/authors"
+      "https://ieeexplore.ieee.org/document/10284585/authors",
+      "https://scholars.cityu.edu.hk/en/publications/energy-efficient-priority-based-hybrid-mac-protocol-for-iot-enabl/",
+      "https://doi.org/10.1109/JSEN.2023.3273427",
+      "https://ieeexplore.ieee.org/document/10124710/authors",
+      "https://scholars.cityu.edu.hk/en/publications/knock-to-enter-authentication-a-rhythm-based-smartphone-authentic/",
+      "https://doi.org/10.1109/IECON51785.2023.10312590",
+      "https://ieeexplore.ieee.org/document/10312590/authors",
+      "https://scholars.cityu.edu.hk/en/publications/machine-learning-imaging-applications-in-transport-systems-a-revi/",
+      "https://doi.org/10.1109/ICECET58911.2023.10389341",
+      "https://ieeexplore.ieee.org/document/10389341/authors",
+      "https://scholars.cityu.edu.hk/en/publications/phone-pick-up-authentication-a-gesture-based-smartphone-authentic/",
+      "https://doi.org/10.1109/ICIT58465.2023.10143117",
+      "https://ieeexplore.ieee.org/document/10143117/authors",
+      "https://scholars.cityu.edu.hk/en/publications/uwb-based-nlos-identification-and-mitigation-a-performance-evalua/",
+      "https://doi.org/10.1109/IECON51785.2023.10311874",
+      "https://ieeexplore.ieee.org/document/10311874/authors"
     ],
     "papers": [
       {
@@ -71677,9 +71692,44 @@ const facultyPaperAudits = {
         "url": "https://ieeexplore.ieee.org/document/10284585/authors",
         "outcome": "no-evidence",
         "note": "2023-10-12早发，Damilola Olatinwo、Hermanus Myburgh属Pretoria，Adnan Abu-Mahfouz属Pretoria/南非CSIR，Gerhard Hancke属城大。本批IEEE正式Authors完整逐人单位核读，未见14家范围企业作者。本批正文只核公开摘要与单位页，不声称通读未下载PDF。"
+      },
+      {
+        "title": "Energy Efficient Priority-Based Hybrid MAC Protocol for IoT-Enabled WBAN Systems",
+        "year": 2023,
+        "url": "https://ieeexplore.ieee.org/document/10124710/authors",
+        "outcome": "no-evidence",
+        "note": "2023-05-15早发，Damilola Olatinwo、Hermanus Myburgh属Pretoria，Adnan Abu-Mahfouz属Pretoria/南非CSIR，Gerhard Hancke属城大。IEEE Authors页完整逐人单位已核读，未见14家目标企业作者。已核读公开题录、摘要和完整单位页；未核读PDF全文及致谢。"
+      },
+      {
+        "title": "Knock-to-Enter Authentication: A Rhythm-Based Smartphone Authentication Mechanism",
+        "year": 2023,
+        "url": "https://ieeexplore.ieee.org/document/10312590/authors",
+        "outcome": "no-evidence",
+        "note": "IECON2023，Dutliff Boshoff、Raphael Nkrow、Gerhard Hancke全部署城大计算机系。IEEE Authors页完整逐人单位已核读，未见14家目标企业作者。已核读公开题录、摘要和完整单位页；未核读PDF全文及致谢。"
+      },
+      {
+        "title": "Machine Learning – Imaging Applications in Transport Systems: A Review",
+        "year": 2023,
+        "url": "https://ieeexplore.ieee.org/document/10389341/authors",
+        "outcome": "no-evidence",
+        "note": "ICECET2023，Adrian Adams属Pretoria，Adnan Abu-Mahfouz属Pretoria/CSIR，Gerhard Hancke属城大；机构库Jr变体与本作者相符。IEEE Authors页完整逐人单位已核读，未见14家目标企业作者。已核读公开题录、摘要和完整单位页；未核读PDF全文及致谢。"
+      },
+      {
+        "title": "Phone Pick-up Authentication: A Gesture-Based Smartphone Authentication Mechanism",
+        "year": 2023,
+        "url": "https://ieeexplore.ieee.org/document/10143117/authors",
+        "outcome": "no-evidence",
+        "note": "ICIT2023，Dutliff Boshoff、Alexander Scriba、Raphael Nkrow、Gerhard Hancke全部城大计算机系。IEEE Authors页完整逐人单位已核读，未见14家目标企业作者。已核读公开题录、摘要和完整单位页；未核读PDF全文及致谢。"
+      },
+      {
+        "title": "UWB-Based NLOS Identification and Mitigation: A Performance Evaluation in Dynamic Settings",
+        "year": 2023,
+        "url": "https://ieeexplore.ieee.org/document/10311874/authors",
+        "outcome": "no-evidence",
+        "note": "IECON2023，Raphael Nkrow、Bruno Silva、Dutliff Boshoff、Gerhard Hancke全部城大计算机系。IEEE Authors页完整逐人单位已核读，未见14家目标企业作者。已核读公开题录、摘要和完整单位页；未核读PDF全文及致谢。"
       }
     ],
-    "note": "真实Chrome最小化窗口公开原文单位核查，所有检查minimized+focused:false；已关闭自有tab，无原生输入、下载或markHandoff。尚未穷尽本人书目。"
+    "note": "本批逐篇核对正式题录和完整作者单位，结论仅限这些已读材料；尚未穷尽本人2023-2026书目。"
   },
   "jQqTdHwAAAAJ": {
     "from": "2023-01-01",
@@ -71704,7 +71754,14 @@ const facultyPaperAudits = {
       "https://orcid.org/0000-0002-8805-0728",
       "https://arxiv.org/html/2402.12637v1",
       "https://arxiv.org/html/2410.02232v2",
-      "https://dl.acm.org/doi/epdf/10.1145/3839500"
+      "https://dl.acm.org/doi/epdf/10.1145/3839500",
+      "https://dl.acm.org/doi/10.1145/3689746",
+      "https://dl.acm.org/doi/10.1145/3632890",
+      "https://dl.acm.org/doi/10.1145/3689801",
+      "https://dl.acm.org/doi/epdf/10.1145/3689484.3690733",
+      "https://dl.acm.org/doi/epdf/10.1145/3839514",
+      "https://drops.dagstuhl.de/entities/document/10.4230/LIPIcs.ECOOP.2023.11",
+      "https://link.springer.com/chapter/10.1007/978-981-97-2300-3_11"
     ],
     "papers": [
       {
@@ -71719,14 +71776,14 @@ const facultyPaperAudits = {
         "url": "https://doi.org/10.4230/LIPIcs.ECOOP.2023.11",
         "year": 2023,
         "outcome": "no-evidence",
-        "note": "Chrome 中读取 DROPS 原出版页作者详情：Andong Fan、Lionel Parreaux均属HKUST；出版日期2023-07-11。未见14家范围企业署名作者。导师页列Andong为2022–2024 MPhil学生；该页所列2023 artifact及2022 Fan单作者研究摘要不作为另一条关系证据重复计数。"
+        "note": "正式来源完整作者单位、摘要及致谢已核：Andong Fan、Lionel Parreaux均属HKUST，导师页列Fan为2022–2024 MPhil学生。致谢为审稿及学术建议、实现帮助，未见范围企业参与依据；软件artifact不重复计。完整技术正文尚未取得，当前公开材料不足以确认关系。"
       },
       {
         "title": "When Subtyping Constraints Liberate: A Novel Type Inference Approach for First-Class Polymorphism",
         "url": "https://doi.org/10.1145/3632890",
         "year": 2024,
         "outcome": "no-evidence",
-        "note": "Chrome 中读取 ACM 原出版页作者单位：Lionel Parreaux、Andong Fan、Chun Yin Chau为HKUST，Aleksander Boruch-Gruszecki为EPFL；出版日期2024-01-05。导师页可确认Fan、Chau培养关系，但无14家范围企业署名作者，不能仅因导师曾受邀赴华为报告便认定企业合作。"
+        "note": "Lionel Parreaux、Andong Fan、Chun Yin Chau署HKUST，Aleksander Boruch-Gruszecki署EPFL。正文、脚注及致谢已核；致谢为学术反馈与香港研资局26208821资助，未见范围企业同项参与依据。学术报告邀请不能替代企业科研证据。"
       },
       {
         "title": "The Long Way to Deforestation: A Type Inference and Elaboration Technique for Removing Intermediate Data Structures",
@@ -71740,28 +71797,28 @@ const facultyPaperAudits = {
         "url": "https://doi.org/10.1145/3689746",
         "year": 2024,
         "outcome": "no-evidence",
-        "note": "Chrome 中读取 ACM 原出版页：Luyu Cheng、Lionel Parreaux均为HKUST；出版日期2024-10-08。导师页列Cheng为2021–2026博士生；未见14家范围企业署名作者。导师履历另列2022同名workshop talk，未将其自动当作已发表完整论文，也未另计。"
+        "note": "Luyu Cheng、Lionel Parreaux均署HKUST。正文、脚注及致谢已核，致谢仅为审稿反馈，未见范围企业作者、实习或同项企业科研参与依据，当前不能确认关系。"
       },
       {
         "title": "Fast and Optimal Extraction for Sparse Equality Graphs",
         "url": "https://doi.org/10.1145/3689801",
         "year": 2024,
         "outcome": "no-evidence",
-        "note": "Chrome 中读取 ACM 原出版页：Amir Kafshdar Goharshady、Chun Kit Lam、Lionel Parreaux均属HKUST；出版日期2024-10-08。导师页列Lam为2022年起与Amir共同指导博士生；未见14家范围企业署名作者，现有信息不支持关系。"
+        "note": "Amir Kafshdar Goharshady、Chun Kit Lam、Lionel Parreaux均署HKUST；导师页具名列Lam为共同指导博士生。正文、脚注及致谢已核，资助为RGC26208821、26208122及HKPFS博士奖学金，未见范围企业作者或同项科研参与依据。"
       },
       {
         "title": "Seamless Scope-Safe Metaprogramming through Polymorphic Subtype Inference (Short Paper)",
         "url": "https://doi.org/10.1145/3689484.3690733",
         "year": 2024,
         "outcome": "no-evidence",
-        "note": "Chrome 中读取 ACM 原出版页：Cunyuan Gao、Lionel Parreaux均属HKUST；出版日期2024-10-21。导师页列Gao为2023年起博士生；未见14家范围企业署名作者，不凭代码仓库或邀请报告推断企业关系。"
+        "note": "Cunyuan Gao与Lionel Parreaux均署HKUST。原文7页（印刷页121–127）及脚注、致谢已核；致谢为审稿人、Andong Fan及HKU PL Group的意见，未见范围企业人员或同项科研参与依据，不能确认关系。"
       },
       {
         "title": "Being Lazy When It Counts: Practical Constant-Time Memory Management for Functional Programming",
         "url": "https://doi.org/10.1007/978-981-97-2300-3_11",
         "year": 2024,
         "outcome": "no-evidence",
-        "note": "Chrome 中读取 Springer 原出版页作者信息，全部作者为Chun Kit Lam和Lionel Parreaux，唯一署名单位HKUST；FLOPS2024。导师页可确认Lam培养关系；未见14家范围企业署名作者。Koka等外部系统仅作为方法比较，不构成企业人员参与证据。"
+        "note": "正式来源作者信息列全部作者Chun Kit Lam和Lionel Parreaux，唯一单位HKUST。已读公开摘要、4条Notes及附录A/B，所读部分未见范围企业参与说明；完整中间正文仍未取得。导师页确认Lam的培养关系，但现有公开材料不能确认同项企业科研关系。"
       },
       {
         "title": "Programming with Composable Recursive Patterns and Transformations",
@@ -71775,7 +71832,7 @@ const facultyPaperAudits = {
         "url": "https://doi.org/10.1145/3839514",
         "year": 2026,
         "outcome": "no-evidence",
-        "note": "在自己最小化Chrome窗口通过正式ACM出版页核读完整作者单位（DOM Contributors）及出版日期2026-10-01，处于截止日2026-11-12内。Andong Fan和Ningning Xie为多伦多大学，Lionel Parreaux为HKUST；全名单未见14家范围企业署名作者，不能确认范围内教师—学生—企业同文关系。本项核读的是出版页作者/机构与公开书目信息，未声称读过受限全文或未见的实习脚注。"
+        "note": "原文首页作者联系信息、脚注及致谢已核：Andong Fan、Ningning Xie署多伦多大学，Lionel Parreaux署HKUST；致谢为学术讨论和加拿大NSERC部分资助，未见范围企业参与依据。已读第1–2、26页，尚未逐页核读中间全部技术正文。"
       },
       {
         "title": "A Lightweight Type-and-Effect System for Invalidation Safety: Tracking Permanent and Temporary Invalidation with Constraint-Based Subtype Inference",
@@ -71803,17 +71860,17 @@ const facultyPaperAudits = {
         "url": "https://doi.org/10.4230/LIPIcs.ECOOP.2026.30",
         "year": 2026,
         "outcome": "no-evidence",
-        "note": "真实最小化Chrome读取DROPS原出版页全部Author Details及日期：Luyu Cheng、Lionel Parreaux均为HKUST，出版2026-06-25。无14家范围企业署名作者，未形成关系。DROPS同页把10.4230/DARTS.12.1.17及10.4230/artifacts.26720列为本论文的软件/在线演示附属材料，不另计论文关系。此项核的是正式原出版页作者/单位及公开信息，未下载PDF或声称读到隐藏全文。"
+        "note": "正式来源完整作者单位、摘要及致谢已核：Luyu Cheng与Lionel Parreaux均署HKUST，导师页列Cheng为2021–2026博士生。致谢仅为审稿反馈，未见范围企业参与依据；代码、artifact及在线演示作为附属材料不另计。完整技术正文尚未取得，当前不能确认关系。"
       },
       {
         "title": "“Live in the Editor”: Low-Tech In-Situ Feedback for Plain-Text Live Programming",
         "url": "https://doi.org/10.1145/3830398.3830662",
         "year": 2026,
         "outcome": "no-evidence",
-        "note": "真实最小化Chrome核读ACM正式出版页和原始eReader第1–2页。CHI EA版10.1145/3772363.3798318出版2026-04-13，作者Luyu Cheng、Lionel Parreaux为HKUST，Bairui Su为NYU；UIST版10.1145/3830398.3830662出版2026-11-01，在此前3人基础上新增ETH Zürich的April Yi Wang。两版均无14家范围企业署名作者。两份原文前2页描述同一Recho系统及echo把运行结果写回源文件注释的架构，CHI稿列初步评估计划，UIST稿已有8人研究。保守按同一工作的初步/正式稿只记1条，保留两DOI；未发现明确版本声明，不仅凭同题/DOI猜测独立工作，也未声称读完全部页。"
+        "note": "两版原文公开正文及脚注已核。CHI EA稿（2026-04-13）作者为HKUST的Luyu Cheng、Lionel Parreaux和NYU的Bairui Su；UIST稿（2026-11-01）另有ETH Zürich的April Yi Wang，均无范围企业作者。两稿描述同一Recho系统及echo将结果写回源文件注释的机制，前稿为原型和评估计划，后稿有8人研究，保守作为同一工作计数并保留CHI DOI10.1145/3772363.3798318。前稿致谢为原稿意见和示例协助；未见企业实习或同项参与说明，不能确认关系。"
       }
     ],
-    "note": "本批补齐五项已登记论文的公开正文、脚注与致谢，不新增论文或关系。官方书目、DBLP与ORCID已交叉对照，仍继续补核其余原文，保持partial。"
+    "note": "已交叉核对作者出版列表、DBLP完整档案及ORCID公开书目，覆盖截至2026-11-12可追溯的15项去重工作。各项已核完整作者单位并记录公开正文或披露资料的判断，未见符合三方口径的证据。部分完整技术正文未取得或未逐页读完，具体读取范围与缺口见各条说明。"
   },
   "HycDtOMAAAAJ": {
     "from": "2023-01-01",
@@ -71910,7 +71967,16 @@ const facultyPaperAudits = {
       "https://drive.google.com/file/d/1pSI1nK0_OUjsmwlB3ZL-tDjSju3E0lJT/view?usp=sharing",
       "https://github.com/yihua7/NeRF-Texture",
       "https://github.com/yihua7/NeRF-Texture/commits/master/",
-      "https://dl.acm.org/doi/10.1145/3588432.3591484"
+      "https://dl.acm.org/doi/10.1145/3588432.3591484",
+      "https://ieeexplore.ieee.org/document/11097074/",
+      "https://ieeexplore.ieee.org/document/11097074/authors",
+      "https://ieeexplore.ieee.org/document/11097074/footnotes",
+      "https://ieeexplore.ieee.org/document/10964689",
+      "https://ieeexplore.ieee.org/abstract/document/10964689/authors",
+      "https://dl.acm.org/doi/fullHtml/10.1145/3588432.3591483",
+      "https://dl.acm.org/doi/10.1145/3610548.3618143",
+      "https://dl.acm.org/doi/fullHtml/10.1145/3610548.3618143",
+      "https://arxiv.org/html/2405.06461v1"
     ],
     "papers": [
       {
@@ -71982,6 +72048,41 @@ const facultyPaperAudits = {
         "year": 2026,
         "outcome": "lead",
         "note": "2026-10-09 arXiv2610.13706v1首公开，后26日v2仍截止范围内，按同作品只计一次。已核首版作者、核心方法及结尾/披露：徐珠峰、Henglei Lv署计算所/UCAS，Yikang Ding/Xiaoqiang Liu/Guoxin Zhang署Kling AI，另有Cardiff/港科大及高林。高林本人名录已核徐珠峰、吕恒磊为在读博士。STaPE多精度坐标及频谱衰减结合全局/局部记忆，原文引用CameraSquad为前作，属于独立后续研究。无研究致谢/实习脚注；学生本人repo明确仅项目网站/演示而非训练代码，不以网站作者或同署名代替企业项目工作方式证据。"
+      },
+      {
+        "title": "PGT-NeuS: Progressive-Growing Tri-Plane Representation for Neural Surface Reconstruction",
+        "url": "https://ieeexplore.ieee.org/document/11097074/",
+        "year": 2025,
+        "outcome": "lead",
+        "note": "IEEE记载2025-07-25在线、10月卷期。原出版作者简介明确Xue-Kun Xiang和Yu-Tao Liu均为计算所在读学生、导师高林；Yu-Jie Yuan为计算所/UCAS在读博士；Wen-Bo Hu和Yue-Wen Ma署字节PICO，后者为3D重建团队负责人。多分辨率三平面配合逐步训练及法向先验校验进行重建。具体学生在PICO对应项目的工作职责或实习/联培说明尚缺；完整研究正文及资助/实习脚注未取得，不能据同篇署名确证。"
+      },
+      {
+        "title": "NeRFFaceShop: Learning a Photo-Realistic 3D-Aware Generative Model of Animatable and Relightable Heads From Large-Scale in-the-Wild Videos",
+        "url": "https://ieeexplore.ieee.org/document/10964689",
+        "year": 2025,
+        "outcome": "lead",
+        "note": "IEEE记载2025-04-14首发，原文将可动画与重光照头部生成统一，以卷积特征变形保持光照更新并从in-the-wild视频学习。正式作者简介列Feng-Lin Liu为计算所/UCAS在读博士，Pengfei Wan、Yuan Zhang署快手，后者为快手技术负责人；刘锋林2021/09起UCAS博士及高林导师见本人简历和教师名录。Kaiwen Jiang在本篇为UCSD硕士、不能误当国科大在读学生。正文致谢为训练/评测平台，尚缺刘锋林在快手同项目科研参与的具名角色或工作方式材料。"
+      },
+      {
+        "title": "DE-NeRF: DEcoupled Neural Radiance Fields for View-Consistent Appearance Editing and High-Frequency Environmental Relighting",
+        "url": "https://dl.acm.org/doi/fullHtml/10.1145/3588432.3591483",
+        "year": 2023,
+        "outcome": "no-evidence",
+        "note": "SIGGRAPH2023原作DOI10.1145/3588432.3591483。Tong Wu、Jia-Mu Sun和高林署计算所/UCAS，Yu-Kun Lai署Cardiff；网格顶点上解耦外观/几何特征，显式环境图与隐式光照网络实现视角一致编辑和高频重光照。完整致谢仅国自然、北京自然科学及RoyalSociety基金，页尾脚注仅通讯作者，没有目标企业具名参与。不能将学生毕业后的企业任职迁移到2023本项研究。"
+      },
+      {
+        "title": "SOL-NeRF: Sunlight Modeling for Outdoor Scene Decomposition and Relighting",
+        "url": "https://dl.acm.org/doi/fullHtml/10.1145/3610548.3618143",
+        "year": 2023,
+        "outcome": "no-evidence",
+        "note": "ACM原出版记载2023-12-11。Jia-Mu Sun、Tong Wu和高林署计算所/UCAS，Yong-Liang Yang署Bath，Yu-Kun Lai署Cardiff。用单SG太阳、低阶SH天空、SDF网格投影和AO分解室外光照/阴影。完整致谢为公共科研项目、RCUK CAMERA与Adobe赠款，脚注仅通讯作者；赠款没有具名企业员工/学生项目角色，不能据资助确证关系。"
+      },
+      {
+        "title": "SketchDream: Sketch-based Text-to-3D Generation and Editing",
+        "url": "https://arxiv.org/html/2405.06461v1",
+        "year": 2024,
+        "outcome": "no-evidence",
+        "note": "2024-05-10 arXiv2405.06461v1。Feng-Lin Liu与高林署计算所/UCAS，Hongbo Fu署港城大/港科大，Yu-Kun Lai署Cardiff；草图多视图扩散、深度对应和3DControlNet进行NeRF生成，再由粗到细进行局部编辑。完整致谢仅国自然和北京市科研基金，无目标企业具名参与，不能迁移刘锋林后续SketchVideo/IM-Animation的快手合著。"
       }
     ]
   }
