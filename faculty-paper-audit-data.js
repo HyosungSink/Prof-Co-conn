@@ -71964,7 +71964,12 @@ const facultyPaperAudits = {
       "https://scholars.cityu.edu.hk/en/publications/deciphering-the-personalized-functional-redundancy-hierarchy-in-t/",
       "https://link.springer.com/article/10.1186/s40168-025-02273-w",
       "https://scholars.cityu.edu.hk/en/publications/automated-prediction-of-protein-pair-distances-based-on-deep-lear/",
-      "https://link.springer.com/chapter/10.1007/978-981-95-0695-8_33"
+      "https://link.springer.com/chapter/10.1007/978-981-95-0695-8_33",
+      "https://scholars.cityu.edu.hk/en/persons/shuaicli/publications/",
+      "https://doi.org/10.1038/s43856-026-01454-4",
+      "https://doi.org/10.1093/nar/gkaf1433",
+      "https://doi.org/10.1093/nar/gkaf1195",
+      "https://doi.org/10.1038/s41587-026-03188-z"
     ],
     "papers": [
       {
@@ -71994,9 +71999,37 @@ const facultyPaperAudits = {
         "year": 2025,
         "outcome": "no-evidence",
         "note": "原出版社First Online与Published均明确2025-08-01；版权/引用及校方题录写2026，按实际在线年份2025处理。公开完整作者单位为Duo Feng、Yue Zhang署Thompson Rivers University，Shuaicheng Li署香港城市大学。已核摘要、作者机构及公开附录图；正文显示订阅预览，未取得完整技术正文/致谢，不把列出的Google Colab、SHARCNET计算工具或参考文献中的企业认作合作。当前公开证据未见14家范围企业作者，不能确认三方关系。"
+      },
+      {
+        "title": "An interpretable machine learning model for predicting prognosis of medulloblastoma integrating genetic and clinical features",
+        "url": "https://doi.org/10.1038/s43856-026-01454-4",
+        "year": 2026,
+        "outcome": "no-evidence",
+        "note": "正式出版2026-03-10。原文完整作者单位、分工、资助及利益声明已核：李帅成为城大计算机系，Xuan Chen双署UCAS生命学院与BGI Research重庆，Jiankang Li署BGI，其余作者为医院或高校/科研机构。Xuan Chen负责甲基化与RNA分析，李帅成等负责方法改进和技术支持；不得把论文共同作者自动认作其在读学生。BGI不在14家目标企业中；文中测序服务和公共基金亦不闭合目标企业三方关系。已核摘要、方法部分及全部公开披露，未逐段通读全部技术结果。"
+      },
+      {
+        "title": "Enhanced SfaTnpB enables single-base-specific, one-pot nucleic acid detection for high-sensitivity diagnostics",
+        "url": "https://doi.org/10.1093/nar/gkaf1433",
+        "year": 2026,
+        "outcome": "no-evidence",
+        "note": "OUP标正式在线2026-01-08，1月13日为卷期。完整12人作者单位为华中农大、崖州湾国家实验室、城大及医院，李帅成为城大计算机系。已核公开摘要、作者信息、分工、致谢与利益声明；致谢Hunan Sante Biotechnology的J. Long提供样本，但该机构不在14家目标企业，不能据样本提供确证本范围关系。所列资助为国家重点研发、实验室基础项目和国自然；作者初始缩写S.L.存在同姓同首字母歧义，不擅自把所有计算贡献归给李帅成。未逐段通读全部技术正文及补充材料。"
+      },
+      {
+        "title": "GeneFamily: a comprehensive mammalian gene family database with extensive annotation and interactive visualization",
+        "url": "https://doi.org/10.1093/nar/gkaf1195",
+        "year": 2025,
+        "outcome": "no-evidence",
+        "note": "正式首次在线2025-11-18，2026年1月为卷期。完整10位作者单位与CRediT及利益声明已核：Yinan Wang、Yen Kaow Ng、Yi Jia、Zicheng Zhao明确受雇OmicLab Limited，Yinan另署四川大学；其他作者来自城大和四川大学。李帅成负责构思、资助、资源、监督及审稿，Zhang Yuanzheng等负责软件/数据；不能把科研合作或共同署名直接当作具名导师关系。OmicLab不在14家目标企业，因此不生成本范围确认关系。公共资助为深圳JCYJ20220818101201004与国自然32270690。已核公开摘要、引言、作者分工、完整致谢/利益/资助，未逐段通读全部技术正文。"
+      },
+      {
+        "title": "High-quality phage assembly from metagenomes with PALACE",
+        "url": "https://doi.org/10.1038/s41587-026-03188-z",
+        "year": 2026,
+        "outcome": "no-evidence",
+        "note": "正式Published与Version of Record均2026-07-09，Received2023-11-11不是公开首发日期。完整5位作者均署城大计算机系：Ruo Han Wang、Guangze Pan、Shuai Wang、Jianping Wang、Shuai Cheng Li。分工明确李帅成构思，汪建平和李帅成共同监督，前两位开发方法/软件及实验，Shuai Wang负责匹配算法；资助仅香港RGC及C2004-23Y。完整公开作者单位、分工、利益声明、数据和代码披露未见目标企业具名参与；订阅技术全文未取得，不声称全文已通读。"
       }
     ],
-    "note": "本批补核两篇跨学科作品的原出版信息和实际在线年份，各条明确全文或预览的阅读范围；本人书目仍未穷尽，保持partial。"
+    "note": "已逐篇核对部分正式出版物的作者单位、资助和分工，当前书目、最早版本及剩余论文尚待独立对照，继续梳理。"
   },
   "rb0Rzp8AAAAJ": {
     "from": "2023-01-01",
@@ -72091,7 +72124,24 @@ const facultyPaperAudits = {
       "https://arxiv.org/html/2404.09412v2",
       "https://link.springer.com/chapter/10.1007/978-3-031-73001-6_25",
       "https://dl.acm.org/doi/10.1145/3597300",
-      "https://78ij.github.io/"
+      "https://78ij.github.io/",
+      "https://xmeng525.github.io/xiaoxumeng.github.io/",
+      "https://geometrylearning.com/neudf/",
+      "https://arxiv.org/abs/2304.10080",
+      "https://arxiv.org/html/2304.10080v1",
+      "https://github.com/IGLICT/NeUDF",
+      "https://github.com/IGLICT/NeUDF/commits/main/",
+      "https://github.com/Lagwein",
+      "https://proceedings.mlr.press/v202/jiang23j.html",
+      "http://geometrylearning.com/neuralslice/",
+      "https://www.sciencedirect.com/science/article/pii/S1524070323000255",
+      "https://scholar.google.com/citations?user=-fLD_6oAAAAJ&hl=zh-CN",
+      "https://arxiv.org/abs/2505.20271",
+      "https://arxiv.org/html/2505.20271v1",
+      "https://yuci-gpt.github.io/In-Context-Brush/",
+      "https://dl.acm.org/doi/10.1145/3757377.3763820",
+      "https://arxiv.org/html/2602.01335v1",
+      "https://zyxelsa.github.io/"
     ],
     "papers": [
       {
@@ -72268,6 +72318,41 @@ const facultyPaperAudits = {
         "year": 2023,
         "outcome": "no-evidence",
         "note": "ACM正式在线2023-06-09，TOG42(3)Article35、18页。公开作者单位逐位核对：Kaiwen Jiang为计算所/北京交大，Shu-Yu Chen为计算所，Hongbo Fu为港城大，高林为计算所/UCAS。以生成先验把外观与光照从单三平面蒸馏到双三平面，条件判别器与正则实现重光照和解耦控制。完整正文致谢仅OneITLab使用建议及Lingjie Liu讨论，没有目标企业具名员工/学生同项角色；不能把2025 NeRFFaceShop中的快手署名迁入本篇。"
+      },
+      {
+        "title": "NeUDF: Leaning Neural Unsigned Distance Fields with Volume Rendering",
+        "url": "https://arxiv.org/html/2304.10080v1",
+        "year": 2023,
+        "outcome": "lead",
+        "note": "CVPR2023原作，arXiv2304.10080v1为2023-04-20；高林本人将2024 TPAMI版本明确列为本作扩展，仅计一次。原文Yu-Tao Liu和Li Wang署计算所/UCAS，Weikai Chen、Xiaoxu Meng、Bo Yang署Tencent Games Digital Content Technology Center。UDF专用无偏渲染权重、重要性采样及法线正则重建开放表面；完整致谢含CCF-Tencent Open Fund及公共基金，仅通讯作者脚注。Yu-Tao Liu具名高林指导见后续IEEE作者简介；官方实现于2023年3—4月公开，有19次提交，但现有提交账户身份和企业侧技术协作尚未闭合。不能单靠同篇署名及资助确证学生企业科研角色。"
+      },
+      {
+        "title": "NeuralSlice: Neural 3D Triangle Mesh Reconstruction via Slicing 4D Tetrahedral Meshes",
+        "url": "https://proceedings.mlr.press/v202/jiang23j.html",
+        "year": 2023,
+        "outcome": "no-evidence",
+        "note": "ICML2023正式PMLR202:15170–15185及本人项目页已核对。Chenbo Jiang署计算所/南京理工大学紫金学院，Jie Yang为计算所，Shwai He为Maryland，Yu-Kun Lai为Cardiff，高林为计算所/UCAS。通过可变形4D四面体与可学习超平面相交形成流形三角网格，并用全局/局部特征指导4D变形。项目页没有企业作者或具名项目职责；正式全文的致谢/脚注仍待补读，现阶段没有目标企业三方关系证据。"
+      },
+      {
+        "title": "ImplicitPCA: Implicitly-proxied parametric encoding for collision-aware garment reconstruction",
+        "url": "https://www.sciencedirect.com/science/article/pii/S1524070323000255",
+        "year": 2023,
+        "outcome": "lead",
+        "note": "GraphicalModels129:101195，正式在线2023-08-10。原出版单位列Lan Chen、Jie Yang与高林为UCAS，Hongbo Fu为港城大，Xiaoxu Meng、Weikai Chen、Bo Yang为Tencent America。完整CRediT声明明确Lan Chen负责概念、方法、软件、验证及初稿，三位腾讯作者均负责概念、方法和修改，足以证明具名企业作者对本项研究的实质贡献；完整致谢仅公共基金与浙江实验室。Lan Chen是否当时在读、由高林具名指导及对应项目角色尚未闭合，不能仅由UCAS署名认定学生；保留线索。"
+      },
+      {
+        "title": "In-Context Brush: Zero-shot Customized Subject Insertion with Context-Aware Latent Space Manipulation",
+        "url": "https://arxiv.org/html/2505.20271v1",
+        "year": 2025,
+        "outcome": "no-evidence",
+        "note": "arXiv2505.20271v1为2025-05-26，SIGGRAPHAsia2025正式版2025-12-14属同作。本人项目明确Yu Xu、Fan Tang、You Wu、高林、Hongbin Yan、Jintao Li、Juan Cao为计算所/UCAS，Oliver Deussen为Konstanz，Tong-Yee Lee为成功大学。通过注意力头内特征平移和头间重加权进行免训练主体插入。正式ACM完整致谢仅北京科技计划、台湾NSTC、德国DFG及讨论协助，无目标企业具名角色。"
+      },
+      {
+        "title": "Beyond Pixels: Visual Metaphor Transfer via Schema-Driven Agentic Reasoning",
+        "url": "https://arxiv.org/html/2602.01335v1",
+        "year": 2026,
+        "outcome": "lead",
+        "note": "arXiv2602.01335v1日期2026-02-01，已在截止期内公开，不能仅因SIGGRAPHAsia2026正式会议较晚遗漏。首稿明确Chunyu Wang为Tencent Hunyuan；Yu Xu、Juan Cao、高林为UCAS，Oliver Deussen为Konstanz，Tong-Yee Lee为成功大学，Yuxin Zhang与Fan Tang的单位未在HTML完整映射。以Schema Grammar和感知/迁移/生成/诊断代理转移视觉隐喻逻辑；原稿结论后直接参考文献，无独立致谢。Yuxin Zhang本人履历写2025-07起字节正式研究员、博士导师Changsheng Xu和Weiming Dong，不能当作高林在读学生。尚缺其他学生具名高林指导和腾讯同项职责，保留线索。"
       }
     ]
   },
@@ -72327,5 +72412,68 @@ const facultyPaperAudits = {
       }
     ],
     "note": "首批核读5项原始论文。本人官方个人页与院系页匹配，完整独立书目及剩余工作尚未闭合，保持梳理中；年份按已核最早公开稿。"
+  },
+  "Q9AV25UAAAAJ": {
+    "from": "2023-01-01",
+    "through": "2026-11-12",
+    "exhausted": false,
+    "sources": [
+      "https://scholars.cityu.edu.hk/en/persons/zhenjili/",
+      "https://scholars.cityu.edu.hk/en/persons/zhenjili/publications/",
+      "https://www.cs.cityu.edu.hk/~zhenjili/",
+      "https://scholars.cityu.edu.hk/en/publications/dvfs-for-small-language-model-inference-on-mobile-edge-devices/",
+      "https://doi.org/10.1109/TMC.2026.3738470",
+      "https://ieeexplore.ieee.org/document/11733478/authors",
+      "https://scholars.cityu.edu.hk/en/publications/systematic-pruning-and-acceleration-for-tinyml-on-extremely-weak-/",
+      "https://doi.org/10.1109/TMC.2026.3712264",
+      "https://ieeexplore.ieee.org/document/11603432/authors",
+      "https://scholars.cityu.edu.hk/en/publications/chronocache-adaptive-kv-state-management-for-constant-memory-edge/",
+      "https://doi.org/10.1109/TMC.2026.3741637",
+      "https://ieeexplore.ieee.org/document/11727070/authors",
+      "https://scholars.cityu.edu.hk/en/publications/armpad-transforming-forearms-into-interaction-interfaces-with-sma/",
+      "https://doi.org/10.1109/TMC.2026.3672486",
+      "https://ieeexplore.ieee.org/document/11429613/authors",
+      "https://scholars.cityu.edu.hk/en/publications/adaptive-bayesian-optimization-for-online-bandit-model-partitioni/",
+      "https://doi.org/10.1109/TMC.2026.3674795",
+      "https://ieeexplore.ieee.org/document/11437533/authors"
+    ],
+    "papers": [
+      {
+        "title": "DVFS for Small Language Model Inference on Mobile Edge Devices",
+        "year": 2026,
+        "url": "https://ieeexplore.ieee.org/document/11733478/authors",
+        "outcome": "no-evidence",
+        "note": "2026-10-12在线，Jiesong Chen、Lixiang Han、Jiani Cao、Zhaoxi Yue、Zhenjiang Li五人全部署城大计算机系。IEEE正式Authors完整逐人单位已核读，未见14家目标企业作者。已核公开摘要与单位元数据，未核读PDF全文及致谢。导师本人课题组网页列Lixiang Han于2025博士毕业、现腾讯，尚无本项企业研究参与证据，不能把后续任职直接转移到本论文。"
+      },
+      {
+        "title": "Systematic Pruning and Acceleration for TinyML on Extremely Weak IoT Devices",
+        "year": 2026,
+        "url": "https://ieeexplore.ieee.org/document/11603432/authors",
+        "outcome": "no-evidence",
+        "note": "2026-07-10早发、11月出卷，Jiani Cao、Lixiang Han、Kun Wang、Zhen Xiao、Zhenjiang Li五人全部城大计算机系。摘要明确DTMM方法，与2024同组会议工作有技术延续，未重复计关系。IEEE正式Authors完整逐人单位已核读，未见14家目标企业作者。已核公开摘要与单位元数据，未核读PDF全文及致谢。课题组网页列Han现腾讯、Xiao现华为；原稿署名全城大，未据现任职倒推本项企业参与。"
+      },
+      {
+        "title": "ChronoCache: Adaptive KV State Management for Constant-Memory Edge LLM Inference",
+        "year": 2026,
+        "url": "https://ieeexplore.ieee.org/document/11727070/authors",
+        "outcome": "no-evidence",
+        "note": "2026-10-08在线，Kun Wang、Zhenjiang Li属城大计算机系，Zimu Zhou属城大数据科学系。IEEE正式Authors完整逐人单位已核读，未见14家目标企业作者。已核公开摘要与单位元数据，未核读PDF全文及致谢。"
+      },
+      {
+        "title": "ArmPad: Transforming Forearms into Interaction Interfaces with Smartwatches",
+        "year": 2026,
+        "url": "https://ieeexplore.ieee.org/document/11429613/authors",
+        "outcome": "no-evidence",
+        "note": "2026-03-12早发，Zhenyu Yang、Zhidan Liu、Kaishun Wu属港科大广州，Qiang Yang属Cambridge，Zhenjiang Li属城大，Yongpan Zou属深圳大学。IEEE正式Authors完整逐人单位已核读，未见14家目标企业作者。已核公开摘要与单位元数据，未核读PDF全文及致谢。"
+      },
+      {
+        "title": "Adaptive Bayesian Optimization for Online Bandit Model Partitioning and Resource Allocation in Split Federated Learning",
+        "year": 2026,
+        "url": "https://ieeexplore.ieee.org/document/11437533/authors",
+        "outcome": "no-evidence",
+        "note": "2026-03-17早发，Jun You双署港科大广州/城大，Jia Yan和Liuqing Yang属港科大广州，Zhenjiang Li属城大。IEEE正式Authors完整逐人单位已核读，未见14家目标企业作者。已核公开摘要与单位元数据，未核读PDF全文及致谢。"
+      }
+    ],
+    "note": "官方和本人主页匹配为城大计算机教授李镇江。本人组员名单列有具名在读及毕业年，但不把共同作者自动认作本篇在读学生。首批5项已核公开摘要和完整作者单位，技术全文、完整书目与版本仍待对照。"
   }
 };
