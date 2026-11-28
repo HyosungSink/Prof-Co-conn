@@ -70856,7 +70856,9 @@ const facultyPaperAudits = {
       "https://www.ijcai.org/proceedings/2023/126",
       "https://dl.acm.org/doi/10.1145/3811388",
       "https://dl.acm.org/doi/10.1145/3799902.3811139",
-      "https://doi.org/10.1145/3829340.3842222"
+      "https://doi.org/10.1145/3829340.3842222",
+      "https://dblp.org/pid/25/3415-1",
+      "https://proceedings.mlr.press/v306/chen26cn.html"
     ],
     "papers": [
       {
@@ -70998,6 +71000,13 @@ const facultyPaperAudits = {
         "year": 2026,
         "outcome": "no-evidence",
         "note": "ACM正式页记载2026-07-19首发，与原会议议程同篇。已读完整公开HTML，两个局部网络分别预测法向及邻块一致性，再解0-1全局优化；NVIDIA RTX4090是设备。完整致谢为国家重点研发、软件所项目和新加坡教育部基金，没有目标企业具名参与。"
+      },
+      {
+        "title": "Focusing: View-Consistent Sparse Voxels for Efficient 3D VAE Training",
+        "url": "https://proceedings.mlr.press/v306/chen26cn.html",
+        "year": 2026,
+        "outcome": "lead",
+        "note": "ICML2026正式PMLR条目列王文成为作者，深度剔除潜在体素的view-consistent sparse-voxel VAE训练。重读国科大具名导师页，陈序辉为王文成现指导博士；沿用同篇侯飞审计中已记录的正式稿双署名事实：陈序辉署软件所/UCAS/字节且与具名字节作者合作，但未找到字节对其本项实习/参与方式的具名证据，故仅线索，不迁移其他项目指导或将双署名直接确证。较早匿名ICLR版本同一研究，首次公开日仍待核；本项2026为已核正式发表年份，不能凭此宣布版本闭合。"
       }
     ],
     "note": "第四小批5篇；SIPD用2026-09-09首稿纳入，尽管正式出版晚于范围。保持partial。"
@@ -71116,7 +71125,31 @@ const facultyPaperAudits = {
       "https://openaccess.thecvf.com/content/ICCV2023/html/Xu_Learning_Image_Harmonization_in_the_Linear_Color_Space_ICCV_2023_paper.html",
       "https://ieeexplore.ieee.org/document/11673250",
       "https://ieeexplore.ieee.org/document/11673250/authors",
-      "https://scholars.cityu.edu.hk/en/persons/gerhard-petrus-hancke(9e59c8eb-ba32-4075-97f7-e44e82367742).html"
+      "https://scholars.cityu.edu.hk/en/persons/gerhard-petrus-hancke(9e59c8eb-ba32-4075-97f7-e44e82367742).html",
+      "https://scholars.cityu.edu.hk/en/persons/pghancke/",
+      "https://scholars.cityu.edu.hk/en/persons/pghancke/publications/",
+      "https://scholars.cityu.edu.hk/en/publications/mage-single-image-to-material-aware-3d-via-the-multi-view-g-buffe/",
+      "https://openaccess.thecvf.com/content/CVPR2025/html/Wang_MAGE__Single_Image_to_Material-Aware_3D_via_the_Multi-View_CVPR_2025_paper.html",
+      "https://ieeexplore.ieee.org/document/11095126/authors",
+      "https://scholars.cityu.edu.hk/en/publications/phidias-a-generative-model-for-creating-3d-content-from-text-imag/",
+      "https://proceedings.iclr.cc/paper_files/paper/2025/hash/50ca96a1a9ebe0b5e5688a504feb6107-Abstract-Conference.html",
+      "https://rag-3d.github.io/",
+      "https://arxiv.org/abs/2409.11406",
+      "https://arxiv.org/html/2409.11406v1",
+      "https://arxiv.org/abs/2509.20400",
+      "https://arxiv.org/html/2509.20400v1",
+      "https://arxiv.org/abs/2509.13301",
+      "https://arxiv.org/html/2509.13301v2",
+      "https://arxiv.org/abs/2411.06757",
+      "https://arxiv.org/html/2411.06757v1",
+      "https://arxiv.org/html/2607.02991v1",
+      "https://fawnliu.github.io/project/guideme/",
+      "https://fawnliu.github.io/",
+      "https://github.com/fawnliu/GuideMe",
+      "https://github.com/fawnliu/GuideMe/commit/20cc6043f14022d32fb5ba115a89aa88b582e0fe",
+      "https://scholars.cityu.edu.hk/en/publications/language-based-photo-color-adjustment-for-graphic-designs/",
+      "https://zhenwwang.github.io/langrecol",
+      "https://scholars.cityu.edu.hk/en/persons/pghancke/publications/?page=1"
     ],
     "papers": [
       {
@@ -71153,9 +71186,58 @@ const facultyPaperAudits = {
         "year": 2026,
         "outcome": "no-evidence",
         "note": "IEEE 2026-09-01 首次正式上线、12月出卷，五位作者在同文 Authors 公开页逐人属中科大、浙江理工大学、浙江大学和香港城市大学。许威威履历提到2005–2012微软工作，但不是本项目同期任职，也不在14家企业范围；未见目标企业作者。完整机构元数据已核，正文只读到公开引言，未称读到需登录的其余全文。 本批原始材料明确列 Gerhard Hancke/Gerhard Petrus Hancke 为同篇作者；这里只登记其本人作品，不转移许可的学生指导判断。"
+      },
+      {
+        "title": "MAGE: Single Image to Material-Aware 3D via the Multi-View G-Buffer Estimation Model",
+        "url": "https://ieeexplore.ieee.org/document/11095126/authors",
+        "year": 2025,
+        "outcome": "no-evidence",
+        "note": "CVPR 2025正式题录与IEEE Authors完整逐人单位页核对：Haoyuan Wang、Zhenwei Wang、Gerhard Hancke、Rynson Lau为城大，Xiaoxiao Long为南京大学，Cheng Lin为香港大学；未见14家范围企业作者。作者项目站两次导航未成功，未读该站或下载PDF，不把当前个人就业经历迁移为同篇同期企业单位。公开完整单位元数据已核，未声称通读非HTML全文。"
+      },
+      {
+        "title": "Phidias: A Generative Model for Creating 3D Content from Text, Image, and 3D Conditions with Reference-Augmented Diffusion",
+        "url": "https://arxiv.org/html/2409.11406v1",
+        "year": 2024,
+        "outcome": "no-evidence",
+        "note": "2024-09-17首稿与ICLR 2025六作者同篇，作者项目页及arXiv HTML原稿分别核读：Zhenwei Wang与Zexin He脚注为上海人工智能实验室实习生，Tengfei Wang署上海人工智能实验室，其余署城大、港中大、南洋理工S-Lab；致谢国家研发计划、上海人工智能实验室、香港RGC。确有同工作实习证据，但上海人工智能实验室不属于当前14家范围企业，不能据此新增目标关系。"
+      },
+      {
+        "title": "SeHDR: Single-Exposure HDR Novel View Synthesis via 3D Gaussian Bracketing",
+        "url": "https://arxiv.org/html/2509.20400v1",
+        "year": 2025,
+        "outcome": "no-evidence",
+        "note": "2025-09-23首稿、ICCV 2025，原稿HTML明确五作者Yiyu Li、Haoyuan Wang、Ke Xu、Gerhard Petrus Hancke、Rynson Lau全部署城大及对应校方邮箱；未见范围内企业作者或同项目企业实习脚注。不将方法引用中的企业模型或数据当作关系。"
+      },
+      {
+        "title": "StyleSculptor: Zero-Shot Style-Controllable 3D Asset Generation with Texture-Geometry Dual Guidance",
+        "url": "https://arxiv.org/html/2509.13301v2",
+        "year": 2025,
+        "outcome": "no-evidence",
+        "note": "2025-09-16首稿、09-17修订，SIGGRAPH Asia 2025同一作品合并，HTML原稿逐人Zefan Qu、Zhenwei Wang、Haoyuan Wang、Ke Xu、Gerhard Hancke、Rynson Lau均署城大；未见目标企业作者或该工作实习脚注。"
+      },
+      {
+        "title": "LuSh-NeRF: Lighting up and Sharpening NeRFs for Low-light Scenes",
+        "url": "https://arxiv.org/html/2411.06757v1",
+        "year": 2024,
+        "outcome": "no-evidence",
+        "note": "2024-11-11首稿、NeurIPS 2024，同篇四作者Zefan Qu、Ke Xu、Gerhard Petrus Hancke、Rynson Lau的原稿HTML统一署城大计算机系与校方邮箱；未见目标企业作者。只作Hancke本人同篇审计，不转移许可的学生导师判断。"
+      },
+      {
+        "title": "GuideMe: Benchmarking Multi-Domain Task Guidance and Intervention in Streaming Video",
+        "url": "https://arxiv.org/html/2607.02991v1",
+        "year": 2026,
+        "outcome": "lead",
+        "note": "2026-07-03首稿标题为GuideMe: Multi-Domain Task Guidance and Intervention in Streaming Video，与ECCV 2026机构库改题合并。原稿与学生项目页均列Hancke及华为Research的Jinpeng Chen、Huankang Guan、Bo Yang和Rui Liu。Fang Liu本人主页明确当期城大二年级在读博士，导师Gerhard Hancke与Rynson Lau；学生共同第一作者、拥有公开项目页与官方代码仓库。但是尚无具名Fang在华为完成本项工作的材料；不能仅凭共同一作或代码仓库所有权认定企业实研。初始5588行提交20cc604的实际作者为dyvm6xrauser04，不能冒认Fang。保留为Hancke独立线索，不沿用许可指导判断。"
+      },
+      {
+        "title": "Language-based Photo Color Adjustment for Graphic Designs",
+        "url": "https://zhenwwang.github.io/langrecol",
+        "year": 2023,
+        "outcome": "no-evidence",
+        "note": "SIGGRAPH 2023/ACM TOG42(4)文章101，官方机构题录、作者原始项目页逐人单位和致谢均已核读。Zhenwei Wang、Gerhard Hancke、Rynson Lau属城大，Nanxuan Zhao属Adobe Research；作者项目页共同一作明确。存在Adobe企业作者，但Adobe在当前14家调查企业范围外，致谢为香港RGC GRF11205620，未见目标企业。"
       }
     ],
-    "note": "当前生成的三项齐全合格队列确认本人为城大教授 Gerhard Petrus Hancke、Scholar C2iR3xUAAAAJ。本批从已逐篇核过原始全文/完整单位页且真实列Hancke署名的五项作品启动独立台账。尚未穷尽其2023-2026书目。校方身份链接来自既有合格名录，浏览器断连前尚未重新打开，不声称已重读该身份页。"
+    "note": "本批两项为已完成原始来源核读的新增同篇审计。另从校方书目page1确认2023末尾Wi-Fi Fine Time Measurement后已进入2022，尚有数十项原文与身份消歧未完成，不标exhausted。最后一次作者主页goto超时后发现window.focused:true，立即关闭自有标签，暂停新浏览器动作并汇报根代理。"
   },
   "jQqTdHwAAAAJ": {
     "from": "2023-01-01",
