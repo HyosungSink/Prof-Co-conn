@@ -32288,7 +32288,9 @@ const facultyPaperAudits = {
       "https://faculty.ustc.edu.cn/lvliyao/en/zdylm/1038647/list/index.htm",
       "https://lyuliyao.com/publication.html",
       "https://dblp.org/pid/251/9624.html",
-      "https://orcid.org/0000-0003-2994-1464"
+      "https://orcid.org/0000-0003-2994-1464",
+      "https://arxiv.org/abs/2107.01127",
+      "https://doi.org/10.4208/jcm.2205-m2021-0277"
     ],
     "papers": [
       {
@@ -32376,20 +32378,14 @@ const facultyPaperAudits = {
         "note": "APS 学术期刊原文列两位密歇根州立大学作者；arXiv:2304.09044 为同一工作。未见范围内企业参与。"
       },
       {
-        "title": "A Deep Learning Based Discontinuous Galerkin Method for Hyperbolic Equations with Discontinuous Solutions and Random Uncertainties",
-        "url": "https://doi.org/10.4208/jcm.2205-m2021-0277",
-        "year": 2023,
-        "outcome": "no-evidence",
-        "note": "期刊 DOI 与 arXiv:2107.01127 对应。原稿作者单位为苏州大学、上海交通大学与密歇根州立大学；未见目标企业参与。"
-      },
-      {
         "title": "A structure-preserving neural density functional for the ions of a polymer electrolyte",
         "url": "https://arxiv.org/html/2610.12132v1",
         "year": 2026,
         "outcome": "no-evidence",
         "note": "中国科大及苏州教学科研机构单人署名；没有企业或其他作者。"
       }
-    ]
+    ],
+    "note": "已对照预印本和期刊的题名、作者及摘要。D2GM论文首公开于2021-07-02，2023-11-08为同一论文的期刊正式出版日期。该篇早于调查起点，已从范围内论文计数剔除。"
   },
   "i_aajNoAAAAJ": {
     "from": "2023-01-01",
@@ -72244,7 +72240,10 @@ const facultyPaperAudits = {
       "https://ieeexplore.ieee.org/document/10226420/authors",
       "http://geometrylearning.com/STAR-TM/",
       "https://arxiv.org/abs/2302.09486",
-      "https://arxiv.org/html/2302.09486v1"
+      "https://arxiv.org/html/2302.09486v1",
+      "https://orca.cardiff.ac.uk/id/eprint/156941/1/GLIM_Net_TMI.pdf",
+      "https://ieeexplore.ieee.org/document/10041214/",
+      "https://doi.org/10.1109/TMI.2023.3243692"
     ],
     "papers": [
       {
@@ -72624,6 +72623,13 @@ const facultyPaperAudits = {
         "year": 2023,
         "outcome": "no-evidence",
         "note": "arXiv2302.09486首公开2023-02-19，记录仅v1，原题保留Randiance拼写。已核首稿全部正文、参考文献及附录A/B；Wenyang Zhou、Shimin Hu署清华，Lu Yuan署Stanford，Shuyu Chen与高林署计算所/国科大。方法以局部几何/纹理生成器和空间感知融合控制人脸，实验采用CelebAMask-HQ、II2S与Jittor。已读首稿未呈独立致谢、CRediT贡献或企业实习脚注，企业仅见引用/硬件信息，没有范围内企业具名科研人员或学生同项企业职责证据。IEEE10185093作者页与Computer Society正式入口未能取得可读内容，正式版单位、脚注、致谢及贡献尚未核读；本结论仅限已读原稿，不能据此声称正式版不存在企业参与。"
+      },
+      {
+        "title": "GLIM-Net: Chronic Glaucoma Forecast Transformer for Irregularly Sampled Sequential Fundus Images",
+        "url": "https://ieeexplore.ieee.org/document/10041214/",
+        "year": 2023,
+        "outcome": "no-evidence",
+        "note": "教师官网将本作列入2023年书目；检索索引的IEEE原条目呈Date of Publication为2023-02-09、DOI10.1109/TMI.2023.3243692，具体日期仍待正式元数据复核，未把索引摘要当作已独立读正式出版页。已核Cardiff公开10页原稿的完整第1页，包括摘要、引言开头、全部首页脚注和作者单位：Xiaoyan Hu、Ling-Xiao Zhang、高林与Yiqiang Chen署计算所，高林另署国科大；Weiwei Dai署长沙爱尔眼科医院，Xiaoguang Han署香港中文大学深圳，Yu-Kun Lai署Cardiff。Hu与Zhang等贡献、Chen与高林为通讯。首页资助为CAS科技服务网络、北京杰青、Royal Society Newton Advanced Fellowship、科技创新2030及CAS青年创新促进会，未见14范围企业的具名研究人员或学生同项企业职责；爱尔眼科不在范围内，不能据医院合作确证范围企业关系。页眉VOL XX/NO XX/2020为模板占位，不作首公开日证据。其余9页、结尾致谢和正式版尚未核读；保持部分no-evidence，不宣称全文已排除企业参与或已确定最早公开日。"
       }
     ]
   },
@@ -72891,7 +72897,7 @@ const facultyPaperAudits = {
         "year": 2026,
         "url": "https://ieeexplore.ieee.org/document/11603432/authors",
         "outcome": "no-evidence",
-        "note": "2026-07-10期刊早发、11月卷期，正式五作者Jiani Cao、Lixiang Han、Kun Wang、Zhen Xiao、Zhenjiang Li全部城大计算机系；不能把Han/Xiao之后腾讯或华为任职迁入本篇。已补核DTMM INFOCOM2024版本摘要与完整单位：Lixiang Han、Zhen Xiao、Zhenjiang Li均为香港城市大学，未列目标企业。早期三作者稿与2026后续五作者TinyML期刊稿使用同DTMM技术线，具体扩展声明尚未读到；先合为候选版本来源，不独立新增、不重复计算关系。 两版技术全文与完整致谢尚未通读。"
+        "note": "2026-07-10期刊早发、11月卷期，正式五作者Jiani Cao、Lixiang Han、Kun Wang、Zhen Xiao、Zhenjiang Li全部城大计算机系；不能把Han/Xiao之后腾讯或华为任职迁入本篇。已补核DTMM INFOCOM2024会议稿的摘要与完整单位：Lixiang Han、Zhen Xiao、Zhenjiang Li均为香港城市大学，未列目标企业。早期三作者稿与2026后续五作者TinyML期刊稿使用同DTMM技术线，具体扩展声明尚未读到；两篇正式发表文章分别保留核查记录，版本关联待证实。两篇均未发现可计入的确认关系。 两版技术全文与完整致谢尚未通读。"
       },
       {
         "title": "ChronoCache: Adaptive KV State Management for Constant-Memory Edge LLM Inference",
