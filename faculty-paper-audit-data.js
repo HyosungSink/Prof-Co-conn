@@ -73408,5 +73408,45 @@ const facultyPaperAudits = {
       }
     ],
     "note": "已核ReasonEmbed、Retro*和HawkBench的公开稿及作者披露，未见范围内企业署名。P-Law项目页补充了第一作者与通讯作者信息，仍待核具名学生的导师关系及同项企业研究职责。全书目继续梳理。"
+  },
+  "yA9qseUAAAAJ": {
+    "from": "2023-01-01",
+    "through": "2026-11-12",
+    "exhausted": false,
+    "sources": [
+      "https://iai.buaa.edu.cn/info/1131/1737.htm",
+      "https://jiahao000.github.io/",
+      "https://openaccess.thecvf.com/content/CVPR2025/html/Xie_Test-Time_Visual_In-Context_Tuning_CVPR_2025_paper.html",
+      "https://arxiv.org/abs/2503.21777",
+      "https://arxiv.org/html/2503.21777v1",
+      "https://arxiv.org/abs/2609.35416v1",
+      "https://arxiv.org/html/2609.35416v1",
+      "https://arxiv.org/abs/2609.35439v1",
+      "https://arxiv.org/html/2609.35439v1"
+    ],
+    "papers": [
+      {
+        "title": "Test-Time Visual In-Context Tuning",
+        "url": "https://openaccess.thecvf.com/content/CVPR2025/html/Xie_Test-Time_Visual_In-Context_Tuning_CVPR_2025_paper.html",
+        "year": 2025,
+        "outcome": "no-evidence",
+        "note": "arXiv首版于2025-03-27公开，与CVPR 2025正式题录同题、同一作者组，按一项登记。核对CVF正式题录及首版HTML的署名区与企业、资助相关披露。解佳豪署马克斯·普朗克信息学研究所和VIA Research Center，另有Google作者。Google不在本库14家企业范围内。在已读披露中未发现范围内关系证据。"
+      },
+      {
+        "title": "When Should the Count Change? Learning State Maintenance for Causal Video Counting",
+        "url": "https://arxiv.org/html/2609.35416v1",
+        "year": 2026,
+        "outcome": "no-evidence",
+        "note": "arXiv首版2026-09-28公开，第二版2026-11-29更新。以调查期内的首版核对署名、相关实验披露和企业名称出现位置。六位作者的署名单位为北京航空航天大学和北京大学，其中解佳豪署北航。字节跳动的Doubao-Seed和通义千问在所读实验段落中属于比较模型，未见范围内企业人员参与本项工作的披露。"
+      },
+      {
+        "title": "Revision, Not Restart: Revisable Visual Plans for Closed-Loop World-Action Models",
+        "url": "https://arxiv.org/html/2609.35439v1",
+        "year": 2026,
+        "outcome": "no-evidence",
+        "note": "arXiv首版2026-09-28公开，第二版2026-11-29更新。已核调查期内首版完整署名区、披露标题及企业和资助相关文本。八位作者仅署北京航空航天大学和北京大学，解佳豪署北航。已读披露中未发现范围内企业署名或具名企业科研参与。"
+      }
+    ],
+    "note": "已核对北航官方任职和本人书目，从三篇已公开的论文开始梳理，仍待核对期间完整书目及其余论文。"
   }
 };
