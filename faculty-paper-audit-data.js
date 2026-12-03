@@ -32290,7 +32290,9 @@ const facultyPaperAudits = {
       "https://dblp.org/pid/251/9624.html",
       "https://orcid.org/0000-0003-2994-1464",
       "https://arxiv.org/abs/2107.01127",
-      "https://doi.org/10.4208/jcm.2205-m2021-0277"
+      "https://doi.org/10.4208/jcm.2205-m2021-0277",
+      "https://doi.org/10.4310/cms.2024.v22.n2.a1",
+      "https://arxiv.org/abs/2101.04844"
     ],
     "papers": [
       {
@@ -32364,13 +32366,6 @@ const facultyPaperAudits = {
         "note": "原文署名加州大学洛杉矶分校和密歇根州立大学，未发现目标企业参与。"
       },
       {
-        "title": "Reproducing activation function for deep learning",
-        "url": "https://doi.org/10.4310/cms.2024.v22.n2.a1",
-        "year": 2024,
-        "outcome": "no-evidence",
-        "note": "作者公开的期刊原稿与 DOI 对应，署名为学术机构。2021 预印本早于范围，2024 正式出版计一条。"
-      },
-      {
         "title": "Construction of coarse-grained molecular dynamics with many-body non-Markovian memory",
         "url": "https://doi.org/10.1103/PhysRevLett.131.177301",
         "year": 2023,
@@ -32385,7 +32380,7 @@ const facultyPaperAudits = {
         "note": "中国科大及苏州教学科研机构单人署名；没有企业或其他作者。"
       }
     ],
-    "note": "已对照预印本和期刊的题名、作者及摘要。D2GM论文首公开于2021-07-02，2023-11-08为同一论文的期刊正式出版日期。该篇早于调查起点，已从范围内论文计数剔除。"
+    "note": "已按最早公开日期校正两篇论文。D2GM与2023年期刊版的题名、作者及摘要一致，首稿于2021-07-02公开。Reproducing activation function for deep learning的2024年期刊版与arXiv:2101.04844的题名、四位作者及顺序一致，首稿于2021-01-13公开。两篇均早于本调查期，保留预印本与期刊来源。"
   },
   "i_aajNoAAAAJ": {
     "from": "2023-01-01",
@@ -73319,7 +73314,19 @@ const facultyPaperAudits = {
       "https://arxiv.org/abs/2602.15659",
       "https://arxiv.org/html/2602.15659v2",
       "https://proceedings.neurips.cc/paper_files/paper/2025/hash/133e588e1429f9f1e25b215da145580e-Abstract-Conference.html",
-      "https://proceedings.neurips.cc/paper_files/paper/2025/file/133e588e1429f9f1e25b215da145580e-Paper-Conference.pdf"
+      "https://proceedings.neurips.cc/paper_files/paper/2025/file/133e588e1429f9f1e25b215da145580e-Paper-Conference.pdf",
+      "https://aclanthology.org/2026.acl-long.54/",
+      "https://aclanthology.org/2026.acl-long.54.pdf",
+      "https://arxiv.org/abs/2510.08252",
+      "https://arxiv.org/html/2510.08252v1",
+      "https://arxiv.org/html/2510.08252v2",
+      "https://arxiv.org/abs/2509.24869",
+      "https://arxiv.org/html/2509.24869v2",
+      "https://arxiv.org/abs/2502.13465",
+      "https://arxiv.org/html/2502.13465v2",
+      "https://neurips.cc/virtual/2025/poster/121613",
+      "https://github.com/USTC-StarTeam/P-Law",
+      "https://ustc-starteam.github.io/P-Law/"
     ],
     "papers": [
       {
@@ -73376,9 +73383,30 @@ const facultyPaperAudits = {
         "url": "https://proceedings.neurips.cc/paper_files/paper/2025/hash/133e588e1429f9f1e25b215da145580e-Abstract-Conference.html",
         "year": 2025,
         "outcome": "lead",
-        "note": "按NeurIPS2025正式题录记2025年，精确首次公开日期尚待核。已核正式HTML摘要、作者表及30页PDF第1页的逐人单位上标：Tingjia Shen、Hao Wang、Defu Lian、Enhong Chen署中国科学技术大学；Chuhan Wu、Chin Jin Yao、Wei Guo、Yong Liu、Huifeng Guo、Ruiming Tang署Shenzhen Huawei Technologies。HTML作者表将同一作者姓名顺序列为Jin Yao Chin，PDF列Chin Jin Yao，仅保留此原文差异，不拆成两人。现有中科大与华为共同署名支持继续追查，但未取得具名学生在研究当时的学籍、导师关系及本项华为项目职责说明；保留合著线索，不升级确认。首页下沿脚注、完整致谢与其余正文/附录尚未读，不将未读内容表述为没有贡献声明。与arXiv2602.15659的另一篇递归推荐论文题名不同，不按主题或编号误并。"
+        "note": "按NeurIPS2025正式题录记2025年，精确首次公开日期尚待核。已核正式HTML摘要、作者表及30页PDF第1页的逐人单位上标：Tingjia Shen、Hao Wang、Defu Lian、Enhong Chen署中国科学技术大学；Chuhan Wu、Chin Jin Yao、Wei Guo、Yong Liu、Huifeng Guo、Ruiming Tang署Shenzhen Huawei Technologies。HTML作者表将同一作者姓名顺序列为Jin Yao Chin，PDF列Chin Jin Yao，仅保留此原文差异，不拆成两人。现有中科大与华为共同署名支持继续追查，但未取得具名学生在研究当时的学籍、导师关系及本项华为项目职责说明；保留合著线索，不升级确认。首页下沿脚注、完整致谢与其余正文/附录尚未读，不将未读内容表述为没有贡献声明。补核作者项目仓库与项目主页（https://github.com/USTC-StarTeam/P-Law、https://ustc-starteam.github.io/P-Law/）：项目联系栏列Tingjia Shen为第一作者，Hao Wang、Enhong Chen为通讯作者，能核对本项工作的作者角色；未提供Tingjia Shen在研究时的具名学籍、导师关系或在本项企业科研中的具体职责，不能据此称其为连德富学生或华为实习生。Huawei Music与KuaiRand在项目中作为实验数据使用，数据来源本身不足以证明具名学生参与了相应企业研究。故维持lead，不新增确认关系。"
+      },
+      {
+        "title": "ReasonEmbed: Enhanced Text Embeddings for Reasoning-Intensive Document Retrieval",
+        "url": "https://aclanthology.org/2026.acl-long.54/",
+        "year": 2025,
+        "outcome": "no-evidence",
+        "note": "首公开2025-10-09，v2于2026-04-20更新；ACL2026正式题名、作者与摘要和预印本一致，按同一工作计1项。已核正式页及19页PDF第1页署名：Jianlyu Chen、Junwei Lan署中科大、BAAI及认知智能国重；Chaofan Li署BAAI及北京邮电大学；Defu Lian署中科大及认知智能国重；Zheng Liu署BAAI及香港理工大学，Defu Lian和Zheng Liu为通讯作者。另核v1作者区、摘要、脚注，以及v2作者区、脚注、限制和完整致谢（NSFC U24A20253）。所读单位未见本库14家企业作者，BAAI在范围外；Qwen作为模型骨干使用，不能据此推定阿里巴巴参与。正式PDF、全部实验及附录未逐页通读，当前未见范围内关系证据。"
+      },
+      {
+        "title": "Retro*: Optimizing LLMs for Reasoning-Intensive Document Retrieval",
+        "url": "https://arxiv.org/abs/2509.24869",
+        "year": 2025,
+        "outcome": "no-evidence",
+        "note": "首公开2025-09-29，v2于2025-10-12更新。已核v2完整作者区与脚注、结论及完整Author Contributions：Junwei Lan负责模型架构、算法、训练与评估实验和写作，Jianlyu Chen负责架构优化、评估与部分写作，Zheng Liu、Defu Lian为通讯作者。作者区机构集合为中科大及认知智能国重、北邮、BAAI、香港理工大学及香港科技大学，未见本库14家企业；HTML未保留完整逐人单位映射，未由其他论文补配。DeepSeek在所读披露中用于辅助写作或作为基线，不能据此推出企业研究参与。已核的具体学术贡献本身不等于企业项目职责。正式会议PDF及其余正文/附录未逐段通读，当前未见范围内关系证据。"
+      },
+      {
+        "title": "HawkBench: Investigating Resilience of RAG Methods on Stratified Information-Seeking Tasks",
+        "url": "https://arxiv.org/abs/2502.13465",
+        "year": 2025,
+        "outcome": "no-evidence",
+        "note": "首公开2025-02-19，v2于2025-09-24更新；NeurIPS2025 Spotlight Poster页面同题、6名作者与摘要对应，按同一工作计1项。已核v2完整逐人单位、脚注、完整致谢（NSFC62502049）及正文评测/标注披露：Hongjin Qian署北京大学及BAAI，Zheng Liu署BAAI并为通讯作者，Chao Gao署香港科技大学，Yankai Wang与Defu Lian署中科大，Zhicheng Dou署人大高瓴。作者单位未见本库14家企业。GPT-4与DeepSeek-V3用于辅助数据标注，不能据模型使用推出合作关系；文中3名博士标注员未具名，不能据此建立具名学生、导师或企业角色证据。全部实验与正式PDF未逐段通读，当前未见范围内关系证据。"
       }
     ],
-    "note": "新增3篇逐篇梳理。OmniGen2已对照CVF正式版与预印本，现有披露未见范围内企业作者。P-Law及递归自改进推荐论文各有华为共同作者，仍待补同项学生研究职责和导师关系的证据。全书目继续梳理。"
+    "note": "已核ReasonEmbed、Retro*和HawkBench的公开稿及作者披露，未见范围内企业署名。P-Law项目页补充了第一作者与通讯作者信息，仍待核具名学生的导师关系及同项企业研究职责。全书目继续梳理。"
   }
 };
