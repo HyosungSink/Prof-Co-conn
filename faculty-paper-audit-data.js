@@ -72242,7 +72242,9 @@ const facultyPaperAudits = {
       "https://ieeexplore.ieee.org/document/10012505/authors",
       "https://ieeexplore.ieee.org/document/10226420/",
       "https://ieeexplore.ieee.org/document/10226420/authors",
-      "http://geometrylearning.com/STAR-TM/"
+      "http://geometrylearning.com/STAR-TM/",
+      "https://arxiv.org/abs/2302.09486",
+      "https://arxiv.org/html/2302.09486v1"
     ],
     "papers": [
       {
@@ -72615,6 +72617,13 @@ const facultyPaperAudits = {
         "year": 2023,
         "outcome": "no-evidence",
         "note": "IEEE正式首发2023-08-22，TPAMI45(12):15680–15693，DOI10.1109/TPAMI.2023.3305630。已核正式摘要/引言、全部作者单位/简介及公开资助，并对照作者项目页的技术流程；将部件检索装配为结构化网格，以VQ-VAE空间Transformer补纹理并优化跨部件一致性。Tong Wu、Ling-Xiao Zhang及高林署计算所/国科大，Yu-Kun Lai为Cardiff，Hao Zhang为SFU；Tong Wu简介为在读博士，Ling-Xiao Zhang为2020年硕士毕业的助理工程师。资助为国家/北京基金、Royal Society Newton Advanced Fellowship与中科院青年促进会，未见范围内企业具名角色。项目页有残留2021年模板及另一作品TM-NET的arXiv链接，不能作为本作早期公开日期证据；正文与完整致谢仍需补读。"
+      },
+      {
+        "title": "LC-NeRF: Local Controllable Face Generation in Neural Randiance Field",
+        "url": "https://arxiv.org/abs/2302.09486",
+        "year": 2023,
+        "outcome": "no-evidence",
+        "note": "arXiv2302.09486首公开2023-02-19，记录仅v1，原题保留Randiance拼写。已核首稿全部正文、参考文献及附录A/B；Wenyang Zhou、Shimin Hu署清华，Lu Yuan署Stanford，Shuyu Chen与高林署计算所/国科大。方法以局部几何/纹理生成器和空间感知融合控制人脸，实验采用CelebAMask-HQ、II2S与Jittor。已读首稿未呈独立致谢、CRediT贡献或企业实习脚注，企业仅见引用/硬件信息，没有范围内企业具名科研人员或学生同项企业职责证据。IEEE10185093作者页与Computer Society正式入口未能取得可读内容，正式版单位、脚注、致谢及贡献尚未核读；本结论仅限已读原稿，不能据此声称正式版不存在企业参与。"
       }
     ]
   },
@@ -73164,7 +73173,20 @@ const facultyPaperAudits = {
       "https://arxiv.org/html/2505.19641v4",
       "https://arxiv.org/html/2602.05885v2",
       "https://arxiv.org/html/2602.07962v1",
-      "https://arxiv.org/html/2508.21188v2"
+      "https://arxiv.org/html/2508.21188v2",
+      "https://arxiv.org/abs/2407.13690",
+      "https://arxiv.org/abs/2407.13690v1",
+      "https://arxiv.org/html/2407.13690v2",
+      "https://arxiv.org/abs/2404.09937",
+      "https://arxiv.org/html/2404.09937v2",
+      "https://hyz17.github.io/",
+      "https://jinghan23.github.io/",
+      "https://arxiv.org/pdf/2407.13690",
+      "https://arxiv.org/pdf/2404.09937",
+      "https://arxiv.org/abs/2305.08322",
+      "https://arxiv.org/html/2305.08322v3",
+      "https://arxiv.org/abs/2310.00741",
+      "https://arxiv.org/html/2310.00741v2"
     ],
     "papers": [
       {
@@ -73236,9 +73258,37 @@ const facultyPaperAudits = {
         "year": 2025,
         "outcome": "no-evidence",
         "note": "首发2025-08-28，已核2025-09-02 v2正文、附录及脚注。完整作者署浙大、NUS及港科大，未见范围企业作者。脚注说明研究在访问HKUST期间完成，该高校访问说明不能作为企业参与依据。"
+      },
+      {
+        "title": "DART-Math: Difficulty-Aware Rejection Tuning for Mathematical Problem-Solving",
+        "url": "https://arxiv.org/abs/2407.13690",
+        "year": 2024,
+        "outcome": "no-evidence",
+        "note": "首稿页面列2024年，v2于2024-12-23更新。已核v2摘要、主体前半、全部notes、完整致谢及Checklist末段，并核PDF首页：Yuxuan Tong署清华大学，Xiwen Zhang、Rui Wang、Ruidong Wu署Helixon Research，Junxian He署香港科技大学。Helixon不在本库14家企业范围。作者脚注说明工作在访问HKUST期间完成，不能据高校访问推出企业科研参与；致谢仅感谢个人并列清华Student Academic Research基金。DeepSeekMath、GPT等在文中作为使用的模型出现，不能由模型使用推定相应企业关系。当前未见范围内企业同项研究参与的证据；26页全文未逐段通读。"
+      },
+      {
+        "title": "Compression Represents Intelligence Linearly",
+        "url": "https://arxiv.org/abs/2404.09937",
+        "year": 2024,
+        "outcome": "lead",
+        "note": "首发2024-04-15，v2于2024-08-19更新。已核v2摘要与引言、全部notes、完整致谢及相关披露段，并核22页PDF的首页：共同第一作者Yuzhen Huang、Jinghan Zhang及Junxian He署香港科技大学，Zifei Shan署腾讯。所读脚注及披露未给出具名学生在腾讯完成本项研究的实习说明或具体项目职责；致谢仅感谢Graham Neubig、Yao Fu、Pengcheng Yin。两位学生的本人主页均具名列何俊贤为导师、博士自2024-02开始。Yuzhen Huang的腾讯WeChat实习为2023-11至2024-01，晚于其上海交大本科于2023-06结束、早于港科大博士入学，不能将该实习写成同期在读学生的企业研究证据。Jinghan Zhang在2023-11至2024-01列港科大RA，其东南大学本科亦于2023-06结束；高校RA不证明腾讯项目参与。当前只有腾讯共同署名线索，仍缺研究当时的在读身份及同项企业科研职责的直接连接，不升级确认；其余技术正文与全部附录未逐段通读。"
+      },
+      {
+        "title": "C-Eval: A Multi-Level Multi-Discipline Chinese Evaluation Suite for Foundation Models",
+        "url": "https://arxiv.org/abs/2305.08322",
+        "year": 2023,
+        "outcome": "no-evidence",
+        "note": "arXiv2305.08322于2023-05-15首公开，本次核对2023-11-06的v3。已核作者区、摘要/引言、全部注释、完整致谢及附录A的逐名作者贡献。13名作者的公开单位限上海交通大学、清华、Edinburgh与HKUST；HTML单位分组丢失部分对应，不强行将每个人映射至具体单位。何俊贤脚注明确工作完成时在上海交通大学，贡献声明列其为主要指导者并负责项目初始化和组织，另列具名作者的数据采集/标注、去重及写作职责。致谢列Yuzhuo获得国家重点研发计划与清华郭强研究院支持；范围内企业仅见被测模型或引用，没有企业研究人员的同项实际职责证据。未逐段核读全部实验，也未取得正式PDF；仅据已读部分保留no-evidence，未据学术单位署名宣称正式版本必然没有企业参与。"
+      },
+      {
+        "title": "FELM: Benchmarking Factuality Evaluation of Large Language Models",
+        "url": "https://arxiv.org/abs/2310.00741",
+        "year": 2023,
+        "outcome": "no-evidence",
+        "note": "arXiv2310.00741于2023-10-01首公开，本次核对2023-11-28的v2。已核作者区、摘要/引言、全部注释及相关公开披露；7名作者的公开作者区列CityU、NUS、HKUST、CMU和上海交通大学等学术单位；HTML个别作者字段与单位排列不完整，不据邮箱或相邻字段强行补齐逐人对应。脚注写明部分工作在访问HKUST期间完成，不能将学术访问当作企业实研身份。公开作者单位没有范围内企业，已读内容未见具名企业员工的同项职责；HTML未呈独立致谢或CRediT，不据此推定没有资助。尚未逐段核读所有实验及附录，也未核正式PDF；现阶段保持部分no-evidence审计，不据此宣称全文或后续版本已排除企业参与。"
       }
     ],
-    "note": "第二批4项，图表感知论文的具名企业科研与师生证据已由主库独立确认；已有SynLogic只核对，不重复计关系。其余论文按实际企业参与证据分别记录线索或无依据。个人发表页为代表作选择，完整独立书目尚未闭合，保持梳理中。"
+    "note": "本批新增逐篇审计2项：DART-Math的Helixon署名不在14家企业范围，记无范围内证据；Compression保留腾讯合著线索，并明确本科毕业、博士入学与腾讯实习之间的时间缺口，未新增确认关系。个人选刊与独立完整书目尚未闭合，保持梳理中。"
   },
   "QW0ad4sAAAAJ": {
     "from": "2023-01-01",
@@ -73264,7 +73314,7 @@ const facultyPaperAudits = {
         "url": "https://arxiv.org/abs/2409.00920",
         "year": 2024,
         "outcome": "lead",
-        "note": "首发2024-09-02，v2于2025-07-25；ICLR2025入口由本人主页直接列出。已核v1/v2公开HTML作者单位、摘要及v1致谢：Xu Huang、Defu Lian、Enhong Chen署中科大；Xingshan Zeng等署华为诺亚方舟，Weiwen Liu在v1署华为、v2改为上海交大，不能把新单位覆盖同期旧署名。黄旭本人明确2021.09—2026.06中科大博士、连德富导师；2023.11—2025.03在华为推荐与搜索组实习，导师Weiwen Liu、组长Ruiming Tang，并将ToolACE列为本人共同第一作者项目。尚未读到该论文具体实习完成/项目职责脚注，不仅由共同署名及重叠任职确认关系；暂线索。未逐段通读全部中间正文。"
+        "note": "首发2024-09-02，v2于2025-07-25；ICLR2025入口由本人主页直接列出。已核v1/v2公开HTML作者单位、摘要及v1致谢：Xu Huang、Defu Lian、Enhong Chen署中科大；Xingshan Zeng等署华为诺亚方舟，Weiwen Liu在v1署华为、v2改为上海交大，不能把新单位覆盖同期旧署名。黄旭本人明确2021.09—2026.06中科大博士、连德富导师；2023.11—2025.03在华为推荐与搜索组实习，导师Weiwen Liu、组长Ruiming Tang，并将ToolACE列为本人共同第一作者项目。尚未读到该论文具体实习完成/项目职责脚注，不仅由共同署名及重叠任职确认关系；暂线索。未逐段通读全部中间正文。 补核黄旭本人完整主页：ToolACE在独立论文清单中署名并附方法概述，华为实习条目仅列组别、具名导师和一般研究方向，未将ToolACE明确列为该实习的项目职责。共同第一作者身份和同期实习可以支持继续追索，不能替代本项目企业研究参与直接说明。ICLR正式稿具体贡献段仍待核，保持线索。"
       },
       {
         "title": "Recommender AI Agent: Integrating Large Language Models for Interactive Recommendations",
@@ -73285,16 +73335,16 @@ const facultyPaperAudits = {
         "url": "https://arxiv.org/abs/2404.07456",
         "year": 2024,
         "outcome": "lead",
-        "note": "预印本首发2024-04-11。正式SCIENCE CHINA Information Sciences稿Accepted2025-08-13、Available Online2026-01-21，2025接受不作为首次出版日。已核预印本HTML完整作者单位、摘要/引言及公开脚注：Xu Huang、Xiaolong Chen、Xingmei Wang、Defu Lian、Enhong Chen为中科大；Weiwen Liu、Yasheng Wang、Ruiming Tang为华为诺亚方舟。黄旭本人明确连德富博士导师、2023.11—2025.03华为该组实习，并列WESE为本人项目；尚未读到具体本工作实习/职责声明，保持线索，不能只按重叠任职推断。正式期刊页摘要/作者公开元数据已核，期刊全文及全部预印本实验未通读。 2026-12-03经Chrome补核Springer正式页面：全部八位作者的中科大/华为单位对应和2026-01-21出版日一致；正文仅订阅预览，未取得贡献声明，因此不升级确认。"
+        "note": "预印本首发2024-04-11。正式SCIENCE CHINA Information Sciences稿Accepted2025-08-13、Available Online2026-01-21，2025接受不作为首次出版日。已核预印本HTML完整作者单位、摘要/引言及公开脚注：Xu Huang、Xiaolong Chen、Xingmei Wang、Defu Lian、Enhong Chen为中科大；Weiwen Liu、Yasheng Wang、Ruiming Tang为华为诺亚方舟。黄旭本人明确连德富博士导师、2023.11—2025.03华为该组实习，并列WESE为本人项目；尚未读到具体本工作实习/职责声明，保持线索，不能只按重叠任职推断。正式期刊页摘要/作者公开元数据已核，期刊全文及全部预印本实验未通读。 补核正式Springer页面（https://link.springer.com/article/10.1007/s11432-024-4554-x）：Published 2026-01-21，完整8名作者单位为中科大5人、华为3人；该页可读摘要及元数据，正文为订阅预览，未读到贡献声明。黄旭本人完整主页将WESE列于独立论文清单，而华为实习条目只写组别、导师和一般方向，没有指明WESE中的项目职责。故仍缺本稿具体企业研究参与直接说明，不升级确认。"
       },
       {
         "title": "Understanding the planning of LLM agents: A survey",
         "url": "https://arxiv.org/abs/2402.02716",
         "year": 2024,
         "outcome": "lead",
-        "note": "首发2024-02-05。已核预印本HTML完整逐人单位、摘要/引言及公开脚注：Xu Huang、Xiaolong Chen、Xingmei Wang、Hao Wang、Defu Lian、Enhong Chen为中科大；Weiwen Liu、Yasheng Wang、Ruiming Tang为华为诺亚方舟；连德富为通讯作者。黄旭本人明确连德富博士导师并列该综述和同期华为实习。未读到具体本项综述在华为实习完成的直接声明，故仅线索，不因公司共同署名和实习重叠自动确认。其余综述主体与全部参考文献未逐段通读。"
+        "note": "首发2024-02-05。已核预印本HTML完整逐人单位、摘要/引言及公开脚注：Xu Huang、Xiaolong Chen、Xingmei Wang、Hao Wang、Defu Lian、Enhong Chen为中科大；Weiwen Liu、Yasheng Wang、Ruiming Tang为华为诺亚方舟；连德富为通讯作者。黄旭本人明确连德富博士导师并列该综述和同期华为实习。未读到具体本项综述在华为实习完成的直接声明，故仅线索，不因公司共同署名和实习重叠自动确认。其余综述主体与全部参考文献未逐段通读。 补核黄旭本人完整主页：该综述只在独立论文清单列出，华为实习条目给出的具名导师、组别与一般研究方向没有明确连接到此综述的工作职责。不能将作者列表与重叠实习时间合成为确证，仍保持线索，正式稿贡献声明待核。"
       }
     ],
-    "note": "首批五篇论文已记录：三篇华为同篇署名保留线索，黄旭本人提供中科大在读博士、具名导师与华为实习身份，但各稿具体企业项目参与职责仍待直接补证；两篇仅微软亚洲研究院署名，不在本库14家企业范围，记无范围内关系证据。本批未新增确认关系。全书目尚未完成，保持partial。"
+    "note": "三篇华为线索续核本人完整主页；WESE另核正式出版页。导师、在读身份与企业实习身份已具名，当前尚未得到各稿具体企业项目参与职责直接声明，故保持线索，不新增确认关系。全书目未完。"
   }
 };
