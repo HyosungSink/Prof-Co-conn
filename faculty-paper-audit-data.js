@@ -73306,7 +73306,14 @@ const facultyPaperAudits = {
       "https://arxiv.org/html/2404.07456v1",
       "https://arxiv.org/html/2402.02716v1",
       "https://www.sciengine.com/SCIS/doi/10.1007/s11432-024-4554-x",
-      "https://link.springer.com/article/10.1007/s11432-024-4554-x"
+      "https://link.springer.com/article/10.1007/s11432-024-4554-x",
+      "https://openaccess.thecvf.com/content/CVPR2026/html/Wu_OmniGen2_Towards_Instruction-Aligned_Multimodal_Generation_CVPR_2026_paper.html",
+      "https://arxiv.org/abs/2506.18871",
+      "https://arxiv.org/html/2506.18871v4",
+      "https://arxiv.org/abs/2602.15659",
+      "https://arxiv.org/html/2602.15659v2",
+      "https://proceedings.neurips.cc/paper_files/paper/2025/hash/133e588e1429f9f1e25b215da145580e-Abstract-Conference.html",
+      "https://proceedings.neurips.cc/paper_files/paper/2025/file/133e588e1429f9f1e25b215da145580e-Paper-Conference.pdf"
     ],
     "papers": [
       {
@@ -73343,8 +73350,29 @@ const facultyPaperAudits = {
         "year": 2024,
         "outcome": "lead",
         "note": "首发2024-02-05。已核预印本HTML完整逐人单位、摘要/引言及公开脚注：Xu Huang、Xiaolong Chen、Xingmei Wang、Hao Wang、Defu Lian、Enhong Chen为中科大；Weiwen Liu、Yasheng Wang、Ruiming Tang为华为诺亚方舟；连德富为通讯作者。黄旭本人明确连德富博士导师并列该综述和同期华为实习。未读到具体本项综述在华为实习完成的直接声明，故仅线索，不因公司共同署名和实习重叠自动确认。其余综述主体与全部参考文献未逐段通读。 补核黄旭本人完整主页：该综述只在独立论文清单列出，华为实习条目给出的具名导师、组别与一般研究方向没有明确连接到此综述的工作职责。不能将作者列表与重叠实习时间合成为确证，仍保持线索，正式稿贡献声明待核。"
+      },
+      {
+        "title": "OmniGen2: Towards Instruction-Aligned Multimodal Generation",
+        "url": "https://arxiv.org/abs/2506.18871",
+        "year": 2025,
+        "outcome": "no-evidence",
+        "note": "首公开2025-06-23，v4于2026-04-21更新；CVPR2026正式页列24名作者及页码21964–21975，并回链同一预印本，不重复计论文。已核CVF作者表、摘要及v4作者区、摘要与引言、可读脚注（共同第一作者、核心贡献、通讯作者及Project Lead）。原文机构集合为北京智源人工智能研究院（BAAI）、中国科学技术大学、浙江大学和中科院自动化研究所，未见本库14家企业作者；HTML部分作者单位标记错位，未据此补配个别作者的单位。BAAI在本库企业范围之外，Qwen等仅在所读文本中作为使用或比较的模型出现，不能由模型使用推出企业科研关系。所读内容未见独立致谢或CRediT声明；CVF正式PDF与补充材料未逐页通读，当前未见可确认的范围内关系证据。"
+      },
+      {
+        "title": "Can Recommender Systems Teach Themselves? A Recursive Self-Improving Framework with Fidelity Control",
+        "url": "https://arxiv.org/abs/2602.15659",
+        "year": 2026,
+        "outcome": "lead",
+        "note": "首公开2026-02-17，v2于2026-05-09更新；原站列ICML2026录用，不以录用替代首公开日期。已核v2摘要、完整逐人作者单位、全部可读脚注及披露段：Luankang Zhang、Hao Wang、Mingjia Yin、Yonghao Huang、Jiaqi Li、Defu Lian、Enhong Chen署中国科学技术大学；Zhongzhou Liu、Wei Guo、Yong Liu、Huifeng Guo署华为。所读脚注仅给出公开数据地址，未见独立致谢或将具名学生对应到本项华为研究的实习/贡献声明。中科大机构署名不能单独证明学生在研究当时的在读身份或具名导师关系；仍需学生同期学籍、导师及本项企业项目职责的直接证据，保留华为合著线索，不升级确认。全部实验及附录未逐段通读。"
+      },
+      {
+        "title": "P-Law: Predicting Quantitative Scaling Law with Entropy Guidance in Large Recommendation Models",
+        "url": "https://proceedings.neurips.cc/paper_files/paper/2025/hash/133e588e1429f9f1e25b215da145580e-Abstract-Conference.html",
+        "year": 2025,
+        "outcome": "lead",
+        "note": "按NeurIPS2025正式题录记2025年，精确首次公开日期尚待核。已核正式HTML摘要、作者表及30页PDF第1页的逐人单位上标：Tingjia Shen、Hao Wang、Defu Lian、Enhong Chen署中国科学技术大学；Chuhan Wu、Chin Jin Yao、Wei Guo、Yong Liu、Huifeng Guo、Ruiming Tang署Shenzhen Huawei Technologies。HTML作者表将同一作者姓名顺序列为Jin Yao Chin，PDF列Chin Jin Yao，仅保留此原文差异，不拆成两人。现有中科大与华为共同署名支持继续追查，但未取得具名学生在研究当时的学籍、导师关系及本项华为项目职责说明；保留合著线索，不升级确认。首页下沿脚注、完整致谢与其余正文/附录尚未读，不将未读内容表述为没有贡献声明。与arXiv2602.15659的另一篇递归推荐论文题名不同，不按主题或编号误并。"
       }
     ],
-    "note": "三篇华为线索续核本人完整主页；WESE另核正式出版页。导师、在读身份与企业实习身份已具名，当前尚未得到各稿具体企业项目参与职责直接声明，故保持线索，不新增确认关系。全书目未完。"
+    "note": "新增3篇逐篇梳理。OmniGen2已对照CVF正式版与预印本，现有披露未见范围内企业作者。P-Law及递归自改进推荐论文各有华为共同作者，仍待补同项学生研究职责和导师关系的证据。全书目继续梳理。"
   }
 };
