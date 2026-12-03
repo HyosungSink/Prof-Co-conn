@@ -73545,5 +73545,111 @@ const facultyPaperAudits = {
       }
     ],
     "note": "已按北航官方任职与本人书目继续核对六篇；Video-MME-Logical 记录为美团待核线索。Masked Frequency Modeling for Self-Supervised Visual Pre-Training 首版于2022-06-15公开，2023-04-25为第二版，早于统计期，未计入调查期梳理。其余公开书目待核。"
+  },
+  "Uw8zvfIAAAAJ": {
+    "from": "2023-01-01",
+    "through": "2026-11-12",
+    "exhausted": false,
+    "sources": [
+      "https://openaccess.thecvf.com/content/CVPR2026/html/Duan_CHAL_Causal-guided_Hierarchical_Anomaly-aware_Learning_for_Moving_Infrared_Small_Target_CVPR_2026_paper.html",
+      "https://openaccess.thecvf.com/content/CVPR2026/papers/Duan_CHAL_Causal-guided_Hierarchical_Anomaly-aware_Learning_for_Moving_Infrared_Small_Target_CVPR_2026_paper.pdf",
+      "https://faculty.uestc.edu.cn/jiluping/zh_CN/lwcg/165302/list/index.htm",
+      "https://faculty.uestc.edu.cn/yemao/zh_CN/index.htm"
+    ],
+    "papers": [
+      {
+        "title": "CHAL: Causal-guided Hierarchical Anomaly-aware Learning for Moving Infrared Small Target Detection",
+        "url": "https://openaccess.thecvf.com/content/CVPR2026/html/Duan_CHAL_Causal-guided_Hierarchical_Anomaly-aware_Learning_for_Moving_Infrared_Small_Target_CVPR_2026_paper.html",
+        "year": 2026,
+        "outcome": "no-evidence",
+        "note": "CVPR 2026正式题录与公开PDF首页一致。已核六位作者Weiwei Duan、Luping Ji、Shipeng Lei、Sicheng Zhu、Jianghong Huang、Mao Ye共同署电子科技大学计算机科学与工程学院。纪禄平官方书目列该论文为通讯作者作品。所读首页未标注范围内企业，PDF其余页及致谢尚待复查，首次公开日期按已核正式论文集记2026年。"
+      }
+    ]
+  },
+  "UUbEzBYAAAAJ": {
+    "from": "2023-01-01",
+    "through": "2026-11-12",
+    "exhausted": false,
+    "sources": [
+      "https://openaccess.thecvf.com/content/CVPR2026/html/Duan_CHAL_Causal-guided_Hierarchical_Anomaly-aware_Learning_for_Moving_Infrared_Small_Target_CVPR_2026_paper.html",
+      "https://openaccess.thecvf.com/content/CVPR2026/papers/Duan_CHAL_Causal-guided_Hierarchical_Anomaly-aware_Learning_for_Moving_Infrared_Small_Target_CVPR_2026_paper.pdf",
+      "https://faculty.uestc.edu.cn/jiluping/zh_CN/lwcg/165302/list/index.htm",
+      "https://faculty.uestc.edu.cn/yemao/zh_CN/index.htm"
+    ],
+    "papers": [
+      {
+        "title": "CHAL: Causal-guided Hierarchical Anomaly-aware Learning for Moving Infrared Small Target Detection",
+        "url": "https://openaccess.thecvf.com/content/CVPR2026/html/Duan_CHAL_Causal-guided_Hierarchical_Anomaly-aware_Learning_for_Moving_Infrared_Small_Target_CVPR_2026_paper.html",
+        "year": 2026,
+        "outcome": "no-evidence",
+        "note": "CVPR 2026正式题录与公开PDF首页一致。已核六位作者Weiwei Duan、Luping Ji、Shipeng Lei、Sicheng Zhu、Jianghong Huang、Mao Ye共同署电子科技大学计算机科学与工程学院。纪禄平官方书目列该论文为通讯作者作品。所读首页未标注范围内企业，PDF其余页及致谢尚待复查，首次公开日期按已核正式论文集记2026年。"
+      }
+    ]
+  },
+  "6MRGS-4AAAAJ": {
+    "from": "2023-01-01",
+    "through": "2026-11-12",
+    "exhausted": false,
+    "sources": [
+      "https://proceedings.mlr.press/v267/luo25d.html",
+      "https://arxiv.org/abs/2501.18922",
+      "https://arxiv.org/html/2501.18922v1",
+      "https://arxiv.org/html/2501.18922v4",
+      "https://github.com/LHRLAB/KBQA-o1",
+      "https://teacher.bupt.edu.cn/songmeina/zh_CN/index.htm"
+    ],
+    "papers": [
+      {
+        "title": "KBQA-o1: Agentic Knowledge Base Question Answering with Monte Carlo Tree Search",
+        "url": "https://proceedings.mlr.press/v267/luo25d.html",
+        "year": 2025,
+        "outcome": "no-evidence",
+        "note": "首版于2025-01-31公开，第四版于2025-05-30更新。ICML正式题录与预印本同题且作者一致。核对首版与第四版署名区及第四版致谢。原文列北邮、南洋理工、北京计算机技术及应用研究所和新加坡国立大学；宋美娜与鄂海红署北邮，吴小宝署南洋理工。致谢列国家自然科学基金、北邮优秀博士生基金及教育部工程研究中心。通义千问在已读正文中是候选模型。已读披露中未发现范围内企业参与研究。"
+      }
+    ]
+  },
+  "J4akh64AAAAJ": {
+    "from": "2023-01-01",
+    "through": "2026-11-12",
+    "exhausted": false,
+    "sources": [
+      "https://proceedings.mlr.press/v267/luo25d.html",
+      "https://arxiv.org/abs/2501.18922",
+      "https://arxiv.org/html/2501.18922v1",
+      "https://arxiv.org/html/2501.18922v4",
+      "https://github.com/LHRLAB/KBQA-o1",
+      "https://teacher.bupt.edu.cn/ehaihong/zh_CN/index.htm"
+    ],
+    "papers": [
+      {
+        "title": "KBQA-o1: Agentic Knowledge Base Question Answering with Monte Carlo Tree Search",
+        "url": "https://proceedings.mlr.press/v267/luo25d.html",
+        "year": 2025,
+        "outcome": "no-evidence",
+        "note": "首版于2025-01-31公开，第四版于2025-05-30更新。ICML正式题录与预印本同题且作者一致。核对首版与第四版署名区及第四版致谢。原文列北邮、南洋理工、北京计算机技术及应用研究所和新加坡国立大学；宋美娜与鄂海红署北邮，吴小宝署南洋理工。致谢列国家自然科学基金、北邮优秀博士生基金及教育部工程研究中心。通义千问在已读正文中是候选模型。已读披露中未发现范围内企业参与研究。"
+      }
+    ]
+  },
+  "Y1oag4sAAAAJ": {
+    "from": "2023-01-01",
+    "through": "2026-11-12",
+    "exhausted": false,
+    "sources": [
+      "https://proceedings.mlr.press/v267/luo25d.html",
+      "https://arxiv.org/abs/2501.18922",
+      "https://arxiv.org/html/2501.18922v1",
+      "https://arxiv.org/html/2501.18922v4",
+      "https://github.com/LHRLAB/KBQA-o1",
+      "https://www.cs.sjtu.edu.cn/jiaoshiml/wuxiaobao.html"
+    ],
+    "papers": [
+      {
+        "title": "KBQA-o1: Agentic Knowledge Base Question Answering with Monte Carlo Tree Search",
+        "url": "https://proceedings.mlr.press/v267/luo25d.html",
+        "year": 2025,
+        "outcome": "no-evidence",
+        "note": "首版于2025-01-31公开，第四版于2025-05-30更新。ICML正式题录与预印本同题且作者一致。核对首版与第四版署名区及第四版致谢。原文列北邮、南洋理工、北京计算机技术及应用研究所和新加坡国立大学；宋美娜与鄂海红署北邮，吴小宝署南洋理工。致谢列国家自然科学基金、北邮优秀博士生基金及教育部工程研究中心。通义千问在已读正文中是候选模型。已读披露中未发现范围内企业参与研究。 现任上交助理教授吴小宝的官方履历列2025年南洋理工博士后任职，与本稿署名时期一致。"
+      }
+    ]
   }
 };
