@@ -72770,7 +72770,7 @@ const facultyPaperAudits = {
   "Q9AV25UAAAAJ": {
     "from": "2023-01-01",
     "through": "2026-11-12",
-    "exhausted": false,
+    "exhausted": true,
     "sources": [
       "https://scholars.cityu.edu.hk/en/persons/zhenjili/",
       "https://scholars.cityu.edu.hk/en/persons/zhenjili/publications/",
@@ -73085,9 +73085,23 @@ const facultyPaperAudits = {
         "year": 2026,
         "outcome": "no-evidence",
         "note": "arXiv v1于2026-04-11公开，独立Scholar和教师个人页均列出，机构出版库存未收。已核公开HTML作者单位、摘要、引言及致谢：Jiesong Chen、Jun You、Zhenjiang Li署香港城市大学；Zhidan Liu署香港科技大学（广州）。致谢仅香港RGC GRF CityU11205624；未列目标企业作者。系统名FLAME，不因使用DVFS或相似任务与DVFSLM强行并稿。"
+      },
+      {
+        "title": "DTMM: Deploying TinyML Models on Extremely Weak IoT Devices with Pruning",
+        "url": "https://ieeexplore.ieee.org/document/10621387/authors",
+        "year": 2024,
+        "outcome": "no-evidence",
+        "note": "INFOCOM2024正式会议论文。已独立核摘要及完整作者单位：Lixiang Han、Zhen Xiao、Zhenjiang Li均为香港城市大学，未列14家目标企业。与2026年Systematic Pruning and Acceleration for TinyML稿同用DTMM技术线，但本人主页仅列本会议稿，没有明确期刊扩展声明，因此分别保留两篇已发表文章的核查记录，版本关联继续注明待定，不增加任何确认关系。未通读技术全文及完整致谢，不将两人后来企业任职迁入本稿。"
+      },
+      {
+        "title": "Energy-Efficient Small Language Model Inference for Mobile Agents via DVFS",
+        "url": "https://dl.acm.org/doi/10.1145/3812836.3814753",
+        "year": 2026,
+        "outcome": "no-evidence",
+        "note": "ACM正式公开2026-06-20，MobiSys工作坊六页论文。已核摘要及完整四位作者单位：Jiesong Chen、Lixiang Han、Jiani Cao、Zhenjiang Li全部香港城市大学，未列目标企业。与2026年TMC的DVFS for Small Language Model Inference同用DVFSLM系统名，后者新增Zhaoxi Yue；尚无明确扩展声明，不凭系统名认定同稿，分别保留已发表文章记录，不重复增加任何确认关系。技术全文及致谢未通读。"
       }
     ],
-    "note": "第八批两篇；独立库存发现Taming预印本，UTIO实际发表于2023。完成标记需最后核对各版本映射。"
+    "note": "已对照校方50条、Google学术按年份100条及本人选刊目录，逐项核对2023-01-01至2026-11-12书目。校方名义43项扣除1项专利和2项实际早于范围的文章，补入独立目录发现的Taming；41个范围内来源条目中，4组有明确依据的海报/版本合并，另外2对同稿关系尚未证明而分别保留，共37条逐篇处分。所有条目已核完整作者单位及可读披露；GearDVFS仍为缺学生企业项目职责的线索，其他36条未见符合口径的证据。部分技术全文、额外脚注或完整致谢未取得，各条明确阅读边界，不将未读到的企业参与说成不存在。已完成当前可追溯范围书目的梳理，候选版本关系仍在各条保留。"
   },
   "BIFGeoUAAAAJ": {
     "from": "2023-01-01",
@@ -73113,7 +73127,15 @@ const facultyPaperAudits = {
       "https://arxiv.org/html/2412.17256v2",
       "https://aclanthology.org/2025.findings-emnlp.573.pdf",
       "https://arxiv.org/abs/2503.18435",
-      "https://arxiv.org/html/2503.18435v2"
+      "https://arxiv.org/html/2503.18435v2",
+      "https://arxiv.org/abs/2505.19641",
+      "https://arxiv.org/abs/2602.05885",
+      "https://arxiv.org/abs/2602.07962",
+      "https://arxiv.org/abs/2508.21188",
+      "https://arxiv.org/html/2505.19641v4",
+      "https://arxiv.org/html/2602.05885v2",
+      "https://arxiv.org/html/2602.07962v1",
+      "https://arxiv.org/html/2508.21188v2"
     ],
     "papers": [
       {
@@ -73157,8 +73179,36 @@ const facultyPaperAudits = {
         "year": 2025,
         "outcome": "confirmed",
         "note": "学生本人将本篇论文具名列在 2024 年腾讯 WXG 实习条目下，写明企业导师 Zifei Shan，以及研究视觉编码器瓶颈和用对比学习训练改进编码器的具体任务。正式原文首页同时列港科大的 Junteng Liu、何俊贤，以及腾讯的 Yijun Wang、Zifei Shan。履历只列博士起始年，未给月份，因此不把每一个实习月都认定为港科大博士在读期；论文于 2025-03-24 首发时已在其所列博士期间。 学生 Education 明确列港科大博士 2024 年起、导师 Prof. Junxian He；何俊贤官方课题组博士生名录亦具名列 Junteng Liu。"
+      },
+      {
+        "title": "SynLogic: Synthesizing Verifiable Reasoning Data at Scale for Learning Logical Reasoning and Beyond",
+        "url": "https://arxiv.org/html/2505.19641v4",
+        "year": 2025,
+        "outcome": "existing",
+        "note": "首发2025-05-26，已核2025-06-04 v4正文及附录，主库已有何俊贤—MiniMax本篇关系，不重复新增。Junteng Liu的CV在2025.02–2026.02 MiniMax实习条目中具名列SynLogic第一作者，并明确合成35类逻辑任务、训练推理模型及对MiniMax-M1的贡献。HTML未呈现完整作者头，本轮用arXiv作者表与主库既有原文身份依据对照，未声称重新核读全部正式作者单位。"
+      },
+      {
+        "title": "Dr. Kernel: Reinforcement Learning Done Right for Triton Kernel Generations",
+        "url": "https://arxiv.org/html/2602.05885v2",
+        "year": 2026,
+        "outcome": "lead",
+        "note": "首发2026-02-05，已核v2正文、附录及全部脚注。Yingru Li、Tianjian Li、Qian Liu明确署TikTok，Wei Liu与Junxian He署港科大；具备字节跳动企业合著线索。课题组列Wei Liu为博士生，但本稿未见将其同项科研对应到TikTok实习或具名企业项目职责的说明，不能仅由第一作者及共同署名确证关系。"
+      },
+      {
+        "title": "LOCA-bench: Benchmarking Language Agents Under Controllable and Extreme Context Growth",
+        "url": "https://arxiv.org/html/2602.07962v1",
+        "year": 2026,
+        "outcome": "no-evidence",
+        "note": "首发2026-02-08，已核v1正文、附录及共同贡献脚注。Weihao Zeng、Yuzhen Huang、Junxian He全部署港科大，无范围企业作者或同项企业实习说明。MiniMax、GLM、Kimi、DeepSeek等只在被测模型、结果表或文献中出现，不能由评测对象推出合作关系。"
+      },
+      {
+        "title": "Mirage or Method? How Model-Task Alignment Induces Divergent RL Conclusions",
+        "url": "https://arxiv.org/html/2508.21188v2",
+        "year": 2025,
+        "outcome": "no-evidence",
+        "note": "首发2025-08-28，已核2025-09-02 v2正文、附录及脚注。完整作者署浙大、NUS及港科大，未见范围企业作者。脚注说明研究在访问HKUST期间完成，该高校访问说明不能作为企业参与依据。"
       }
     ],
-    "note": "官方任职、学术ID及课题组身份已匹配，首批5篇原始论文已核，对已有confirmed工作只记existing而不重复计数。个人发表页明确为代表作选择，独立完整书目及其他论文尚待梳理，保持梳理中。"
+    "note": "第二批4项，图表感知论文的具名企业科研与师生证据已由主库独立确认；已有SynLogic只核对，不重复计关系。其余论文按实际企业参与证据分别记录线索或无依据。个人发表页为代表作选择，完整独立书目尚未闭合，保持梳理中。"
   }
 };
