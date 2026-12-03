@@ -15904,7 +15904,11 @@ const facultyPaperAudits = {
       "https://arxiv.org/abs/2609.35416v1",
       "https://arxiv.org/html/2609.35416v1",
       "https://arxiv.org/abs/2609.35439v1",
-      "https://arxiv.org/html/2609.35439v1"
+      "https://arxiv.org/html/2609.35439v1",
+      "https://arxiv.org/abs/2606.27828",
+      "https://arxiv.org/html/2606.27828v1",
+      "https://mrakas.github.io/video-mme-logical/",
+      "https://manyuan97.github.io/"
     ],
     "papers": [
       {
@@ -15933,6 +15937,13 @@ const facultyPaperAudits = {
         "year": 2026,
         "outcome": "no-evidence",
         "note": "arXiv首版2026-09-28公开，第二版2026-11-29更新。调查期内首版的完整署名区列刘偲（Si Liu）为北航作者。核对署名区、披露标题及企业与资助相关文本，八位作者仅署北航和北大。已读披露中未发现范围内企业署名或具名企业科研参与。"
+      },
+      {
+        "title": "Video-MME-Logical: A Controlled Diagnostic Benchmark for Video Temporal-Logical Reasoning",
+        "url": "https://arxiv.org/html/2606.27828v1",
+        "year": 2026,
+        "outcome": "lead",
+        "note": "首版2026-06-26。原文署名与作者项目首页对应。项目页列Hohin Kwan、Xianghao Kong、Anyi Rao为港科大，Ray Zhang为港中文，Hongyu Li、Jiahao Xie、Si Liu为北航Colab。Hongyu Li标为项目负责人，Jiahao Xie标为通讯作者；Manyuan Zhang列名且未标单位。其本人履历列同题论文及2025年至今在美团M17任研究员，字节跳动系2018年实习。仍须核实本项目中Manyuan Zhang所代表单位及美团的具体研究参与，以及具名学生研究期间的学籍、指导关系与参与对应企业研究的职责。项目榜单上的Seed、Qwen和Kimi为模型评测对象。"
       }
     ]
   },
@@ -46838,7 +46849,11 @@ const facultyPaperAudits = {
       "https://arxiv.org/abs/2308.14922",
       "https://doi.org/10.1609/aaai.v37i3.25495",
       "https://ojs.aaai.org/index.php/AAAI/article/download/25495/25267",
-      "https://arxiv.org/abs/2302.09018"
+      "https://arxiv.org/abs/2302.09018",
+      "https://arxiv.org/abs/2606.27828",
+      "https://arxiv.org/html/2606.27828v1",
+      "https://mrakas.github.io/video-mme-logical/",
+      "https://manyuan97.github.io/"
     ],
     "papers": [
       {
@@ -47043,6 +47058,13 @@ const facultyPaperAudits = {
         "outcome": "no-evidence",
         "note": "AAAI 正式首面为人民大学、港中文与上海人工智能实验室；与 ACM MM 同年另一篇骨架识别技术问题、作者组不同。",
         "year": 2023
+      },
+      {
+        "title": "Video-MME-Logical: A Controlled Diagnostic Benchmark for Video Temporal-Logical Reasoning",
+        "url": "https://arxiv.org/html/2606.27828v1",
+        "year": 2026,
+        "outcome": "lead",
+        "note": "首版2026-06-26。原文署名与作者项目首页对应。项目页列Hohin Kwan、Xianghao Kong、Anyi Rao为港科大，Ray Zhang为港中文，Hongyu Li、Jiahao Xie、Si Liu为北航Colab。Hongyu Li标为项目负责人，Jiahao Xie标为通讯作者；Manyuan Zhang列名且未标单位。其本人履历列同题论文及2025年至今在美团M17任研究员，字节跳动系2018年实习。仍须核实本项目中Manyuan Zhang所代表单位及美团的具体研究参与，以及具名学生研究期间的学籍、指导关系与参与对应企业研究的职责。项目榜单上的Seed、Qwen和Kimi为模型评测对象。"
       }
     ],
     "note": "已逐篇记录 29 项；相同预印本和正式版合并，明显扩展的不同出版物按各自署名核查。校方门户与作者书目仍有未复核条目，覆盖为部分。"
@@ -73440,7 +73462,22 @@ const facultyPaperAudits = {
       "https://arxiv.org/abs/2609.35416v1",
       "https://arxiv.org/html/2609.35416v1",
       "https://arxiv.org/abs/2609.35439v1",
-      "https://arxiv.org/html/2609.35439v1"
+      "https://arxiv.org/html/2609.35439v1",
+      "https://arxiv.org/abs/2606.27828",
+      "https://arxiv.org/html/2606.27828v1",
+      "https://mrakas.github.io/video-mme-logical/",
+      "https://manyuan97.github.io/",
+      "https://arxiv.org/abs/2303.12670",
+      "https://arxiv.org/html/2303.12670v3",
+      "https://arxiv.org/abs/2309.13042",
+      "https://arxiv.org/html/2309.13042v2",
+      "https://arxiv.org/abs/2606.07451",
+      "https://arxiv.org/html/2606.07451v2",
+      "https://arxiv.org/abs/2604.20705",
+      "https://arxiv.org/html/2604.20705v1",
+      "https://arxiv.org/abs/2604.20696",
+      "https://arxiv.org/html/2604.20696v1",
+      "https://arxiv.org/abs/2206.07706"
     ],
     "papers": [
       {
@@ -73463,8 +73500,50 @@ const facultyPaperAudits = {
         "year": 2026,
         "outcome": "no-evidence",
         "note": "arXiv首版2026-09-28公开，第二版2026-11-29更新。已核调查期内首版完整署名区、披露标题及企业和资助相关文本。八位作者仅署北京航空航天大学和北京大学，解佳豪署北航。已读披露中未发现范围内企业署名或具名企业科研参与。"
+      },
+      {
+        "title": "Correlational Image Modeling for Self-Supervised Visual Pre-Training",
+        "year": 2023,
+        "note": "首版2023-03-22，第三版2023-03-30。核对arXiv题录及第三版署名、资助披露。Wei Li、Jiahao Xie与Chen Change Loy署新加坡南洋理工大学S-Lab。致谢列新加坡研究经费及未具名企业现金和实物支持。已读材料没有企业名称或参与本项的具名企业作者，无法把资助归入本库14家企业。",
+        "url": "https://arxiv.org/html/2303.12670v3",
+        "outcome": "no-evidence"
+      },
+      {
+        "title": "MosaicFusion: Diffusion Models as Data Augmenters for Large Vocabulary Instance Segmentation",
+        "year": 2023,
+        "note": "首版2023-09-22，第二版2024-10-03，与作者书目所列IJCV论文同题同署名。六位作者均署新加坡南洋理工大学，其中五人列S-Lab。原文感谢新加坡研究经费及未具名企业支持，并在一项实验中使用DeepSeek-VL。该段披露中未具名支持企业，也未说明DeepSeek参与本项研究。",
+        "url": "https://arxiv.org/html/2309.13042v2",
+        "outcome": "no-evidence"
+      },
+      {
+        "title": "TEVI: Text-Conditioned Editing of Visual Representations via Sparse Autoencoders for Improved Vision-Language Alignment",
+        "year": 2026,
+        "note": "首版2026-06-05，第二版2026-09-02。核对题录、第二版署名和致谢。五名作者均列Max Planck Institute for Informatics，Alexander Koller另列Saarland University。致谢列德国研究基金会资助及Mayank Jobanputra提供讨论反馈。已读披露中未见范围内企业人员或企业研究参与。",
+        "url": "https://arxiv.org/html/2606.07451v2",
+        "outcome": "no-evidence"
+      },
+      {
+        "title": "SSL-R1: Self-Supervised Visual Reinforcement Post-Training for Multimodal Large Language Models",
+        "year": 2026,
+        "note": "首版2026-04-22。核对预印本题录、原文署名及企业和资助相关文本。Jiahao Xie、Bernt Schiele署Max Planck Institute for Informatics及VIA Research Center，Alessio Tonioni、Nathalie Rauschmayr、Federico Tombari署Google。Google在收录范围外，DeepSeek在已读处为文献引用。已读披露中未发现范围内关系证据。",
+        "url": "https://arxiv.org/html/2604.20705v1",
+        "outcome": "no-evidence"
+      },
+      {
+        "title": "R-CoV: Region-Aware Chain-of-Verification for Alleviating Object Hallucinations in LVLMs",
+        "year": 2026,
+        "note": "首版2026-04-22。核对题录、原文署名及企业和资助相关文本。机构为Max Planck Institute for Informatics、VIA Research Center与Google。论文题名、arXiv号及摘要与同日公开的SSL-R1不同，分别记录。已读披露中未发现范围内企业研究关系。",
+        "url": "https://arxiv.org/html/2604.20696v1",
+        "outcome": "no-evidence"
+      },
+      {
+        "title": "Video-MME-Logical: A Controlled Diagnostic Benchmark for Video Temporal-Logical Reasoning",
+        "url": "https://arxiv.org/html/2606.27828v1",
+        "year": 2026,
+        "outcome": "lead",
+        "note": "首版2026-06-26。原文署名与作者项目首页对应。项目页列Hohin Kwan、Xianghao Kong、Anyi Rao为港科大，Ray Zhang为港中文，Hongyu Li、Jiahao Xie、Si Liu为北航Colab。Hongyu Li标为项目负责人，Jiahao Xie标为通讯作者；Manyuan Zhang列名且未标单位。其本人履历列同题论文及2025年至今在美团M17任研究员，字节跳动系2018年实习。仍须核实本项目中Manyuan Zhang所代表单位及美团的具体研究参与，以及具名学生研究期间的学籍、指导关系与参与对应企业研究的职责。项目榜单上的Seed、Qwen和Kimi为模型评测对象。"
       }
     ],
-    "note": "已核对北航官方任职和本人书目，从三篇已公开的论文开始梳理，仍待核对期间完整书目及其余论文。"
+    "note": "已按北航官方任职与本人书目继续核对六篇；Video-MME-Logical 记录为美团待核线索。Masked Frequency Modeling for Self-Supervised Visual Pre-Training 首版于2022-06-15公开，2023-04-25为第二版，早于统计期，未计入调查期梳理。其余公开书目待核。"
   }
 };
