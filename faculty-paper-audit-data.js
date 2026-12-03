@@ -15900,7 +15900,11 @@ const facultyPaperAudits = {
       "https://ijcai-23.org/call-for-papers/",
       "https://iai.buaa.edu.cn/info/1021/1116.htm",
       "https://arxiv.org/html/2311.01091v1",
-      "https://openaccess.thecvf.com/content/CVPR2023W/NTIRE/papers/Vasluianu_NTIRE_2023_Image_Shadow_Removal_Challenge_Report_CVPRW_2023_paper.pdf"
+      "https://openaccess.thecvf.com/content/CVPR2023W/NTIRE/papers/Vasluianu_NTIRE_2023_Image_Shadow_Removal_Challenge_Report_CVPRW_2023_paper.pdf",
+      "https://arxiv.org/abs/2609.35416v1",
+      "https://arxiv.org/html/2609.35416v1",
+      "https://arxiv.org/abs/2609.35439v1",
+      "https://arxiv.org/html/2609.35439v1"
     ],
     "papers": [
       {
@@ -15915,6 +15919,20 @@ const facultyPaperAudits = {
         "outcome": "confirmed",
         "note": "丁子涵公开履历具名披露北航博士导师刘偲，以及 2021 年 9 月至 2023 年 6 月在美团做多模态理解与生成、由 Junshi Huang 指导的实习。IJCAI 2023 正式原文确认为同一多模态项目，丁子涵同时署北航与美团，刘偲署北航，Junshi Huang 署美团且为通讯作者；正式会议 2023 年 1 月收稿、4 月录用，均落在具名企业实习期间。同期 AAAI 作者信息独立给出该通讯作者的美团署名和企业邮箱。",
         "year": 2023
+      },
+      {
+        "title": "When Should the Count Change? Learning State Maintenance for Causal Video Counting",
+        "url": "https://arxiv.org/html/2609.35416v1",
+        "year": 2026,
+        "outcome": "no-evidence",
+        "note": "arXiv首版2026-09-28公开，第二版2026-11-29更新。调查期内首版的完整署名区列刘偲（Si Liu）为北航作者。核对署名、实验披露和企业名称出现位置，六位作者的署名单位为北航和北大。豆包和通义千问在所读实验段落中作为比较模型，未见范围内企业人员参与本项工作的披露。"
+      },
+      {
+        "title": "Revision, Not Restart: Revisable Visual Plans for Closed-Loop World-Action Models",
+        "url": "https://arxiv.org/html/2609.35439v1",
+        "year": 2026,
+        "outcome": "no-evidence",
+        "note": "arXiv首版2026-09-28公开，第二版2026-11-29更新。调查期内首版的完整署名区列刘偲（Si Liu）为北航作者。核对署名区、披露标题及企业与资助相关文本，八位作者仅署北航和北大。已读披露中未发现范围内企业署名或具名企业科研参与。"
       }
     ]
   },
