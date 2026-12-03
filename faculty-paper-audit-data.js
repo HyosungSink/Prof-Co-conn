@@ -72234,7 +72234,15 @@ const facultyPaperAudits = {
       "https://ieeexplore.ieee.org/document/10379515/",
       "https://ieeexplore.ieee.org/document/10379515/authors",
       "https://ieeexplore.ieee.org/document/11209075",
-      "https://ieeexplore.ieee.org/document/11209075/authors"
+      "https://ieeexplore.ieee.org/document/11209075/authors",
+      "https://geometrylearning.com/lin/",
+      "https://link.springer.com/article/10.1007/s41095-023-0373-1",
+      "https://scholars.cityu.edu.hk/en/publications/identity-aware-and-shape-aware-propagation-of-face-editing-in-vid/",
+      "https://ieeexplore.ieee.org/document/10012505/",
+      "https://ieeexplore.ieee.org/document/10012505/authors",
+      "https://ieeexplore.ieee.org/document/10226420/",
+      "https://ieeexplore.ieee.org/document/10226420/authors",
+      "http://geometrylearning.com/STAR-TM/"
     ],
     "papers": [
       {
@@ -72586,6 +72594,27 @@ const facultyPaperAudits = {
         "year": 2025,
         "outcome": "no-evidence",
         "note": "ICME2025（会议2025-06-30至07-04，IEEE收录2025-10-30），DOI10.1109/ICME59968.2025.11209075。已核正式摘要/引言预览、全部单位和资助披露；以网格驱动2D Gaussian、口部微调场与颜色变化模块生成可变纹理头部模型。作者为青岛大学、计算所、上交大、北师大和清华；公开资助列国家/山东自然科学基金及北京医院，未见范围内企业具名参与。全文与致谢需要登录，仍留原稿补读缺口。"
+      },
+      {
+        "title": "DeepFaceReshaping: Interactive deep face reshaping via landmark manipulation",
+        "url": "https://link.springer.com/article/10.1007/s41095-023-0373-1",
+        "year": 2023,
+        "outcome": "no-evidence",
+        "note": "教师官方书目列CVM2023早期作品，正式期刊页面标2024-10-07发表，CVM10:949–963，同作合并计一次。已核摘要、全部作者单位/简介及完整致谢；以landmark驱动局部脸部几何变形、Transformer细化并融合全局。Shu-Yu Chen、Yue-Ren Jiang、Xinyang Han及高林为计算所/国科大，Hongbo Fu为港城大，Zitao Liu为好未来TAL及暨南大学广东智慧教育研究院，Rong Li为之江实验室。Yue-Ren Jiang简介已获硕士，Xinyang Han为本科生；TAL不在现有14企业范围，未见范围内企业同项具名角色。完整致谢列之江实验室开放项目、国家/北京基金及北航VR实验室开放基金；期刊正文及CVM早期稿尚待通读。"
+      },
+      {
+        "title": "Identity-Aware and Shape-Aware Propagation of Face Editing in Videos",
+        "url": "https://ieeexplore.ieee.org/document/10012505/",
+        "year": 2023,
+        "outcome": "no-evidence",
+        "note": "IEEE与港城大正式记录均明确首发2023-01-09，TVCG2024卷期30(7):3444–3456，DOI10.1109/TVCG.2023.3235364。已核正式摘要/引言预览、所有作者单位和简介、资助披露；方法在StyleGAN2潜空间解耦身份、外观、形状、表情及动作，传播关键帧/参考图编辑。Yue-Ren Jiang、Shu-Yu Chen及高林为计算所/国科大，Hongbo Fu为港城大；Yue-Ren Jiang简介已获硕士、Shu-Yu Chen已获博士任assistant professor。资助列国家/北京基金、中国博士后基金、之江实验室开放项目、中科院青年促进会及港城大创意媒体学院，未见范围内企业具名参与。正文和完整致谢受登录限制。"
+      },
+      {
+        "title": "STAR-TM: STructure Aware Reconstruction of Textured Mesh From Single Image",
+        "url": "https://ieeexplore.ieee.org/document/10226420/",
+        "year": 2023,
+        "outcome": "no-evidence",
+        "note": "IEEE正式首发2023-08-22，TPAMI45(12):15680–15693，DOI10.1109/TPAMI.2023.3305630。已核正式摘要/引言、全部作者单位/简介及公开资助，并对照作者项目页的技术流程；将部件检索装配为结构化网格，以VQ-VAE空间Transformer补纹理并优化跨部件一致性。Tong Wu、Ling-Xiao Zhang及高林署计算所/国科大，Yu-Kun Lai为Cardiff，Hao Zhang为SFU；Tong Wu简介为在读博士，Ling-Xiao Zhang为2020年硕士毕业的助理工程师。资助为国家/北京基金、Royal Society Newton Advanced Fellowship与中科院青年促进会，未见范围内企业具名角色。项目页有残留2021年模板及另一作品TM-NET的arXiv链接，不能作为本作早期公开日期证据；正文与完整致谢仍需补读。"
       }
     ]
   },
@@ -73210,5 +73239,62 @@ const facultyPaperAudits = {
       }
     ],
     "note": "第二批4项，图表感知论文的具名企业科研与师生证据已由主库独立确认；已有SynLogic只核对，不重复计关系。其余论文按实际企业参与证据分别记录线索或无依据。个人发表页为代表作选择，完整独立书目尚未闭合，保持梳理中。"
+  },
+  "QW0ad4sAAAAJ": {
+    "from": "2023-01-01",
+    "through": "2026-11-12",
+    "exhausted": false,
+    "sources": [
+      "https://cs.ustc.edu.cn/2020/0828/c23235a460098/page.htm",
+      "https://faculty.ustc.edu.cn/liandefu",
+      "https://faculty.ustc.edu.cn/liandefu/zh_CN/zhym/988652/list/index.htm",
+      "http://www.xuhuang.space/",
+      "https://arxiv.org/html/2409.00920v1",
+      "https://arxiv.org/html/2409.00920v2",
+      "https://arxiv.org/html/2308.16505v3",
+      "https://arxiv.org/html/2310.13260v1",
+      "https://arxiv.org/html/2404.07456v1",
+      "https://arxiv.org/html/2402.02716v1",
+      "https://www.sciengine.com/SCIS/doi/10.1007/s11432-024-4554-x",
+      "https://link.springer.com/article/10.1007/s11432-024-4554-x"
+    ],
+    "papers": [
+      {
+        "title": "ToolACE: Winning the Points of LLM Function Calling",
+        "url": "https://arxiv.org/abs/2409.00920",
+        "year": 2024,
+        "outcome": "lead",
+        "note": "首发2024-09-02，v2于2025-07-25；ICLR2025入口由本人主页直接列出。已核v1/v2公开HTML作者单位、摘要及v1致谢：Xu Huang、Defu Lian、Enhong Chen署中科大；Xingshan Zeng等署华为诺亚方舟，Weiwen Liu在v1署华为、v2改为上海交大，不能把新单位覆盖同期旧署名。黄旭本人明确2021.09—2026.06中科大博士、连德富导师；2023.11—2025.03在华为推荐与搜索组实习，导师Weiwen Liu、组长Ruiming Tang，并将ToolACE列为本人共同第一作者项目。尚未读到该论文具体实习完成/项目职责脚注，不仅由共同署名及重叠任职确认关系；暂线索。未逐段通读全部中间正文。"
+      },
+      {
+        "title": "Recommender AI Agent: Integrating Large Language Models for Interactive Recommendations",
+        "url": "https://arxiv.org/abs/2308.16505",
+        "year": 2023,
+        "outcome": "no-evidence",
+        "note": "首发2023-08-31，v3于2024-01-30；黄旭本人主页列后续TOIS2025，保留同名版本链，不重复计关系。已核v3公开HTML作者单位、摘要及引言：中科大与微软亚洲研究院同篇，具名企业作者仅Jianxun Lian、Jing Yao、Xing Xie（MSRA）。微软不在本库14家企业范围，此稿现有证据不能揭示范围内校企关系。黄旭本人明确连德富博士导师，并列2022.10—2023.10的MSRA实习及InteRecAgent项目；这些范围外证据不据此新增关系。中间全部正文和正式期刊结尾未通读。"
+      },
+      {
+        "title": "A Data-Centric Multi-Objective Learning Framework for Responsible Recommendation Systems",
+        "url": "https://arxiv.org/abs/2310.13260",
+        "year": 2023,
+        "outcome": "no-evidence",
+        "note": "首发2023-10-20，后续WWW2024由黄旭本人主页列出。已核v1公开HTML完整作者单位、摘要/引言及公开脚注：Xu Huang、Defu Lian为中科大；Jianxun Lian、Xing Xie为微软亚洲研究院（MSRA）；Hao Wang在本稿署浙江大学。具名企业作者仅MSRA，微软不在本库14家企业范围，不能据此建立范围内校企关系。黄旭本人的具名导师、MSRA实习与MoRec/微软UniRec项目链接亦不能改变企业范围。稿中Received 5 June2009是与arXiv2023提交不一致的模板字段，不据此改日期；全文其余实验段未通读。"
+      },
+      {
+        "title": "WESE: Weak Exploration to Strong Exploitation for LLM Agents",
+        "url": "https://arxiv.org/abs/2404.07456",
+        "year": 2024,
+        "outcome": "lead",
+        "note": "预印本首发2024-04-11。正式SCIENCE CHINA Information Sciences稿Accepted2025-08-13、Available Online2026-01-21，2025接受不作为首次出版日。已核预印本HTML完整作者单位、摘要/引言及公开脚注：Xu Huang、Xiaolong Chen、Xingmei Wang、Defu Lian、Enhong Chen为中科大；Weiwen Liu、Yasheng Wang、Ruiming Tang为华为诺亚方舟。黄旭本人明确连德富博士导师、2023.11—2025.03华为该组实习，并列WESE为本人项目；尚未读到具体本工作实习/职责声明，保持线索，不能只按重叠任职推断。正式期刊页摘要/作者公开元数据已核，期刊全文及全部预印本实验未通读。 2026-12-03经Chrome补核Springer正式页面：全部八位作者的中科大/华为单位对应和2026-01-21出版日一致；正文仅订阅预览，未取得贡献声明，因此不升级确认。"
+      },
+      {
+        "title": "Understanding the planning of LLM agents: A survey",
+        "url": "https://arxiv.org/abs/2402.02716",
+        "year": 2024,
+        "outcome": "lead",
+        "note": "首发2024-02-05。已核预印本HTML完整逐人单位、摘要/引言及公开脚注：Xu Huang、Xiaolong Chen、Xingmei Wang、Hao Wang、Defu Lian、Enhong Chen为中科大；Weiwen Liu、Yasheng Wang、Ruiming Tang为华为诺亚方舟；连德富为通讯作者。黄旭本人明确连德富博士导师并列该综述和同期华为实习。未读到具体本项综述在华为实习完成的直接声明，故仅线索，不因公司共同署名和实习重叠自动确认。其余综述主体与全部参考文献未逐段通读。"
+      }
+    ],
+    "note": "首批五篇论文已记录：三篇华为同篇署名保留线索，黄旭本人提供中科大在读博士、具名导师与华为实习身份，但各稿具体企业项目参与职责仍待直接补证；两篇仅微软亚洲研究院署名，不在本库14家企业范围，记无范围内关系证据。本批未新增确认关系。全书目尚未完成，保持partial。"
   }
 };
