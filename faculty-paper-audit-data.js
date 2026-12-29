@@ -7286,7 +7286,7 @@ const facultyPaperAudits = {
         "url": "https://arxiv.org/abs/2511.14227",
         "year": 2025,
         "outcome": "no-evidence",
-        "note": "2026-05-31 首版将江佳伟列为武大计算机学院通讯作者，具名注明 Haowei Han 在小米实习期间完成本研究。四名小米作者同篇，致谢列武汉大学与金山联合实验室。两家公司均超出调查范围，首版未见范围内企业参与。"
+        "note": "论文原文显示小米相关团队；小米不是本次调查的 14 家企业之一。未发现范围内企业署名。"
       },
       {
         "title": "Rethinking Positional Encoding and Interaction Granularity for CTR Prediction",
@@ -7342,7 +7342,7 @@ const facultyPaperAudits = {
         "url": "https://arxiv.org/pdf/2606.01099",
         "year": 2026,
         "outcome": "no-evidence",
-        "note": "论文原文显示小米相关团队；小米不是本次调查的 14 家企业之一。未发现范围内企业署名。"
+        "note": "2026-05-31 首版将江佳伟列为武大计算机学院通讯作者，具名注明 Haowei Han 在小米实习期间完成本研究。四名小米作者同篇，致谢列武汉大学与金山联合实验室。两家公司均超出调查范围，首版未见范围内企业参与。"
       },
       {
         "title": "FuxiShuffle: An Adaptive and Resilient Shuffle Service for Distributed Data Processing on Alibaba Cloud",
