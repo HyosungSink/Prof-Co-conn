@@ -1,5 +1,29 @@
 // Indexed by verified Google Scholar ID so joint appointments share the same audit.
 const facultyPaperAudits = {
+  "m6QY7-wAAAAJ": {
+    "from": "2023-01-01",
+    "through": "2026-11-12",
+    "exhausted": false,
+    "sources": [
+      "https://gr.xjtu.edu.cn/cshen/zh_CN/index.htm",
+      "https://openreview.net/profile?id=~Chao_Shen2",
+      "https://arxiv.org/html/2505.14362v1",
+      "https://openreview.net/forum?id=xUyMXkI958",
+      "https://openreview.net/profile?id=~Ziwei_Zheng1",
+      "https://openreview.net/profile?id=~Chenxiao_Zhao2",
+      "https://www.yangle.cc/"
+    ],
+    "papers": [
+      {
+        "year": 2025,
+        "title": "DeepEyes: Incentivizing “Thinking with Images” via Reinforcement Learning",
+        "url": "https://arxiv.org/html/2505.14362v1",
+        "outcome": "lead",
+        "note": "2025-05-20 首发，后入选 ICLR 2026。沈超和杨乐同署西安交大，首版具名注明在读博士郑子维在小红书实习期间做这项研究，并列小红书研究员 Chenxiao Zhao 为主要代码贡献者。郑子维的公开认证档案列未署名的李帆为博士导师，列杨乐为合著者。仍缺沈超或杨乐同期具名指导证据。"
+      }
+    ],
+    "note": "从首版与作者履历已核的论文开始，完整书目待逐篇核对。"
+  },
   "565p6AkAAAAJ": {
     "from": "2023-01-01",
     "through": "2026-11-12",
@@ -20590,7 +20614,9 @@ const facultyPaperAudits = {
       "https://people.ucas.ac.cn/~qiangliu",
       "https://ucas.ac.cn/docs/2023-11/83b72dcc522b49a3a2e09f188b512b7e.pdf",
       "https://shuwucasia.github.io/publications/",
-      "https://arxiv.org/html/2509.11569v1"
+      "https://arxiv.org/html/2509.11569v1",
+      "https://arxiv.org/pdf/2611.04467v1",
+      "https://zhongkai-xue.com/"
     ],
     "papers": [
       {
@@ -20858,6 +20884,13 @@ const facultyPaperAudits = {
         "url": "https://arxiv.org/html/2510.10395v1",
         "outcome": "existing",
         "note": "此文快手合作已在关系索引登记，确证的具名实习学生是陈鑫龙，其具名博士导师为谭铁牛；共同作者王亮另指导同篇丁悦，但现有同篇企业实习脚注不标丁悦。这篇不再新增一条王亮指导关系。"
+      },
+      {
+        "year": 2026,
+        "title": "Is Forgetting Unified? Exploring Concept Unlearning in Unified Multimodal Models",
+        "url": "https://arxiv.org/pdf/2611.04467v1",
+        "outcome": "lead",
+        "note": "2026-11-03 首版 PDF 把字节实习完成本研究的匕首号标在薛中凯名下。其履历列 2025 年 11 月加入字节广告，2026 年 5 月本科毕业，9 月入读国科大博士并由王亮和 Shu Wu 指导。王亮、Shu Wu 与字节署名的 Mingcong Lei、Rumo Zhang 同篇。仍缺能把本项企业研究日期与国科大学籍及指导关系对齐的来源。"
       }
     ],
     "note": "继续依自动化所官方报道、两类博士生书目和正式论文逐一核验，区分同名作者及跨校指导；仍未穷尽教师整体书目。"
