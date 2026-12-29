@@ -1,5 +1,95 @@
 // Indexed by verified Google Scholar ID so joint appointments share the same audit.
 const facultyPaperAudits = {
+  "zDP7MBUAAAAJ": {
+    "from": "2023-01-01",
+    "through": "2026-11-12",
+    "exhausted": false,
+    "sources": [
+      "https://cma.hkust-gz.edu.cn/faculty-regular/anca-simona-horvath/",
+      "https://orcid.org/0000-0001-5371-5657",
+      "https://scholar.google.com/citations?user=zDP7MBUAAAAJ&hl=en&view_op=list_works&sortby=pubdate&pagesize=100"
+    ],
+    "papers": [
+      {
+        "year": 2026,
+        "title": "Toward Site-Aware MR Art Exhibitions: A SLAM-Based Deployment Pipeline for Spatial Coherence and Exhibition Experience",
+        "url": "https://arxiv.org/html/2607.17665v1",
+        "outcome": "no-evidence",
+        "note": "与 ACM MM 正式版 DOI 10.1145/3767308.3834949 归为同一论文。七位作者署港科大、港科广或奥尔堡大学，未见范围内企业作者。"
+      },
+      {
+        "year": 2026,
+        "title": "Words, Spaces and Generative AI: Layers of language in contemporary architecture",
+        "url": "https://arxiv.org/pdf/2608.24360",
+        "outcome": "no-evidence",
+        "note": "预印本首页列 Anca-Simona Horvath 一位作者，无具名企业共著者。"
+      },
+      {
+        "year": 2026,
+        "title": "Latent-surrealism: Revisiting surrealism and its aesthetics in relation to contemporary AI-Generated cultural production",
+        "url": "https://arxiv.org/abs/2608.24367",
+        "outcome": "no-evidence",
+        "note": "arXiv 首稿仅列 Anca-Simona Horvath 一位作者，无具名企业共著者。"
+      },
+      {
+        "year": 2026,
+        "title": "The Blooming Archive",
+        "url": "https://doi.org/10.1145/3803784.3809255",
+        "outcome": "no-evidence",
+        "note": "ACM 作者记录含港科广、港科大、奥尔堡大学、独立作者和 BGI Research。BGI Research 不在本项目企业名单内，未见范围内企业作者。"
+      },
+      {
+        "year": 2026,
+        "title": "Un-disciplinary: making and staying with the trouble in unstable times",
+        "url": "https://doi.org/10.7238/artnodes.v0i39.980000018781",
+        "outcome": "no-evidence",
+        "note": "期刊提交的出版记录列 Anca-Simona Horvath 独著。"
+      },
+      {
+        "year": 2026,
+        "title": "Urban to Rural Migration in Eastern Europe: Unpacking digital ruralities through TikTok video analysis",
+        "url": "https://arxiv.org/html/2605.00453v1",
+        "outcome": "no-evidence",
+        "note": "论文三位作者分别署港科广和 Stavanger University。TikTok 是论文分析的视频平台，作者栏无 TikTok 或字节跳动员工。"
+      },
+      {
+        "year": 2026,
+        "title": "PerforMagic: Coordinating Bodily Performance and Camera Movement in AI Video Creation",
+        "url": "https://doi.org/10.1145/3772363.3798782",
+        "outcome": "no-evidence",
+        "note": "CHI 扩展摘要正式出版记录中六位作者均署港科广，资助栏列国家自然科学基金，无具名企业作者。"
+      },
+      {
+        "year": 2025,
+        "title": "Bio-Crafting Architecture: Experiences of Growing Mycelium in Minimal Surface Molds",
+        "url": "https://doi.org/10.3390/su17156835",
+        "outcome": "no-evidence",
+        "note": "与 ORCID 所列 arXiv:2504.13855 预印本归并。正式论文三位作者署奥尔堡大学、港科广和克卢日-纳波卡技术大学，无范围内企业署名。"
+      },
+      {
+        "year": 2025,
+        "title": "How Students in Creative Educations Appropriate Technology: A phenomenological analysis",
+        "url": "https://doi.org/10.1145/3706598.3713667",
+        "outcome": "no-evidence",
+        "note": "CHI 正式出版记录中两位作者分属奥尔堡大学的艺术与科技研究实验室及计算机科学系，无企业作者。"
+      },
+      {
+        "year": 2023,
+        "title": "STEAM Matters for Sustainability: 10 Years of Art and Technology Student Research on Sustainability Through Problem-based Learning",
+        "url": "https://doi.org/10.54337/ojs.jpblhe.v11i2.7768",
+        "outcome": "no-evidence",
+        "note": "期刊发布的作者记录列四位作者均属奥尔堡大学。论文研究学生项目，未列范围内企业共著者。"
+      },
+      {
+        "year": 2023,
+        "title": "Speculative hybrids: Investigating the generation of conceptual architectural forms through the use of 3D generative adversarial networks",
+        "url": "https://doi.org/10.1177/14780771231168229",
+        "outcome": "no-evidence",
+        "note": "正式出版记录列奥尔堡大学和丹麦皇家艺术学院建筑信息技术中心作者，资助来自奥尔堡大学。未见范围内企业作者。"
+      }
+    ],
+    "note": "已核对 11 篇论文的公开作者、机构和版本信息。Scholar 与 ORCID 还列有书籍、书章、书评和编辑文章，部分 2024 年作品仍待核对作者单位及出版形态。"
+  },
   "0nquEkQAAAAJ": {
     "from": "2023-01-01",
     "through": "2026-11-12",
