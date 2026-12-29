@@ -33,7 +33,9 @@ const facultyPaperAudits = {
       "https://scholar.google.com/citations?user=vUvt8JYAAAAJ&hl=en",
       "https://arxiv.org/abs/2509.24239v1",
       "https://arxiv.org/html/2509.24239v4",
-      "https://siqi-bao.github.io/"
+      "https://siqi-bao.github.io/",
+      "https://openreview.net/forum?id=aa91WoBZeg",
+      "https://openreview.net/forum?id=wCRZbspSZi"
     ],
     "papers": [
       {
@@ -42,9 +44,107 @@ const facultyPaperAudits = {
         "url": "https://cs.nju.edu.cn/yuanyao/static/acl2026a.pdf",
         "outcome": "confirmed",
         "note": "2025-09-29 首版与 ACL 2026 正式稿合并。正式稿首页给 Jincheng Liu 加注，注明在百度实习期间完成本研究。南京大学姚远将其具名列入硕士名单，百度 NLP 在任高级研发工程师 Siqi Bao 与两人同篇。"
+      },
+      {
+        "year": 2026,
+        "title": "Fair Conformal Classification via Learning Representation-Based Groups",
+        "url": "https://arxiv.org/html/2605.12195v1",
+        "outcome": "no-evidence",
+        "note": "ICLR 题录与 arXiv 全文同题同署名。姚远等六位作者署南京大学，另两位分别署苏黎世联邦理工学院和伦敦大学伯贝克学院。已读作者与披露未见可确认的范围内企业关系。"
+      },
+      {
+        "year": 2025,
+        "title": "FormalML: A Benchmark for Evaluating Formal Subgoal Completion in Machine Learning Theory",
+        "url": "https://arxiv.org/html/2510.02335v1",
+        "outcome": "no-evidence",
+        "note": "2025 年 9 月首稿与 ICLR 2026 正式版归并。正式 PDF 首页列作者署南京大学、苏黎世联邦理工学院和伦敦大学伯贝克学院，姚远署南京大学。已读披露未见可确认的范围内企业关系。"
       }
     ],
-    "note": "已从本人主页列出的 ACL 论文和硕士指导记录开始，完整书目仍在梳理。"
+    "note": "已核对本人主页列出的 ACL、ICLR 论文和相关硕士指导记录，完整书目仍在梳理。"
+  },
+  "44WpWR4AAAAJ": {
+    "from": "2023-01-01",
+    "through": "2026-11-12",
+    "exhausted": false,
+    "sources": [
+      "https://cs.nju.edu.cn/58/12/c2639a153618/pagem.htm",
+      "https://openreview.net/forum?id=aa91WoBZeg",
+      "https://openreview.net/forum?id=wCRZbspSZi"
+    ],
+    "papers": [
+      {
+        "year": 2026,
+        "title": "Fair Conformal Classification via Learning Representation-Based Groups",
+        "url": "https://arxiv.org/html/2605.12195v1",
+        "outcome": "no-evidence",
+        "note": "ICLR 题录与 arXiv 原文同题同署名。马晓星署南京大学，其余作者署南京大学、苏黎世联邦理工学院及伦敦大学伯贝克学院。已读披露未见可确认的范围内企业关系。"
+      },
+      {
+        "year": 2025,
+        "title": "FormalML: A Benchmark for Evaluating Formal Subgoal Completion in Machine Learning Theory",
+        "url": "https://arxiv.org/html/2510.02335v1",
+        "outcome": "no-evidence",
+        "note": "首稿和 ICLR 2026 正式版归并。正式稿首页列马晓星为南京大学署名作者，作者单位见南京大学、苏黎世联邦理工学院和伦敦大学伯贝克学院。已读披露未见可确认的范围内企业关系。"
+      }
+    ],
+    "note": "已核对两项 ICLR 成果，完整书目仍在梳理。"
+  },
+  "Fw3wFocAAAAJ": {
+    "from": "2023-01-01",
+    "through": "2026-11-12",
+    "exhausted": false,
+    "sources": [
+      "https://cs.nju.edu.cn/58/11/c2639a153617/pagem.htm",
+      "https://openreview.net/forum?id=aa91WoBZeg"
+    ],
+    "papers": [
+      {
+        "year": 2026,
+        "title": "Fair Conformal Classification via Learning Representation-Based Groups",
+        "url": "https://arxiv.org/html/2605.12195v1",
+        "outcome": "no-evidence",
+        "note": "核对 ICLR 题录与同题预印本；徐锋署南京大学。作者单位见南京大学、苏黎世联邦理工学院和伦敦大学伯贝克学院，已读披露未见可确认的范围内企业关系。"
+      }
+    ],
+    "note": "已核对一项 ICLR 成果，完整书目仍在梳理。"
+  },
+  "5iQDMtUAAAAJ": {
+    "from": "2023-01-01",
+    "through": "2026-11-12",
+    "exhausted": false,
+    "sources": [
+      "https://cs.nju.edu.cn/liyf/",
+      "https://openreview.net/forum?id=wCRZbspSZi"
+    ],
+    "papers": [
+      {
+        "year": 2025,
+        "title": "FormalML: A Benchmark for Evaluating Formal Subgoal Completion in Machine Learning Theory",
+        "url": "https://arxiv.org/html/2510.02335v1",
+        "outcome": "no-evidence",
+        "note": "首稿与 ICLR 2026 正式稿归并；李宇峰署南京大学。正式稿首页只列南京大学、苏黎世联邦理工学院及伦敦大学伯贝克学院；已读披露未见可确认的范围内企业关系。"
+      }
+    ],
+    "note": "已核对一项 ICLR 成果，完整书目仍在梳理。"
+  },
+  "dpunvqgAAAAJ": {
+    "from": "2023-01-01",
+    "through": "2026-11-12",
+    "exhausted": false,
+    "sources": [
+      "http://is.nju.edu.cn/glz/main.htm",
+      "https://openreview.net/forum?id=wCRZbspSZi"
+    ],
+    "papers": [
+      {
+        "year": 2025,
+        "title": "FormalML: A Benchmark for Evaluating Formal Subgoal Completion in Machine Learning Theory",
+        "url": "https://arxiv.org/html/2510.02335v1",
+        "outcome": "no-evidence",
+        "note": "首稿与 ICLR 2026 正式稿归并；郭兰哲署南京大学。正式稿首页只列南京大学、苏黎世联邦理工学院及伦敦大学伯贝克学院；已读披露未见可确认的范围内企业关系。"
+      }
+    ],
+    "note": "已核对一项 ICLR 成果，完整书目仍在梳理。"
   },
   "Azu2w_MAAAAJ": {
     "from": "2023-01-01",
@@ -4164,6 +4264,8 @@ const facultyPaperAudits = {
       "https://openreview.net/profile?id=~Jie_Lou2",
       "https://arxiv.org/html/2511.02805v1",
       "https://aclanthology.org/2026.findings-acl.736/",
+      "https://openreview.net/forum?id=bUVKljerUo",
+      "https://github.com/VisionOPD/Vision-OPD",
       "https://chenjiawei30.github.io/",
       "https://jw.beijing.gov.cn/gjc/tzgg_15688/202606/t20260615_4700536.html",
       "https://lazyc81.github.io/",
@@ -4179,6 +4281,13 @@ const facultyPaperAudits = {
         "url": "https://aclanthology.org/2026.findings-acl.736/",
         "outcome": "confirmed",
         "note": "2025-11-04 首稿明确注明 Qianhao Yuan 和李梓超在小红书实习期间完成本研究。博士生 Qianhao Yuan 具名列韩先培为导师，与小红书研究员 Jie Lou 同篇。ACL 正式版改题并入同一作品。"
+      },
+      {
+        "year": 2026,
+        "title": "Vision-OPD: Learning to See Fine Details for Multimodal LLMs via On-Policy Self-Distillation",
+        "url": "https://arxiv.org/html/2605.18740v1",
+        "outcome": "lead",
+        "note": "2026-05-18 首稿同列国科大博士生 Qianhao Yuan、软件所署名的博士导师韩先培和小红书研究员 Jie Lou；已核作者档案及项目仓库。仍缺该学生在本项小红书研究中的具名任务或实习披露。"
       },
       {
         "title": "OmniSimulator: Aligning Small Language Models for Authentic Heterogeneous Behavior Modeling",
@@ -14750,6 +14859,7 @@ const facultyPaperAudits = {
       "https://openreview.net/profile?id=~Jie_Lou2",
       "https://arxiv.org/html/2511.02805v1",
       "https://aclanthology.org/2026.findings-acl.736/",
+      "https://openreview.net/forum?id=bUVKljerUo",
       "https://www.sciencedirect.com/science/article/pii/S2667325826000324",
       "https://proceedings.mlr.press/v267/li25cw.html",
       "https://wenxueru.github.io/",
@@ -14762,6 +14872,13 @@ const facultyPaperAudits = {
         "url": "https://aclanthology.org/2026.findings-acl.736/",
         "outcome": "confirmed",
         "note": "首稿具名列李梓超在小红书实习期间完成本研究。李梓超自述孙乐和韩先培为硕士共同导师，同篇另有小红书研究员 Jie Lou。预印本和改题后的 ACL 版归并。"
+      },
+      {
+        "year": 2026,
+        "title": "Vision-OPD: Learning to See Fine Details for Multimodal LLMs via On-Policy Self-Distillation",
+        "url": "https://arxiv.org/html/2605.18740v1",
+        "outcome": "lead",
+        "note": "首稿同列软件所署名的孙乐、国科大在读作者 Qianhao Yuan 与小红书研究员 Jie Lou。已核学生公开档案列韩先培为导师；仍缺与该篇对应的孙乐具名指导和学生参与小红书研究的来源。"
       },
       {
         "title": "The Devil Is in the Details: Tackling Unimodal Spurious Correlations for Generalizable Multimodal Reward Models",
