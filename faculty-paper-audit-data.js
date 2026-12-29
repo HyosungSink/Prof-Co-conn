@@ -73700,5 +73700,59 @@ const facultyPaperAudits = {
         "note": "首版于2025-01-31公开，第四版于2025-05-30更新。ICML正式题录与预印本同题且作者一致。核对首版与第四版署名区及第四版致谢。原文列北邮、南洋理工、北京计算机技术及应用研究所和新加坡国立大学；宋美娜与鄂海红署北邮，吴小宝署南洋理工。致谢列国家自然科学基金、北邮优秀博士生基金及教育部工程研究中心。通义千问在已读正文中是候选模型。已读披露中未发现范围内企业参与研究。 现任上交助理教授吴小宝的官方履历列2025年南洋理工博士后任职，与本稿署名时期一致。"
       }
     ]
+  },
+  "6zJlUNEAAAAJ": {
+    "from": "2023-01-01",
+    "through": "2026-11-12",
+    "exhausted": false,
+    "sources": [
+      "https://teacher.bupt.edu.cn/fangquan/zh_CN/index.htm",
+      "https://quanfang.github.io/",
+      "https://arxiv.org/abs/2609.38847v1",
+      "https://arxiv.org/html/2609.38847v1",
+      "https://estrellajer.github.io/",
+      "https://jweihe.github.io/",
+      "https://arxiv.org/abs/2610.39470",
+      "https://arxiv.org/html/2610.39470v1",
+      "https://github.com/jidaivita",
+      "https://programs.sigchi.org/recsys/2026/people/list/270185",
+      "https://openaccess.thecvf.com/content/CVPR2026/html/Lin_HulluEdit_Single-Pass_Evidence-Consistent_Subspace_Editing_for_Mitigating_Hallucinations_in_Large_CVPR_2026_paper.html",
+      "https://arxiv.org/abs/2602.22727",
+      "https://arxiv.org/html/2602.22727v1",
+      "https://aclanthology.org/2026.emnlp-main.1188/",
+      "https://aclanthology.org/2026.emnlp-main.1188.pdf",
+      "https://arxiv.org/html/2610.08312v1"
+    ],
+    "papers": [
+      {
+        "title": "Scoring Higher, Answering Worse: Mitigating Reward Hacking in Rubric-Based RL via Protocol-Level Rubrics",
+        "url": "https://arxiv.org/html/2609.38847v1",
+        "year": 2026,
+        "outcome": "existing",
+        "note": "核对2026-09-30公开的首版作者与机构，方全为同篇北邮作者。网站关系 protocol-rubrics 已收录刘茂琦的北邮学籍、方全的具名校内指导、何俊伟的字节跳动身份及同篇实习证据。2026-12-24的修订晚于本轮截止日。"
+      },
+      {
+        "title": "RoFiGR: Coarse Routing, Fine Refinement via Level-Adaptive Distillation in Multimodal Generative Recommendation",
+        "url": "https://arxiv.org/html/2610.39470v1",
+        "year": 2026,
+        "outcome": "existing",
+        "note": "核对2026-10-29首版，方全署北京邮电大学，Fei Pan署快手，两人为通讯作者。网站已收录 Ji Dai 的北邮学籍、方全的共同指导及其在快手生成式推荐研究的来源。"
+      },
+      {
+        "title": "HulluEdit: Single-Pass Evidence-Consistent Subspace Editing for Mitigating Hallucinations in Large Vision-Language Models",
+        "url": "https://arxiv.org/html/2602.22727v1",
+        "year": 2026,
+        "outcome": "no-evidence",
+        "note": "首版2026-02-26，与CVPR正式题录同题同署名。已核首版作者单位、致谢及研究合作披露。方全等四位作者署北邮，另两位作者分别署中科院自动化所和北京交大。致谢列SMP-Z大模型基金及其他科研经费。已读披露中未见该资助对应的具名企业作者或学生企业项目职责。"
+      },
+      {
+        "title": "CoDe-LoRA: Mitigating the Orthogonality Dilemma in Continual Learning of LLMs via Knowledge Consolidation and Decoupling",
+        "url": "https://arxiv.org/html/2610.08312v1",
+        "year": 2026,
+        "outcome": "no-evidence",
+        "note": "核对2026-10-06的预印本首版、EMNLP题录和论文首页。刘茂琦与方全署北邮，Yufei He署新加坡国立大学。首版致谢披露CIPS-SMP智谱大模型基金等资助，未见具名企业作者及与该篇对应的学生企业研究职责。"
+      }
+    ],
+    "note": "已核北京邮电大学方全的官方任职与本人书目。先核四篇并区分两项站内已有关系，完整书目仍在梳理。"
   }
 };
