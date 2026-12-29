@@ -24018,7 +24018,12 @@ const facultyPaperAudits = {
       "https://arxiv.org/abs/2308.12001",
       "https://orcid.org/0000-0001-6137-5162",
       "https://github.com/zhentao-zou/HPCD",
-      "https://jglobal.jst.go.jp/en/detail?JGLOBAL_ID=202602277938633121"
+      "https://jglobal.jst.go.jp/en/detail?JGLOBAL_ID=202602277938633121",
+      "https://ieeexplore.ieee.org/document/11249445",
+      "https://ieeexplore.ieee.org/document/11417244",
+      "https://arxiv.org/abs/2212.04655",
+      "https://arxiv.org/abs/2206.09853",
+      "https://arxiv.org/abs/2210.05357"
     ],
     "papers": [
       {
@@ -24232,13 +24237,6 @@ const facultyPaperAudits = {
         "note": "原文作者来自南洋理工大学、新加坡国立大学和 Shopee，后者不在本项目企业清单。"
       },
       {
-        "title": "MIMO Is All You Need: A Strong Multi-in-Multi-Out Baseline for Video Prediction",
-        "url": "https://arxiv.org/abs/2212.04655",
-        "year": 2023,
-        "outcome": "no-evidence",
-        "note": "2023 年 AAAI 正式发表，原文另列深圳市气象局、港中大（深圳）、爱丁堡大学和南洋理工大学，没有范围内企业署名。"
-      },
-      {
         "title": "Toward Transparent Deep Image Aesthetics Assessment With Tag-Based Content Descriptors",
         "url": "https://pubmed.ncbi.nlm.nih.gov/37647188/",
         "year": 2025,
@@ -24251,20 +24249,6 @@ const facultyPaperAudits = {
         "year": 2023,
         "outcome": "no-evidence",
         "note": "正式稿和 IBM 研究院均列 MIT-IBM；后者不在调查企业范围。第一作者杨文琦由港大黄启桢指导，但无范围内企业研究证据。"
-      },
-      {
-        "title": "DisCoVQA: Temporal Distortion-Content Transformers for Video Quality Assessment",
-        "url": "https://arxiv.org/html/2206.09853",
-        "year": 2023,
-        "outcome": "no-evidence",
-        "note": "2023 年期刊正式版与 2022 年预印本合并。公开稿作者来自南洋理工大学及商汤，未见范围内企业。"
-      },
-      {
-        "title": "Neighbourhood Representative Sampling for Efficient End-to-End Video Quality Assessment",
-        "url": "https://arxiv.org/html/2210.05357",
-        "year": 2023,
-        "outcome": "no-evidence",
-        "note": "TPAMI 正式卷期 2023 年；公开稿逐名列南洋理工大学、商汤及其相关研究团队，未见范围内企业。"
       },
       {
         "title": "Exploring Video Quality Assessment on User Generated Contents from Aesthetic and Technical Perspectives",
@@ -24304,16 +24288,16 @@ const facultyPaperAudits = {
       {
         "title": "Denoised Semantic Features for Local Consistent No-Reference Image Quality Assessment",
         "url": "https://doi.org/10.1109/TMM.2025.3632644",
-        "year": 2026,
-        "outcome": "lead",
-        "note": "正式卷期、作者书目及 DBLP 均确认，署名作者身份已交叉核对。尚未获得完整原文作者归属页或其他可核实的企业参研材料。"
+        "year": 2025,
+        "outcome": "no-evidence",
+        "note": "IEEE正式题录显示2025-11-14在线发表，后编入第28卷。六位作者署哈工大及哈工大苏州研究院、南洋理工大学、鹏城实验室。作者简介中的既往企业任职不对应本研究。资助栏列国家自然科学基金，未见范围内企业参研披露。"
       },
       {
         "title": "Prompt-Image-Caption Consistency for AI-Generated Image Quality Assessment",
         "url": "https://doi.org/10.1109/TMM.2026.3668530",
         "year": 2026,
-        "outcome": "lead",
-        "note": "作者书目及期刊题录一致。暂未找到完整的原文署名单位和在读学生参与该篇企业研究的依据。"
+        "outcome": "no-evidence",
+        "note": "IEEE于2026-02-27在线发表，四位作者分别署南洋理工大学、武汉大学、西安电子科技大学、南洋理工大学。另据资助栏，新加坡教育部资助。未见范围内企业项目或企业作者。"
       },
       {
         "title": "Data-Driven Vision-Language Models for Remote Sensing: A Survey",
@@ -24330,7 +24314,7 @@ const facultyPaperAudits = {
         "note": "Crossref 同一 ORCID 的正式期刊论文，JST 逐名机构及首作者项目对照。作者包括海南海洋科技企业和高校科研院所；该企业不在调查范围内。"
       }
     ],
-    "note": "已对照本人书目、履历、合作者书目、DBLP、ORCID、Crossref、arXiv 和正式稿，分别核对香港大学就读、南洋理工大学工作、武汉大学任教期间的署名。仍有 IEEE 单篇缺完整作者单位材料，保留梳理中。"
+    "note": "逐名核实了两篇此前待补的 IEEE 论文作者单位和资助披露。MIMO、DisCoVQA、Neighbourhood Representative Sampling 的同作首版分别在 2022-12-09、2022-06-20、2022-10-11 公开，故从调查期计数剔除，源链接保留。仍待对照陈超锋本人完整书目与 DBLP、ORCID 的差集，并核实 DOVER 相关首版。"
   },
   "olXDiE0AAAAJ": {
     "from": "2023-01-01",
