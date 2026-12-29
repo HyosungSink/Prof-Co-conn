@@ -3073,14 +3073,23 @@ const facultyPaperAudits = {
       "https://arxiv.org/html/2605.08774v1",
       "https://arxiv.org/html/2605.08774v2",
       "https://xiaojingzi.github.io/#students",
-      "https://www.cs.tsinghua.edu.cn/info/1111/3486.htm"
+      "https://www.cs.tsinghua.edu.cn/info/1111/3486.htm",
+      "https://arxiv.org/pdf/2510.18573v1",
+      "https://arxiv.org/abs/2510.18573v1",
+      "https://openreview.net/profile?id=~Jiayan_Teng1",
+      "https://openreview.net/profile?id=~Xiaotao_Gu1",
+      "https://openreview.net/forum?id=l8PM2RukoP"
     ],
     "papers": [
       {
-        "title": "Kaleido",
-        "url": "https://arxiv.org/abs/2510.18573",
-        "outcome": "lead",
-        "note": "学生具名为项目负责人及导师具名；原文实习脚注未发现可明确适用于该学生。"
+        "title": "Kaleido: Open-Sourced Multi-Subject Reference Video Generation Model",
+        "url": "https://arxiv.org/pdf/2510.18573v1",
+        "outcome": "confirmed",
+        "note": "首版于 2025-10-21 公开，逐人署名列清华大学滕嘉彦、唐杰及智谱研究员顾晓韬。滕嘉彦的本人主页和 OpenReview 档案确认同期为清华博士生且受唐杰指导，前者另列智谱视频生成研究岗位。原稿链接的作者项目页具名列滕嘉彦为 Kaleido 项目负责人，与顾晓韬同稿的智谱署名和其 2023 年起智谱 AI Lab 研究员履历印证同项合作。实习脚注标于 Zhenxing Zhang；滕嘉彦的参与依据为项目负责人记录及本人任职。",
+        "year": 2025,
+        "relationIds": [
+          "zhipu-kaleido-thu-jie-tang"
+        ]
       },
       {
         "title": "GFD-OPD",

@@ -49084,6 +49084,60 @@ const survey = {
         ]
       ],
       "evidence": "ICLR 正式稿首页以同一实习脚注标明武大作者 Huayang Huang 在腾讯优图实习期间完成本项工作。2025 年 2 月作者简介确认其为武大在读博士；本人公开档案明确写明武宇自 2024 年起是其博士导师。武宇同篇为共同通讯作者，另一名通讯作者 Donghao Luo 同篇署腾讯优图且公开履历记录其自 2018 年起为该实验室研究员。同题预印本首版与 ICLR 正式稿按一篇计。"
+    },
+    {
+      "id": "zhipu-kaleido-thu-jie-tang",
+      "paperId": "arxiv:2510.18573",
+      "company": "智谱（GLM / Z.ai）",
+      "team": "智谱 AI Lab",
+      "school": "清华大学",
+      "studentSchool": "清华大学",
+      "faculty": [
+        "唐杰 · Jie Tang",
+        "清华大学计算机系教授、同篇作者。滕嘉彦的公开学术档案具名列他为博士导师。",
+        "https://www.cs.tsinghua.edu.cn/info/1111/3486.htm"
+      ],
+      "student": [
+        "滕嘉彦 · Jiayan Teng",
+        "自 2024 年起在清华大学读博士。他的个人主页列智谱视频生成研究岗位，Kaleido 原稿所链接的项目页具名列其为项目负责人。",
+        "https://criliasmiller.github.io/Kaleido_Project/"
+      ],
+      "advising": [
+        "博士生导师",
+        "滕嘉彦的公开档案明确列唐杰为博士导师，并列清华大学的博士就读经历及同一篇论文。",
+        "https://openreview.net/profile?id=~Jiayan_Teng1"
+      ],
+      "employee": [
+        "顾晓韬 · Xiaotao Gu",
+        "原稿逐人署名显示顾晓韬代表智谱 AI 合著。他的公开履历列 2023 年起在智谱 AI Lab 担任研究员，并列该论文。",
+        "https://openreview.net/profile?id=~Xiaotao_Gu1"
+      ],
+      "title": "Kaleido: Open-Sourced Multi-Subject Reference Video Generation Model",
+      "short": "Kaleido",
+      "date": "2025-10-21",
+      "year": 2025,
+      "venue": "arXiv 预印本",
+      "area": "多模态数据与生成",
+      "paper": "https://arxiv.org/pdf/2510.18573v1",
+      "extra": [
+        [
+          "作者项目页及负责人标记",
+          "https://criliasmiller.github.io/Kaleido_Project/"
+        ],
+        [
+          "滕嘉彦本人学籍、导师及企业研究岗位",
+          "https://tengjiayan20.github.io/"
+        ],
+        [
+          "首版日期",
+          "https://arxiv.org/abs/2510.18573v1"
+        ],
+        [
+          "会议投稿作者记录",
+          "https://openreview.net/forum?id=l8PM2RukoP"
+        ]
+      ],
+      "evidence": "同篇首版将滕嘉彦及其博士导师唐杰署为清华大学，将顾晓韬署为智谱 AI。作者项目页明确以项目负责人标记滕嘉彦；其公开履历说明同期在清华读博并在智谱从事视频生成研究。顾晓韬的公开档案确认其自 2023 年起为智谱 AI Lab 研究员。学生对本项企业研究的参与由具名项目负责人记录支持；首版实习脚注标在另一位作者 Zhenxing Zhang 名下。"
     }
   ]
 };
