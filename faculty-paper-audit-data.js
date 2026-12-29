@@ -1,5 +1,100 @@
 // Indexed by verified Google Scholar ID so joint appointments share the same audit.
 const facultyPaperAudits = {
+  "565p6AkAAAAJ": {
+    "from": "2023-01-01",
+    "through": "2026-11-12",
+    "exhausted": false,
+    "sources": [
+      "https://facultyprofiles.hkust-gz.edu.cn/faculty-personal-page/?id=691",
+      "https://xy-zinc.github.io/",
+      "https://scholar.google.com/citations?user=565p6AkAAAAJ&hl=en",
+      "https://waves.seas.upenn.edu/projects/blinkwise/",
+      "https://api.crossref.org/works/10.1145/3711875.3729150",
+      "https://api.crossref.org/works/10.1145/3774906.3800488",
+      "https://api.crossref.org/works/10.1126/sciadv.adz7415"
+    ],
+    "papers": [
+      {
+        "year": 2026,
+        "title": "A battery-free wireless epidermal sensor network for continuous systolic blood pressure monitoring",
+        "url": "https://www.nature.com/articles/s41928-026-01597-1",
+        "outcome": "no-evidence",
+        "note": "Nature Electronics 于 2026-04-10 上线，出版页列 Xin Yang 署香港科技大学（广州）物联网学域。原文作者单位及致谢未见调查范围内企业或具名企业研究职责。"
+      },
+      {
+        "year": 2026,
+        "title": "Motion Capture with Millimeter-Wave Tags",
+        "url": "https://doi.org/10.1145/3774906.3800488",
+        "outcome": "no-evidence",
+        "note": "本人书目与 ACM SenSys 2026 的 Crossref 出版记录对应，登记出版日为 2026-05-10。七位作者署宾夕法尼亚大学或加州大学洛杉矶分校，Xin Yang 本篇署宾夕法尼亚大学。已核公开作者单位，未见范围内企业参与证据。"
+      },
+      {
+        "year": 2026,
+        "title": "Three-dimensional printing of nanomaterials-based electronics with a metamaterial-inspired near-field electromagnetic structure",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12880538/",
+        "outcome": "no-evidence",
+        "note": "Science Advances 正式稿 DOI 10.1126/sciadv.adz7415，登记出版日 2026-02-06。出版资料列 Xin Yang 署莱斯大学；原文贡献、专利声明与资助信息中未见范围内企业参与。3M 奖项不在本次企业范围。"
+      },
+      {
+        "year": 2025,
+        "title": "Tracking Blink Dynamics and Mental States on Glasses",
+        "url": "https://doi.org/10.1145/3711875.3729150",
+        "outcome": "no-evidence",
+        "note": "宾夕法尼亚大学公开项目 BlinkWise 和 ACM MobiSys 2025 的同题原作均列 Xin Yang 及同列作者；ACM 登记 6 月 23 日出版、9 月 25 日在线。Crossref 作者单位均为宾夕法尼亚大学，项目页未见范围内企业参与项目的具名说明。"
+      },
+      {
+        "year": 2025,
+        "title": "Soft electronics based on particle engulfment printing",
+        "url": "https://www.nature.com/articles/s41928-024-01291-0",
+        "outcome": "no-evidence",
+        "note": "Nature Electronics 原页记载 2025-01-02 上线，Xin Yang 署新加坡国立大学。致谢有小米青年人才项目支持另一位作者，小米不在目标企业范围；已读单位及资助未见范围内企业参与。"
+      },
+      {
+        "year": 2024,
+        "title": "Single body-coupled fiber enables chipless textile electronics",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/38574120/",
+        "outcome": "no-evidence",
+        "note": "Science 正式稿 DOI 10.1126/science.adk3755，PubMed 记录为 2024-04-04 在线、4 月 5 日刊出。出版记录列 Xin Yang 同篇，作者单位为东华大学、新加坡国立大学和安徽农业大学；已核题录和作者单位，未见目标企业署名。"
+      },
+      {
+        "year": 2024,
+        "title": "Digitally-defined ultrathin transparent wireless sensor network for room-scale imperceptible ambient intelligence",
+        "url": "https://www.nature.com/articles/s41528-024-00293-4",
+        "outcome": "no-evidence",
+        "note": "npj Flexible Electronics 正式稿于 2024-02-06 上线，Xin Yang 署新加坡国立大学。原始作者单位及致谢未见范围内企业参与。"
+      },
+      {
+        "year": 2023,
+        "title": "Implant-to-implant wireless networking with metamaterial textiles",
+        "url": "https://www.nature.com/articles/s41467-023-39850-2",
+        "outcome": "no-evidence",
+        "note": "Nature Communications 正式稿于 2023-07-19 上线，Xin Yang 署新加坡国立大学。作者单位为高校与科研机构，致谢列新加坡公共科研资助及高校奖学金，未见范围内企业参与。"
+      }
+    ],
+    "note": "由港科大（广州）个人身份档案、本人书目、Google 学术按年份结果及论文出版来源交叉。已逐篇核对首批八项，余下 IEEE、APS 论文及 ARVO 摘要与会议长文的版本关系仍待核查。"
+  },
+  "-ykV7IQAAAAJ": {
+    "from": "2023-01-01",
+    "through": "2026-11-12",
+    "exhausted": false,
+    "sources": [
+      "https://jszy.whu.edu.cn/hedebiao/zh_CN/index.htm",
+      "https://aclanthology.org/2026.emnlp-industry.16/",
+      "https://aclanthology.org/2026.emnlp-industry.16.pdf",
+      "https://orcid.org/0009-0004-7345-8837",
+      "https://ems.whu.edu.cn/info/1647/275071.htm"
+    ],
+    "papers": [
+      {
+        "year": 2026,
+        "title": "Complete or Abstain? Aligning SQL Completion with User Preferences",
+        "url": "https://aclanthology.org/2026.emnlp-industry.16.pdf",
+        "outcome": "lead",
+        "note": "EMNLP 正式稿列何德彪署武汉大学计算机学院，同篇为作者；首页具名说明武汉大学国家网络安全学院作者胡欣彤的工作完成于腾讯 TEG 数据计算平台部实习期间。胡欣彤的论文链接 ORCID 列其武大院系归属，校方新闻另列她为研究生。现有公开证据没有把她的同期学术指导归到何德彪。"
+      }
+    ],
+    "note": "从已公开的 EMNLP 工业论文开始逐篇梳理，完整书目待核。"
+  },
   "7t12hVkAAAAJ": {
     "from": "2023-01-01",
     "through": "2026-11-12",
@@ -7012,14 +7107,16 @@ const facultyPaperAudits = {
       "https://github.com/oceanbase/publications",
       "https://scholar.google.com/citations?user=tMhxbHYAAAAJ",
       "https://github.com/wyx11112/SGDC",
-      "https://github.com/wyx11112/SGDC/commit/55be89e0abc8dc6e6cb5705177c4600622552f4b"
+      "https://github.com/wyx11112/SGDC/commit/55be89e0abc8dc6e6cb5705177c4600622552f4b",
+      "https://aclanthology.org/2026.emnlp-industry.16/",
+      "https://orcid.org/0009-0004-7345-8837"
     ],
     "papers": [
       {
         "title": "Complete or Abstain? Aligning SQL Completion with User Preferences",
         "url": "https://aclanthology.org/2026.emnlp-industry.16.pdf",
         "outcome": "lead",
-        "note": "EMNLP 正式版具名确认胡欣彤在腾讯 TEG 实习完成本篇；江佳伟为同篇通讯。武大经管学院新闻核到胡欣彤是研究生，并参与江佳伟、洪亮指导的竞赛团队；尚无具名材料把她的论文或学位研究指导连到江佳伟。",
+        "note": "2026 年 10 月 EMNLP Industry Track 正式版首页具名说明胡欣彤在腾讯 TEG 数据计算平台部实习期间完成本项研究，江佳伟与腾讯作者 Peng Chen 为共同通讯。论文链接的 ORCID 列胡欣彤属武汉大学国家网络安全学院，武大经管学院新闻确认她是研究生，参与江佳伟、洪亮指导的竞赛团队。仍缺江佳伟对她同期学位研究或本篇论文进行具名指导的公开来源。",
         "year": 2026
       },
       {
