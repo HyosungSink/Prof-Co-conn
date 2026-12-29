@@ -6263,9 +6263,21 @@ const facultyPaperAudits = {
       "https://whi497.github.io/leaf.github.io/",
       "https://cn.linkedin.com/in/yiyan-xu-617165355/zh-cn",
       "https://baiyimeng.github.io/",
-      "https://hexiangnan.github.io/papers/tkde25-CoLLM.pdf"
+      "https://hexiangnan.github.io/papers/tkde25-CoLLM.pdf",
+      "https://openreview.net/profile?id=~Ouxiang_Li1",
+      "https://openreview.net/profile?id=~Pengfei_Wan1",
+      "https://openreview.net/forum?id=iqAFhWistW",
+      "https://github.com/KlingAIResearch/T2I-CoReBench"
     ],
     "papers": [
+      {
+        "year": 2026,
+        "title": "Easier Painting Than Thinking: Can Text-to-Image Models Set the Stage, but Not Direct the Play?",
+        "url": "https://openreview.net/pdf?id=iqAFhWistW",
+        "outcome": "confirmed",
+        "relationIds": ["kuaishou-t2icorebench-ustc-fuli-feng"],
+        "note": "可灵官方项目解释第一作者 Ouxiang Li 名后的星号为快手可灵实习说明。其认证履历核对同期中国科大学籍和冯福利具名博士指导，冯福利与署可灵的在职快手作者万鹏飞同篇。"
+      },
       {
         "title": "CAST: Game Solvers as Turn-Level Teachers for LLM Agents",
         "url": "https://arxiv.org/pdf/2607.25308",
@@ -7761,9 +7773,21 @@ const facultyPaperAudits = {
       "https://github.com/meituan/MemOCR",
       "https://raw.githubusercontent.com/mlresearch/v306/main/assets/shi26l/shi26l.pdf",
       "https://yongduosui.github.io/",
-      "https://kexinhuang02.github.io/"
+      "https://kexinhuang02.github.io/",
+      "https://openreview.net/profile?id=~Wenyu_Mao1",
+      "https://openreview.net/profile?id=~Shuchang_Liu1",
+      "https://openreview.net/forum?id=JlwYkFm91F",
+      "https://arxiv.org/html/2509.18736v6"
     ],
     "papers": [
+      {
+        "year": 2025,
+        "title": "Denoising Neural Reranker for Recommender Systems",
+        "url": "https://arxiv.org/html/2509.18736v6",
+        "outcome": "confirmed",
+        "relationIds": ["kuaishou-dnr-ustc-xiang-wang"],
+        "note": "2025 年首稿和 ICLR 2026 正式版归并。公开修订稿具名注明 Wenyu Mao 在快手实习期间完成本研究；该生认证档案列同期在中国科大攻读博士，博士导师王翔及快手研究员 Shuchang Liu 同篇署名。"
+      },
       {
         "title": "AlphaDPO: Adaptive Reward Margin for Direct Preference Optimization",
         "url": "https://arxiv.org/pdf/2410.10148v1",
