@@ -1,5 +1,176 @@
 // Indexed by verified Google Scholar ID so joint appointments share the same audit.
 const facultyPaperAudits = {
+  "vfihrQwAAAAJ": {
+    "from": "2023-01-01",
+    "through": "2026-11-12",
+    "exhausted": true,
+    "sources": [
+      "https://saasweb.hku.hk/staff/chefong",
+      "https://edfong.github.io/",
+      "https://scholar.google.com/citations?user=vfihrQwAAAAJ&hl=en",
+      "https://arxiv.org/search/?query=Edwin+Fong&searchtype=author",
+      "https://openreview.net/profile?id=~Edwin_Fong1",
+      "https://dblp.org/pid/236/6357",
+      "https://openreview.net/forum?id=-9PVqZ-IR_",
+      "https://openreview.net/forum?id=vSwu81S33z",
+      "https://doi.org/10.1093/jrsssb/qkad005",
+      "https://doi.org/10.1093/jrsssb/qkad135",
+      "https://arxiv.org/abs/2103.15671",
+      "https://arxiv.org/abs/2206.06462",
+      "https://doi.org/10.2337/dc23-1791",
+      "https://doi.org/10.1017/cts.2023.656"
+    ],
+    "papers": [
+      {
+        "year": 2026,
+        "title": "Recursive moment updates for scalable Bayesian nonparametric regression",
+        "url": "https://arxiv.org/html/2610.33388v1",
+        "outcome": "no-evidence",
+        "note": "2026-10-23 首版列 Peter Liu 与方頌亨署香港大学、Andrew Yiu 署南安普敦大学，无范围内企业作者或具名企业研究。"
+      },
+      {
+        "year": 2026,
+        "title": "Martingale Posterior Cox Processes",
+        "url": "https://arxiv.org/html/2610.24787v1",
+        "outcome": "no-evidence",
+        "note": "2026-10-17 首版列 Joshua Rooijakkers 署伦敦帝国理工学院、方頌亨署香港大学。作者单位未出现范围内企业。"
+      },
+      {
+        "year": 2026,
+        "title": "Simulation-Free Learning of GP-SDEs from Irregular Observations",
+        "url": "https://arxiv.org/html/2609.33112v1",
+        "outcome": "no-evidence",
+        "note": "2026-09-26 首版将港大、Capital One、新加坡国立大学和石溪大学分别标于作者栏。Capital One 超出调查企业范围。"
+      },
+      {
+        "year": 2026,
+        "title": "Bagged Martingale Posteriors: Calibrated Uncertainty Quantification for Predictive Resampling",
+        "url": "https://arxiv.org/html/2609.30622v1",
+        "outcome": "no-evidence",
+        "note": "2026-09-24 首版列方頌亨署香港大学，两位合著者署莫纳什大学。作者单位未出现范围内企业。"
+      },
+      {
+        "year": 2026,
+        "title": "From Drift to Coherence: Stabilizing Beliefs in LLMs",
+        "url": "https://arxiv.org/html/2606.17832v1",
+        "outcome": "no-evidence",
+        "note": "2026 年 OpenReview 与 6 月 arXiv 是同篇。首版列首尔大学、KAIST、香港大学和韩国国民大学；使用的模型和公开数据未据此记作校企研究。"
+      },
+      {
+        "year": 2026,
+        "title": "On the design distribution for predictive Bayesian regression",
+        "url": "https://arxiv.org/html/2606.14544v1",
+        "outcome": "no-evidence",
+        "note": "2026-06-12 首版两位作者 Wanyue Sun、方頌亨均署香港大学统计及精算学系，未见目标企业署名或具名项目。"
+      },
+      {
+        "year": 2026,
+        "title": "Estimation of treatment effects in presence of differential use of post-randomization concomitant medication with time-to-event outcomes",
+        "url": "https://arxiv.org/html/2605.05859v1",
+        "outcome": "no-evidence",
+        "note": "2026-05-07 首版列方頌亨署香港大学，企业合著单位为诺和诺德。该公司超出调查企业范围。"
+      },
+      {
+        "year": 2026,
+        "title": "Instrumental and Proximal Causal Inference with Gaussian Processes",
+        "url": "https://arxiv.org/html/2603.02159v1",
+        "outcome": "no-evidence",
+        "note": "2026-03-02 首版与 OpenReview 会稿按同篇计。作者分别署香港大学、德国 CISPA 研究中心、阿德莱德大学和南洋理工大学，无范围内企业作者。"
+      },
+      {
+        "year": 2025,
+        "title": "Learning from Neighbors with PHIBP: Predicting Infectious Disease Dynamics in Data-Sparse Environments",
+        "url": "https://arxiv.org/html/2512.21005v1",
+        "outcome": "no-evidence",
+        "note": "2025-12-24 首版将三位作者分别列在香港大学、香港科技大学和 KAIST，并列香港研究资助局资助，未见范围内企业署名。"
+      },
+      {
+        "year": 2025,
+        "title": "TabMGP: Martingale Posterior with TabPFN",
+        "url": "https://arxiv.org/html/2510.25154v1",
+        "outcome": "no-evidence",
+        "note": "2025-10-29 首版与会稿作者组一致。五名作者所属单位为香港大学、莫纳什大学与伦敦大学学院，未见范围内企业作者。"
+      },
+      {
+        "year": 2025,
+        "title": "Moment Martingale Posteriors for Semiparametric Predictive Bayes",
+        "url": "https://arxiv.org/html/2507.18148v1",
+        "outcome": "no-evidence",
+        "note": "2025-07-24 首版的作者及单位栏将 Yiu Yin Yung、Stephen M. S. Lee、方頌亨列在香港大学统计及精算学系，未见范围内企业署名。"
+      },
+      {
+        "year": 2024,
+        "title": "Asymptotics for a class of parametric martingale posteriors",
+        "url": "https://arxiv.org/html/2410.17692v1",
+        "outcome": "no-evidence",
+        "note": "2024-10-23 首版与 2026 Biometrika 版（10.1093/biomet/asag007）按同篇计。首稿合著者署牛津大学，期刊版署南安普敦大学，方頌亨两版均署香港大学。"
+      },
+      {
+        "year": 2024,
+        "title": "Predictive performance of power posteriors",
+        "url": "https://arxiv.org/html/2408.08806v1",
+        "outcome": "no-evidence",
+        "note": "2024-08-16 首版与 2025 Biometrika 正式版（10.1093/biomet/asaf034）按同篇计。作者单位为伦敦大学学院、香港大学与莫纳什大学。"
+      },
+      {
+        "year": 2024,
+        "title": "Bayesian quantile estimation and regression with martingale posteriors",
+        "url": "https://arxiv.org/html/2406.03358v1",
+        "outcome": "no-evidence",
+        "note": "2024-06-05 首版与 JRSS B 版（10.1093/jrsssb/qkaf080）按同篇计。首稿合著者署牛津大学，正式版署南安普敦大学；两版均未见范围内企业作者。"
+      },
+      {
+        "year": 2024,
+        "title": "Causal-ICM: A Data Fusion Framework For Heterogeneous Treatment Effect Estimation With Multi-Task Gaussian Processes",
+        "url": "https://arxiv.org/html/2405.20957v2",
+        "outcome": "no-evidence",
+        "note": "2024-05-31 首稿与改题的第二版合并。第二版增加署诺和诺德的 Jens Magelund Tarp；诺和诺德超出调查企业范围。"
+      },
+      {
+        "year": 2024,
+        "title": "Enhancing Transfer Learning with Flexible Nonparametric Posterior Sampling",
+        "url": "https://arxiv.org/html/2403.07282v1",
+        "outcome": "no-evidence",
+        "note": "2024 年 ICLR 公开记录与 3 月 arXiv 同篇。首版列香港大学、KAIST 与 AITRICS，企业 AITRICS 超出调查范围。"
+      },
+      {
+        "year": 2023,
+        "title": "concrete: Targeted Estimation of Survival and Competing Risks in Continuous Time",
+        "url": "https://arxiv.org/html/2310.19197v2",
+        "outcome": "no-evidence",
+        "note": "2023-10-29 首稿与 Berkeley 工作论文修订版同篇。作者及资助说明涉及伯克利、哥本哈根大学与诺和诺德，未见范围内企业参与。"
+      },
+      {
+        "year": 2023,
+        "title": "Semiparametric posterior corrections",
+        "url": "https://arxiv.org/html/2306.06059v1",
+        "outcome": "no-evidence",
+        "note": "2023-06-09 首稿与 2025 JRSS B 正式版（10.1093/jrsssb/qkaf005）合并。首稿列方頌亨署诺和诺德，期刊版改署香港大学；未见范围内企业署名。"
+      },
+      {
+        "year": 2023,
+        "title": "Case study of semaglutide and cardiovascular outcomes: An application of the Causal Roadmap to a hybrid design for augmenting an RCT control arm with real-world data",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/38028337/",
+        "outcome": "no-evidence",
+        "note": "2023-05-12 arXiv:2305.07647 与 10 月同组作者的正式期刊版按同篇计。正式版作者披露涉及诺和诺德，超出调查企业范围。"
+      },
+      {
+        "year": 2023,
+        "title": "Martingale Posterior Neural Processes",
+        "url": "https://arxiv.org/html/2304.09431v1",
+        "outcome": "no-evidence",
+        "note": "2023-02-02 的 ICLR 公开版本与 4 月作者稿同篇。方頌亨署诺和诺德，另有 KAIST 和 AITRICS；两家企业均超出调查范围。"
+      },
+      {
+        "year": 2023,
+        "title": "Occurrence of Gastrointestinal Adverse Events Upon GLP-1 Receptor Agonist Initiation With Concomitant Metformin Use: A Post Hoc Analysis of LEADER, STEP 2, SUSTAIN-6, and PIONEER 6",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/38048543/",
+        "outcome": "no-evidence",
+        "note": "期刊列 2024 年卷期，Crossref 登记首次在线为 2023-12-04。正式版列方頌亨署诺和诺德，其他作者署诺和诺德及医学院等，未见范围内企业。"
+      }
+    ],
+    "note": "据港大身份、本人指定的 Google 学术全表、arXiv 精确作者记录、DBLP、OpenReview 和正式期刊出版交叉核对，期内 21 篇独立公开作品逐篇登记。Martingale posterior distributions 与 Quasi-Bayesian density estimation 有 2021 或 2022 年首稿，排除期外；JRSS B 的讨论回复并入原工作。排除 2026-11-12 之后首发作品及作者搜索中的同名误匹配。未见本次范围内的校企关系。"
+  },
   "RMSuNFwAAAAJ": {
     "from": "2023-01-01",
     "through": "2026-11-12",
