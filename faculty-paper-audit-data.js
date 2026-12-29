@@ -73743,7 +73743,23 @@ const facultyPaperAudits = {
       "https://arxiv.org/html/2602.22727v1",
       "https://aclanthology.org/2026.emnlp-main.1188/",
       "https://aclanthology.org/2026.emnlp-main.1188.pdf",
-      "https://arxiv.org/html/2610.08312v1"
+      "https://arxiv.org/html/2610.08312v1",
+      "https://quanfang.github.io/index.html",
+      "https://jidaivita.github.io/",
+      "https://arxiv.org/abs/2204.02338v1",
+      "https://arxiv.org/abs/2204.02338",
+      "https://doi.org/10.1109/TKDE.2023.3348537",
+      "https://arxiv.org/abs/2612.04884",
+      "https://doi.org/10.1145/3767308.3835492",
+      "https://doi.org/10.1145/3788289",
+      "https://arxiv.org/html/2611.04728v1",
+      "https://arxiv.org/abs/2611.04728",
+      "https://arxiv.org/html/2602.20723v3",
+      "https://arxiv.org/abs/2602.20723",
+      "https://arxiv.org/html/2601.11151v1",
+      "https://arxiv.org/abs/2601.11151",
+      "https://arxiv.org/html/2609.34604v1",
+      "https://arxiv.org/abs/2609.34604"
     ],
     "papers": [
       {
@@ -73773,9 +73789,37 @@ const facultyPaperAudits = {
         "year": 2026,
         "outcome": "no-evidence",
         "note": "核对2026-10-06的预印本首版、EMNLP题录和论文首页。刘茂琦与方全署北邮，Yufei He署新加坡国立大学。首版致谢披露CIPS-SMP智谱大模型基金等资助，未见具名企业作者及与该篇对应的学生企业研究职责。"
+      },
+      {
+        "title": "SPOD: Recovering Suppressed Temporal Evidence in Video-LLMs via Single-Pass Orthogonal Decomposition",
+        "url": "https://arxiv.org/html/2611.04728v1",
+        "year": 2026,
+        "outcome": "no-evidence",
+        "note": "预印本首版于2026-11-03公开，题录链接同题ACM MM论文的DOI。四名作者均署北京邮电大学，方全为通讯作者。已核作者区和致谢，文中列CIPS-SMP智谱大模型基金及其他科研资助。已读披露未见范围内企业作者或具名企业研究职责。"
+      },
+      {
+        "title": "Modality-Guided Mixture of Structured Experts with Entropy-Triggered Routing for Multimodal Recommendation",
+        "url": "https://arxiv.org/html/2602.20723v3",
+        "year": 2026,
+        "outcome": "no-evidence",
+        "note": "预印本首版2026-02-24公开，第三版2026-09-14更新。第三版明确戴骥和方全署北京邮电大学，DeSheng Cai署天津理工大学。核对该版作者和企业、资助相关披露，未见范围内企业作者或具名企业项目。"
+      },
+      {
+        "title": "Cross-Modal Attention Network with Dual Graph Learning in Multimodal Recommendation",
+        "url": "https://arxiv.org/html/2601.11151v1",
+        "year": 2026,
+        "outcome": "no-evidence",
+        "note": "预印本首版2026-01-16公开。戴骥本人书目将同题预印本与ACM TOMM DOI 10.1145/3788289并列，按同一作品登记。首版列北京邮电大学、新加坡国立大学、天津理工大学、北京航空航天大学、CNS/ATM 国家重点实验室及民航数据通信公司等机构。民航数据通信公司在本库企业范围外。已读致谢列SMP-Z大模型基金等资助，未见范围内企业作者或其具名研究职责。"
+      },
+      {
+        "title": "Shaping Persistent Representations from Independent Interactions",
+        "url": "https://arxiv.org/html/2609.34604v1",
+        "year": 2026,
+        "outcome": "no-evidence",
+        "note": "预印本首版2026-09-28公开。戴骥本人书目以Relational Supervision for Context Learning in World Models列出相同arXiv编号，按一篇记录。核对归档作者与相关披露，方全列为共同作者，原稿署名机构包括北邮、中科院自动化所、深圳大学和清华大学。已读披露未见范围内企业作者或企业研究职责。"
       }
     ],
-    "note": "已核北京邮电大学方全的官方任职与本人书目。先核四篇并区分两项站内已有关系，完整书目仍在梳理。"
+    "note": "已核北邮方全的官方任职及本人书目，并以戴骥的书目对照合著题名和版本。已有关系按同篇去重。代表作MGDCF在2022-04-05已有方全署名的同题预印本。Beyond Late Fusion的已核arXiv首版为2026-12-03，晚于调查截止日。其余完整书目仍在梳理。"
   },
   "5UpFdKsAAAAJ": {
     "from": "2023-01-01",
