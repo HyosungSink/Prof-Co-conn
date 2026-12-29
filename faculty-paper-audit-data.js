@@ -2042,6 +2042,9 @@ const facultyPaperAudits = {
     "through": "2026-11-12",
     "exhausted": false,
     "sources": [
+      "https://arxiv.org/html/2611.11929v1",
+      "https://openreview.net/profile?id=~Zichuan_Fu1",
+      "https://github.com/Qi202/SoMem",
       "https://arxiv.org/html/2511.18793v2",
       "https://arxiv.org/html/2506.16114v3",
       "https://dave-adamswang.github.io/",
@@ -2140,6 +2143,13 @@ const facultyPaperAudits = {
       "https://arxiv.org/pdf/2609.34552"
     ],
     "papers": [
+      {
+        "year": 2026,
+        "title": "Can LLM Agents Organize Their Own Memory?",
+        "url": "https://arxiv.org/html/2611.11929v1",
+        "outcome": "lead",
+        "note": "2026-11-09 首稿列傅子川为共同第一作者、赵翔宇为港城大通讯作者、吴宪署腾讯天衍。第一作者档案列自 2023 年在港城大读博、由赵翔宇指导，并列自 2024 年在腾讯天衍实习。首稿与项目公开仓库仍未具名说明傅子川在腾讯承担本项研究的具体职责。"
+      },
       {
         "title": "NEZHA: A Zero-sacrifice and Hyperspeed Decoding Architecture for Generative Recommendations",
         "url": "https://arxiv.org/html/2511.18793v2",
