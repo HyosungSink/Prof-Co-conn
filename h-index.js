@@ -3,6 +3,8 @@
 const facultyMetrics = {
   checked: "2026-11-13",
   profiles: [
+    ["胡卫明 · Weiming Hu", [100, "Wl4tl4QAAAAJ", "https://scholar.google.com/citations?user=Wl4tl4QAAAAJ&hl=en", "Google 学术总 H 指数，2026-12-30 核对"]],
+    ["Bing Li", [56, "tddnkNYAAAAJ", "https://scholar.google.com/citations?user=tddnkNYAAAAJ&hl=en", "Google 学术总 H 指数，2026-12-30 核对"]],
     ["Kun Kuang", [50, "FOsNiMQAAAAJ", "https://scholar.google.com/citations?user=FOsNiMQAAAAJ&hl=en", "Google 学术总 H 指数，2026-12-30 核对"]],
     ["张圣宇 · Shengyu Zhang", [41, "l4Dyt7EAAAAJ", "https://scholar.google.com/citations?user=l4Dyt7EAAAAJ&hl=en", "Google 学术总 H 指数，2026-12-30 核对"]],
     ["游科友 · Keyou You", [43, "JYe-E_wAAAAJ", "https://scholar.google.com/citations?user=JYe-E_wAAAAJ&hl=en", "Google 学术总 H 指数，2026-12-30 核对"]],
