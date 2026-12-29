@@ -171,15 +171,16 @@ const facultyPaperAudits = {
         "note": "牛津大学出版社的作者机构记录列港中大、上海交大、深圳市人民医院等高校和医疗机构，资助为政府科研项目。未见范围内企业作者。"
       }
     ],
-    "note": "已核对 3 篇期刊正式记录。DBLP 的作者索引另列 MESH；其论文署名连到 ORCID 0009-0000-8553-6004，公开档案登记 2021 至 2025 年为港中大信息工程系学生。校方档案中的同名兼任副教授 1993 年已获博士，故 MESH 不归到该教师书目。其余书目仍在核对。"
+    "note": "已核对 3 篇期刊正式记录。DBLP 的作者索引另列 MESH；其论文署名连到 ORCID 0009-0000-8553-6004，公开档案登记 2021 至 2025 年为港中大信息工程系学生。校方档案中的同名兼任副教授 1993 年已获博士，故 MESH 不归到该教师书目。现存 Google 学术链接返回 404，仍按校方与其他公开书目核对。"
   },
   "NJ6YPT4AAAAJ": {
     "from": "2023-01-01",
     "through": "2026-11-12",
-    "exhausted": false,
+    "exhausted": true,
     "sources": [
       "https://cse.hkust.edu.hk/admin/people/faculty/profile/wilfred",
-      "https://dblp.org/pid/n/WilfredNg.html"
+      "https://dblp.org/pid/n/WilfredNg.html",
+      "https://scholar.google.com/citations?hl=zh-CN&user=NJ6YPT4AAAAJ&view_op=list_works&sortby=pubdate"
     ],
     "papers": [
       {
@@ -204,7 +205,7 @@ const facultyPaperAudits = {
         "note": "预印本作者单位为香港科技大学和北师港浸大联合国际学院，未见范围内企业作者。"
       }
     ],
-    "note": "已核对 DBLP 在调查期内列出的 3 篇独立作品，将 CIKM 和 AAAI 正式版分别与各自预印本归并。校方与其他公开书目的调查期覆盖仍待核对。"
+    "note": "香港科技大学校方资料所列身份已与 Google 学术的认证档案对上。按年份核对其中 2023 年起的三篇论文，同 DBLP 一致。CIKM 和 AAAI 正式版分别与各自预印本归并。"
   },
   "zDP7MBUAAAAJ": {
     "from": "2023-01-01",
