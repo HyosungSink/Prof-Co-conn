@@ -1,5 +1,61 @@
 // Indexed by verified Google Scholar ID so joint appointments share the same audit.
 const facultyPaperAudits = {
+  "aQblKVwAAAAJ": {
+    "from": "2023-01-01",
+    "through": "2026-11-12",
+    "exhausted": true,
+    "sources": [
+      "https://cse.hkust.edu.hk/admin/people/faculty/profile/csbb",
+      "https://www.cse.ust.hk/~csbb/",
+      "https://dblp.org/pid/b/BrahimBensaou",
+      "https://scholar.google.com/citations?user=aQblKVwAAAAJ&hl=en&view_op=list_works&sortby=pubdate&pagesize=100"
+    ],
+    "papers": [
+      {
+        "year": 2026,
+        "title": "R-CASH: Receiver-assisted Class-aware AQM via in-Switch Hysteresis Control for Data Center Networks",
+        "url": "https://doi.org/10.1109/ICC59461.2026.11588257",
+        "outcome": "no-evidence",
+        "note": "ICC 2026 正式论文记录列三位作者，单位为香港科技大学和伦敦玛丽女王大学。此篇为后续的接收端参与研究，另有独立 DOI。"
+      },
+      {
+        "year": 2025,
+        "title": "CASH: Class-aware AQM via in-Switch Hysteresis Control for Data Center Networks",
+        "url": "https://doi.org/10.1109/INFOCOMWKSHPS65812.2025.11152943",
+        "outcome": "no-evidence",
+        "note": "IEEE INFOCOM 研讨会的正式作者记录列香港科技大学和伦敦玛丽女王大学，无范围内企业署名。"
+      },
+      {
+        "year": 2024,
+        "title": "Design and Analysis of an Incast Mitigation System",
+        "url": "https://doi.org/10.1109/itc-egypt61547.2024.10620490",
+        "outcome": "no-evidence",
+        "note": "此篇由教师的 Google 学术书目补出。IEEE 正式记录的三个作者单位为伦敦玛丽女王大学、埃及艾斯尤特大学和香港科技大学。"
+      },
+      {
+        "year": 2024,
+        "title": "Dimensioning the pending interest table in content-centric networks",
+        "url": "https://doi.org/10.1016/j.future.2023.10.009",
+        "outcome": "no-evidence",
+        "note": "核对期刊作者、教师代表作及公开学术档案。三位作者为 Amuda James Abu、Brahim Bensaou 与 Ahmed M. Abdelmoniem。出版社记录列香港科研资助，现有公开材料未见范围内企业共同研究的证据。"
+      },
+      {
+        "year": 2024,
+        "title": "Alleviating Congestion via Switch Design for Fair Buffer Allocation in Datacenters",
+        "url": "https://www.computer.org/csdl/journal/cc/2024/01/10412648/1TWoS5CRWiA",
+        "outcome": "no-evidence",
+        "note": "IEEE DOI 10.1109/TCC.2024.3357595 与 arXiv:2401.04850（题名 FairQ）两位作者、核心方案和软硬件原型相同，合并核查。正式记录署伦敦玛丽女王大学和香港科技大学。"
+      },
+      {
+        "year": 2023,
+        "title": "Enhancing TCP via Hysteresis Switching: Theoretical Analysis and Empirical Evaluation",
+        "url": "https://doi.org/10.1109/TNET.2023.3262564",
+        "outcome": "no-evidence",
+        "note": "核对教师个人书目和 IEEE 正式记录，两位作者署伦敦玛丽女王大学和香港科技大学，资助来自香港研究资助局。"
+      }
+    ],
+    "note": "按年份核对 Google 学术、DBLP、教师校方主页和正式出版记录。Google 学术调查期有 7 条，合并 FairQ 预印本与正式期刊版后为 6 篇。"
+  },
   "CncXH-YAAAAJ": {
     "from": "2023-01-01",
     "through": "2026-11-12",
