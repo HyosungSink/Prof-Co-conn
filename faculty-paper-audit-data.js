@@ -1,5 +1,25 @@
 // Indexed by verified Google Scholar ID so joint appointments share the same audit.
 const facultyPaperAudits = {
+  "AK9VF30AAAAJ": {
+    "from": "2023-01-01",
+    "through": "2026-11-12",
+    "exhausted": false,
+    "sources": [
+      "https://sai.sjtu.edu.cn/cn/facultydetails/zzjs/zhanglinfeng",
+      "https://arxiv.org/html/2611.13855v1",
+      "https://github.com/ShuidiH20/OPMD"
+    ],
+    "papers": [
+      {
+        "year": 2026,
+        "title": "Beyond Passive Imitation: On-Policy Mid-Training Distillation for Language Models",
+        "url": "https://arxiv.org/html/2611.13855v1",
+        "outcome": "lead",
+        "note": "2026-11-10 首稿列张林峰为上海交大通讯作者，与复旦、港理工、四川大学及阿里巴巴作者同篇署名。首稿未具名披露在读作者、导师或学生在本项阿里研究中的职责。原文项目链接核查时返回 404。"
+      }
+    ],
+    "note": "已核一篇公开论文。完整书目仍待逐篇梳理。"
+  },
   "Yq5vG04AAAAJ": {
     "from": "2023-01-01",
     "through": "2026-11-12",
@@ -6054,6 +6074,9 @@ const facultyPaperAudits = {
     "through": "2026-11-12",
     "exhausted": false,
     "sources": [
+      "https://arxiv.org/html/2611.13772v1",
+      "https://cse.hkust.edu.hk/pg/defenses/F25/hliudq-16-01-2026.html",
+      "https://openreview.net/profile?id=~Hongyu_Liu2",
       "https://arxiv.org/pdf/2611.06518",
       "https://mingzhezheng.homes/",
       "https://cse.hkust.edu.hk/admin/people/faculty/profile/cqf",
@@ -6123,6 +6146,13 @@ const facultyPaperAudits = {
       "https://github.com/ken-ouyang/ken-ouyang.github.io/blob/4990b51fd37db25bb4f594077602efa64280ab5d/index.html#L24-L26"
     ],
     "papers": [
+      {
+        "year": 2026,
+        "title": "RF3DGS: Reflection-Free 3D Gaussian Splatting with Self-Priors",
+        "url": "https://arxiv.org/html/2611.13772v1",
+        "outcome": "lead",
+        "note": "首稿列 Hongyu Liu、陈启峰及署 Huawei Research 的 Chenyang Lei。同名校方答辩公告明确列陈启峰为博士导师，公开教育履历列 2022 至 2026 年博士学籍。仍需核实课题时间与学籍的对应，以及 Hongyu Liu 在该华为研究项目中的具名职责。"
+      },
       {
         "title": "EmoReward: Self-Evolving Reward Calibration for Emotional Video Generation RL",
         "url": "https://arxiv.org/pdf/2611.06518",
