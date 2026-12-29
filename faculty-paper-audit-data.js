@@ -20115,14 +20115,16 @@ const facultyPaperAudits = {
       {
         "title": "Reversing Flow for Image Restoration",
         "url": "https://openaccess.thecvf.com/content/CVPR2025/papers/Qin_Reversing_Flow_for_Image_Restoration_CVPR_2025_paper.pdf",
-        "note": "在读 Haina Qin 注记蚂蚁实习，校内导师名录暂未将其与胡卫明关联。",
-        "outcome": "lead"
+        "note": "CVPR 正式版在第一作者 Haina Qin 名下标明蚂蚁实习。她的公开档案列胡卫明与 Bing Li 同期担任博士导师，两位导师均同篇。与 arXiv:2506.16961 合并。",
+        "outcome": "confirmed",
+        "relationIds": [ "ant-resflow-ucas-weiming-hu", "ant-resflow-ucas-bing-li" ]
       },
       {
         "title": "Visual-Instructed Degradation Diffusion for All-in-One Image Restoration",
         "url": "https://openaccess.thecvf.com/content/CVPR2025/papers/Luo_Visual-Instructed_Degradation_Diffusion_for_All-in-One_Image_Restoration_CVPR_2025_paper.pdf",
-        "note": "具名 Haina Qin 蚂蚁实习；导师仍待核。",
-        "outcome": "lead"
+        "note": "CVPR 正式版在共同第一作者 Haina Qin 名下标明蚂蚁实习。她的两位具名博士导师胡卫明、Bing Li 以及蚂蚁研究人员 DanDan Zheng 同篇。与 arXiv:2506.16960 合并。",
+        "outcome": "confirmed",
+        "relationIds": [ "ant-defusion-ucas-weiming-hu", "ant-defusion-ucas-bing-li" ]
       }
     ],
     "note": "已逐篇检查部分书目和学生科研实习，尚未覆盖全部论文。"
