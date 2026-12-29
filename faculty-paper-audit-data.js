@@ -15623,9 +15623,21 @@ const facultyPaperAudits = {
     "exhausted": false,
     "sources": [
       "https://person.zju.edu.cn/shengyuzhang",
-      "https://jiajianxie.github.io/"
+      "https://jiajianxie.github.io/",
+      "https://fukairui.github.io/",
+      "https://arxiv.org/html/2509.20904v1",
+      "https://doi.org/10.1145/3770855.3817477",
+      "https://orcid.org/0000-0002-2876-6601"
     ],
     "papers": [
+      {
+        "year": 2025,
+        "title": "FORGE: Forming Semantic Identifiers for Generative Retrieval in Industrial Datasets",
+        "url": "https://arxiv.org/html/2509.20904v1",
+        "outcome": "confirmed",
+        "relationIds": ["alibaba-forge-zju-shengyu-zhang", "alibaba-forge-zju-kun-kuang"],
+        "note": "2025-09-25 首稿具名说明浙大在读硕士 Kairui Fu 于阿里实习期间完成本研究。本人列张圣宇与 Kun Kuang 为校内导师，均和淘天员工 Shuwen Xiao 同篇。KDD 正式版与首稿归并。"
+      },
       {
         "title": "ETC: training-free diffusion models acceleration with Error-aware Trend Consistency",
         "url": "https://arxiv.org/html/2510.24129",
