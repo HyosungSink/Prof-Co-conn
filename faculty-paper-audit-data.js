@@ -73900,7 +73900,9 @@ const facultyPaperAudits = {
       "https://www.cs.sjtu.edu.cn/jiaoshiml/niuchaoyue.html",
       "https://www.cs.sjtu.edu.cn/jiaoshiml/wufan.html",
       "https://www.cs.sjtu.edu.cn/~fwu/group.html",
-      "https://scholar.google.com/citations?user=_X8souwAAAAJ&hl=en"
+      "https://scholar.google.com/citations?user=_X8souwAAAAJ&hl=en",
+      "https://orcid.org/0009-0000-1536-1616",
+      "https://unikeen.github.io/"
     ],
     "papers": [
       {
@@ -73908,7 +73910,7 @@ const facultyPaperAudits = {
         "url": "https://arxiv.org/html/2611.14356v1",
         "year": 2026,
         "outcome": "lead",
-        "note": "首版于2026-11-10公开。逐人核署名：Zhengxiang Huang、Yujie Sun、Shengheng Chen、牛超越、Zeyu Zhao、吴帆、陈贵海署上海交通大学，Zhaode Wang 和 Chengfei Lv 署阿里巴巴；牛超越为通讯作者。Zhengxiang Huang 的本人 Google 学术主页列同一论文和上交身份，未注明学籍或导师；牛超越教师主页和吴帆课题组页面也未给出对应时段具名指导。首版作者披露未将具名学生与阿里巴巴的本项研究职责相连。"
+        "note": "首版于2026-11-10公开，牛超越为通讯作者，Zhaode Wang 和 Chengfei Lv 署阿里巴巴。第一作者 Zhengxiang Huang 的论文所链 ORCID 记载自 2024 年 9 月起在上海交通大学读博，未列具名导师。合著者孙瑜杰本人书目列同一论文，并列吴帆和牛超越为博士导师、2025 年获上海交大学士学位。其阿里淘天研究实习为 2024 年 7 月至 2025 年 9 月。论文评测包含 2026 年发布的模型，现有披露仍未明确哪位在读作者承担了这项阿里合作研究的具体职责。"
       }
     ],
     "note": "已从本人的同篇上交署名开始梳理。全量书目仍待逐篇核对。"
@@ -73923,7 +73925,9 @@ const facultyPaperAudits = {
       "https://www.cs.sjtu.edu.cn/jiaoshiml/niuchaoyue.html",
       "https://www.cs.sjtu.edu.cn/jiaoshiml/wufan.html",
       "https://www.cs.sjtu.edu.cn/~fwu/group.html",
-      "https://scholar.google.com/citations?user=_X8souwAAAAJ&hl=en"
+      "https://scholar.google.com/citations?user=_X8souwAAAAJ&hl=en",
+      "https://orcid.org/0009-0000-1536-1616",
+      "https://unikeen.github.io/"
     ],
     "papers": [
       {
@@ -73931,7 +73935,7 @@ const facultyPaperAudits = {
         "url": "https://arxiv.org/html/2611.14356v1",
         "year": 2026,
         "outcome": "lead",
-        "note": "首版于2026-11-10公开。逐人核署名：Zhengxiang Huang、Yujie Sun、Shengheng Chen、牛超越、Zeyu Zhao、吴帆、陈贵海署上海交通大学，Zhaode Wang 和 Chengfei Lv 署阿里巴巴；牛超越为通讯作者。Zhengxiang Huang 的本人 Google 学术主页列同一论文和上交身份，未注明学籍或导师；牛超越教师主页和吴帆课题组页面也未给出对应时段具名指导。首版作者披露未将具名学生与阿里巴巴的本项研究职责相连。"
+        "note": "首版于2026-11-10公开，牛超越为通讯作者，Zhaode Wang 和 Chengfei Lv 署阿里巴巴。第一作者 Zhengxiang Huang 的论文所链 ORCID 记载自 2024 年 9 月起在上海交通大学读博，未列具名导师。合著者孙瑜杰本人书目列同一论文，并列吴帆和牛超越为博士导师、2025 年获上海交大学士学位。其阿里淘天研究实习为 2024 年 7 月至 2025 年 9 月。论文评测包含 2026 年发布的模型，现有披露仍未明确哪位在读作者承担了这项阿里合作研究的具体职责。"
       }
     ],
     "note": "已从本人的同篇上交署名开始梳理。全量书目仍待逐篇核对。"
