@@ -41416,6 +41416,7 @@ const facultyPaperAudits = {
       "https://people.ucas.ac.cn/~caoyanan?language=en",
       "https://ascii-iie.github.io/Students/ZXW.html",
       "https://zhenyu.ac.cn/pubs.html",
+      "https://arxiv.org/html/2611.02710v1",
       "https://ascii-iie.github.io/Team.html",
       "https://sunnan191.github.io/",
       "https://ascii-iie.github.io/Students/SN.html",
@@ -41438,9 +41439,9 @@ const facultyPaperAudits = {
       {
         "year": 2026,
         "title": "MicroMouse: Masking Harmful Supervision in Long CoT via Relative Potential",
-        "url": "https://arxiv.org/abs/2611.02710",
+        "url": "https://arxiv.org/html/2611.02710v1",
         "outcome": "lead",
-        "note": "同一百度作者的书目将朱孝伟标为 i；该标法在该页另一篇 Memento 的 Xuan Wei 由原文证实是百度实习。但图例解释的是 ¡，MicroMouse 原文本身未注明实习。朱孝伟的学籍与曹亚男指导已证实，保留线索。"
+        "note": "2026-11-02 首版在 Zhenyu Zhang 姓名旁标注项目负责人。其个人书目在同篇使用 ¡ 标明本人为项目负责人，个人主页列其为百度文心团队工程师。朱孝伟为信工所与国科大博士生，学籍与同篇曹亚男的具名指导已核；首版脚注及项目负责人书目未说明朱孝伟承担的百度研究职责。"
       },
       {
         "year": 2026,
@@ -53976,6 +53977,10 @@ const facultyPaperAudits = {
       "https://arxiv.org/abs/2403.06097",
       "https://arxiv.org/abs/2601.09239",
       "https://arxiv.org/pdf/2601.09239v1",
+      "https://arxiv.org/abs/2601.09239v2",
+      "https://arxiv.org/abs/2601.09239v3",
+      "https://arxiv.org/html/2601.09239v6",
+      "https://github.com/discrete-speech/DSA-Tokenizer",
       "https://iscslp.org/2026/ISCSLP2026_Program_Book.pdf",
       "https://arxiv.org/abs/2608.16235",
       "https://arxiv.org/pdf/2608.16235v2",
@@ -54343,7 +54348,7 @@ const facultyPaperAudits = {
         "title": "DSA-Tokenizer: Disentangled Semantic-Acoustic Tokenization via Flow Matching-based Hierarchical Fusion",
         "url": "https://arxiv.org/abs/2601.09239",
         "outcome": "lead",
-        "note": "正式目录尚未可靠定位；2026-01-14 首稿第 1 页双匕首明确张瀚霖实习期间在华为完成工作。港城大名录按同一院系邮件确认为全日制博士，宋林琦为通讯；同篇另有华为 Leibniz 的 Daxin Tan 和 Haochen Tan。尚缺宋林琦或王建平公开具名指导。",
+        "note": "2026-01-14 首版首页注明张瀚霖在华为实习期间完成工作。港城大名录确认其全日制博士身份，宋林琦为同篇通讯作者，Daxin Tan、Haochen Tan 等署华为 Leibniz。汪建平在 1 月前两版署名，5 月 26 日第三版和 6 月 7 日第六版均未列其名。项目公开仓库的引用与第六版署名一致，仍缺宋林琦对张瀚霖的同期具名指导来源。",
         "year": 2026
       },
       {
@@ -56385,6 +56390,9 @@ const facultyPaperAudits = {
       "https://orcid.org/0000-0002-9318-1482",
       "https://www.cs.cityu.edu.hk/~jianwang/recent-publications/index.html",
       "https://arxiv.org/abs/2601.09239",
+      "https://arxiv.org/abs/2601.09239v2",
+      "https://arxiv.org/abs/2601.09239v3",
+      "https://arxiv.org/html/2601.09239v6",
       "https://api.crossref.org/works?filter=orcid:0000-0002-9318-1482",
       "https://chengtaicao.github.io/",
       "https://www.sigmobile.org/mobisys/2025/program/",
@@ -56491,7 +56499,7 @@ const facultyPaperAudits = {
         "year": 2026,
         "url": "https://arxiv.org/html/2601.09239v2",
         "outcome": "lead",
-        "note": "修订版作者表列汪建平，第一作者张瀚霖标明华为实习，且同篇有华为正式作者。港城大博士学籍已确认，尚未查到汪建平或宋林琦对他的同期具名学术指导，暂列线索。"
+        "note": "汪建平列于 2026-01-14 首版和 2026-01-15 第二版，5 月 26 日第三版及 6 月 7 日第六版均未列其名，早期署名保留在本条。首版注明港城大全日制博士生张瀚霖在华为实习期间完成研究。同篇早期署名之外，仍缺汪建平对张瀚霖的同期具名指导来源。"
       },
       {
         "title": "Policy Correction and State-Conditioned Action Evaluation for Few-Shot Lifelong Deep Reinforcement Learning",
