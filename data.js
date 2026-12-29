@@ -47,6 +47,26 @@ const survey = {
   ],
   records: [
     {
+      id: 'tencent-wemath2-bupt-honggang-zhang',
+      paperId: 'arxiv:2508.10433',
+      company: '腾讯',
+      team: '微信视觉（WeChat Vision）',
+      school: '北京邮电大学',
+      studentSchool: '北京邮电大学',
+      faculty: [ '张洪刚 · Honggang Zhang', '北邮教师，同篇以北京邮电大学署名，为论文通讯作者。', 'https://openreview.net/profile?id=~Honggang_Zhang1' ],
+      employee: [ 'Chong Sun', '公开学术档案载明自 2018 年起任腾讯微信 AI 研究员，ICLR 论文署腾讯微信视觉。', 'https://openreview.net/profile?id=~Chong_Sun1' ],
+      student: [ 'Runqi Qiao', '公开学术档案载明 2023 至 2027 年就读北京邮电大学博士，ICLR 正式论文具名注明其在腾讯微信实习期间完成研究。', 'https://openreview.net/profile?id=~Runqi_Qiao1' ],
+      title: 'We-Math 2.0: A Versatile MathBook System for Incentivizing Visual Mathematical Reasoning',
+      short: 'We-Math 2.0',
+      date: '2026-04',
+      venue: 'ICLR 2026',
+      area: '视觉与多模态',
+      paper: 'https://openreview.net/pdf?id=I7fTPLT8A9',
+      extra: [ [ 'ICLR 会议记录', 'https://openreview.net/forum?id=I7fTPLT8A9' ], [ '2025 年 8 月首稿', 'https://arxiv.org/abs/2508.10433v1' ] ],
+      evidence: 'ICLR 正式版首页把腾讯微信实习声明标在北邮作者 Runqi Qiao 的署名后。其博士在读及张洪刚指导时间覆盖 2025 年 8 月首稿公开时，论文同时列北邮通讯作者张洪刚和腾讯微信视觉研究员 Chong Sun。会议和预印本合计一条。',
+      advising: [ '博士导师', 'Runqi Qiao 的 OpenReview 档案具名列张洪刚自 2023 年起担任其博士导师，并收录这篇 ICLR 论文。', 'https://openreview.net/profile?id=~Runqi_Qiao1' ]
+    },
+    {
       id: 'kuaishou-dnr-ustc-xiang-wang',
       paperId: 'arxiv:2509.18736',
       company: '快手',
