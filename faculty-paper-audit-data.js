@@ -6795,7 +6795,12 @@ const facultyPaperAudits = {
       "https://cs.whu.edu.cn/info/1019/2496.htm",
       "https://sunzc-sunny.github.io/",
       "https://fireredteam.github.io/",
-      "https://sites.google.com/view/yongchaoxu"
+      "https://sites.google.com/view/yongchaoxu",
+      "https://openreview.net/profile?id=~Yuda_Zou1",
+      "https://orcid.org/0009-0006-6967-5323",
+      "https://eccv.ecva.net/virtual/2026/poster/4663",
+      "https://media.eventhosts.cc/Conferences/ECCV2026/pdfs/6926.pdf",
+      "https://github.com/zouyuda220/ME-DETR"
     ],
     "papers": [
       {
@@ -6812,9 +6817,17 @@ const facultyPaperAudits = {
       },
       {
         "title": "FinishStrong: Learning to End Well after Imperfect Start in Video Temporal Grounding",
-        "url": "https://arxiv.org/abs/2611.01765",
+        "url": "https://arxiv.org/html/2611.01765v1",
+        "year": 2026,
         "outcome": "lead",
-        "note": "原文第一作者邹宇达双署武大和小红书、许永超同篇；待具名指导资料及具体企业研究角色。"
+        "note": "2026-11-01 首版列第一作者邹宇达署武汉大学和小红书，通讯作者许永超署武汉大学，徐唐等作者署小红书。邹宇达的 OpenReview 档案列许永超自 2022 年起为其博士导师，ORCID 列其自 2022-09 为武汉大学计算机学院博士生。原文说明代码将公开，仍缺其在本项小红书研究中的具名职责来源。"
+      },
+      {
+        "title": "Decoupling Moment from Event for Video Temporal Grounding",
+        "url": "https://eccv.ecva.net/virtual/2026/poster/4663",
+        "year": 2026,
+        "outcome": "lead",
+        "note": "ECCV 于 2026-09-11 展示，原文首页列邹宇达署武汉大学和小红书、其博士导师许永超为通讯作者、徐唐等署小红书。该篇提出 ME-DETR，采用事件与片段查询匹配，区别于 FinishStrong 的在线起点微调和条件分支强化学习。原文公布实现仓库，暂缺将其贡献归于邹宇达在本项小红书研究中的具名职责来源。"
       },
       {
         "title": "RefDrone: A Challenging Benchmark for Drone Scene Referring Expression Comprehension",
