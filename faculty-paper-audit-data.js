@@ -1,5 +1,87 @@
 // Indexed by verified Google Scholar ID so joint appointments share the same audit.
 const facultyPaperAudits = {
+  "CncXH-YAAAAJ": {
+    "from": "2023-01-01",
+    "through": "2026-11-12",
+    "exhausted": false,
+    "sources": [
+      "http://faculty.hitsz.edu.cn/MinZhang",
+      "https://zhangmin-nlp-ai.github.io/Students-Supervised/",
+      "https://raojay7.github.io/",
+      "https://aclanthology.org/people/jun-rao/"
+    ],
+    "papers": [
+      {
+        "year": 2026,
+        "title": "MathAgent: Adversarial Evolution of Constraint Graphs for Mathematical Reasoning Data Synthesis",
+        "url": "https://aclanthology.org/2026.findings-acl.1410.pdf",
+        "outcome": "confirmed",
+        "note": "饶隽将此篇 ACL 2026 数学推理论文列入 2025 年华为诺亚方舟实验室实习成果。哈工大博士导师张民与企业作者 Jiansheng Wei、Xiaojun Meng 同篇。",
+        "relationIds": [
+          "huawei-mathagent-hit-min-zhang"
+        ]
+      },
+      {
+        "year": 2026,
+        "title": "Dynamic Sampling that Adapts: Self-Aware Iterative Data Persistent Optimization for Mathematical Reasoning",
+        "url": "https://aclanthology.org/2026.findings-acl.1412.pdf",
+        "outcome": "existing",
+        "note": "饶隽的同段华为诺亚实习成果。张民和刘学博均具名指导该生，两位与华为同事同篇。",
+        "relationIds": [
+          "huawei-saidpo-hit-zhang",
+          "huawei-saidpo-hit-liu"
+        ]
+      },
+      {
+        "year": 2025,
+        "title": "SeaPO: Strategic Error Amplification for Robust Preference Optimization of Large Language Models",
+        "url": "https://aclanthology.org/2025.findings-emnlp.898.pdf",
+        "outcome": "confirmed",
+        "note": "正式版和 arXiv:2509.24781 为同一成果。饶隽将 EMNLP 2025 研究列入 2024 年华为云实习，华为云导师 Lian Lian 和两位哈工大共同导师均为本篇作者。",
+        "relationIds": [
+          "huawei-seapo-hit-min-zhang",
+          "huawei-seapo-hit-xuebo-liu"
+        ]
+      },
+      {
+        "year": 2025,
+        "title": "APT: Improving Specialist LLM Performance with Weakness Case Acquisition and Iterative Preference Training",
+        "url": "https://aclanthology.org/2025.findings-acl.1079.pdf",
+        "outcome": "confirmed",
+        "note": "正式版与 arXiv:2506.03483 归并。饶隽本人列此篇 ACL 2025 研究为华为云实习成果，华为云导师 Lian Lian 与两位哈工大博士共同导师同篇。",
+        "relationIds": [
+          "huawei-apt-hit-min-zhang",
+          "huawei-apt-hit-xuebo-liu"
+        ]
+      },
+      {
+        "year": 2024,
+        "title": "CommonIT: Commonality-Aware Instruction Tuning for Large Language Models via Data Partitions",
+        "url": "https://aclanthology.org/2024.emnlp-main.561.pdf",
+        "outcome": "existing",
+        "note": "饶隽列此项为华为云实习成果。Lian Lian 同篇署华为云，张民与刘学博同篇署哈工大。",
+        "relationIds": [
+          "huawei-commonit-hit-zhang",
+          "huawei-commonit-hit-liu"
+        ]
+      },
+      {
+        "year": 2024,
+        "title": "Curriculum Consistency Learning for Conditional Sentence Generation",
+        "url": "https://aclanthology.org/2024.emnlp-main.768.pdf",
+        "outcome": "lead",
+        "note": "正式版列饶隽、两位哈工大博士导师及华为云作者 Lian Lian、Shengjun Cheng。首页和公开项目说明未具名披露饶隽或其他在读作者在华为参与这项研究的具体职责。"
+      },
+      {
+        "year": 2023,
+        "title": "Parameter-Efficient and Student-Friendly Knowledge Distillation",
+        "url": "https://doi.org/10.1109/TMM.2023.3321480",
+        "outcome": "lead",
+        "note": "2023 年在线发布，2024 年刊发。饶隽的实习履历列京东探索研究院 2021 年 11 月至 2022 年 4 月项目并注明企业导师丁亮。张民的名录列饶隽自 2023 年 3 月起为其指导的博士生，仍需该段实习期间的校内硕士指导证据。"
+      }
+    ],
+    "note": "先核对与饶隽的 7 篇共同论文，核实两段华为实习成果并区分更早的京东实习。张民的完整论文书目仍在梳理。"
+  },
   "5Q3pYrsAAAAJ": {
     "from": "2023-01-01",
     "through": "2026-11-12",
