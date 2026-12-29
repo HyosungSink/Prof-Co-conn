@@ -35401,7 +35401,9 @@ const facultyPaperAudits = {
       "https://doi.org/10.1145/3637528.3671866",
       "https://arxiv.org/abs/2404.00290",
       "https://arxiv.org/abs/2404.15380",
-      "https://arxiv.org/html/2404.15380v1"
+      "https://arxiv.org/html/2404.15380v1",
+      "https://arxiv.org/abs/2602.11550v1",
+      "https://arxiv.org/html/2602.11550v2"
     ],
     "papers": [
       {
@@ -35443,7 +35445,7 @@ const facultyPaperAudits = {
         "title": "TS-Memory: Plug-and-Play Memory for Time Series Foundation Models",
         "url": "https://doi.org/10.1145/3770855.3817614",
         "outcome": "lead",
-        "note": "梁宇轩列 Sisuo Lyu、Siru Zhong 为其学生；论文列二人共同一作及腾讯 Tiegang Chen、Taiqiang Lv。Siru 的腾讯任职早于港科大（广州）硕士入学时间，尚无公开证据表明任一学生在腾讯参与此项研发。",
+        "note": "2026-02-12 首版和 KDD 正式题录按同篇。原文列 Sisuo Lyu、Siru Zhong 为共同一作，Tiegang Chen、Taiqiang Lv 署腾讯。梁宇轩团队页的主指导学生栏列 Siru Zhong，本人主页列两位博士导师为梁宇轩及 James T. Kwok，并记载在港科大（广州）博士阶段自2025年2月开始。本人将腾讯实习明确列在2021年6–9月，早于本篇首稿多年。Sisuo Lyu 在导师团队页列为往届成员；尚待核对任一学生实际参与这篇论文对应腾讯企业研究的具名职责。",
         "year": 2026
       },
       {
