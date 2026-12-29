@@ -49138,6 +49138,64 @@ const survey = {
         ]
       ],
       "evidence": "同篇首版将滕嘉彦及其博士导师唐杰署为清华大学，将顾晓韬署为智谱 AI。作者项目页明确以项目负责人标记滕嘉彦；其公开履历说明同期在清华读博并在智谱从事视频生成研究。顾晓韬的公开档案确认其自 2023 年起为智谱 AI Lab 研究员。学生对本项企业研究的参与由具名项目负责人记录支持；首版实习脚注标在另一位作者 Zhenxing Zhang 名下。"
+    },
+    {
+      "id": "ant-fedapm-whu-sheng-wang",
+      "paperId": "arxiv:2506.04672",
+      "company": "蚂蚁集团",
+      "team": "OceanBase",
+      "school": "武汉大学",
+      "studentSchool": "武汉大学",
+      "faculty": [
+        "王胜 · Sheng Wang",
+        "武汉大学计算机学院教授及同篇通讯作者。Feiteng Nie的公开学术主页具名列他为博士导师。",
+        "https://cs.whu.edu.cn/info/1019/2445.htm"
+      ],
+      "student": [
+        "Feiteng Nie",
+        "自 2024 年 9 月起在武汉大学读博士。在 FedAPM 首版公开前，他用与本人主页相连的账号提交了论文指定代码库的首个版本，包含实验代码和结果。",
+        "https://github.com/whu-totemdb/FedAPM/commit/ed1d2c9a1ae04b3d102b114a2ac90f94cd7b35e4"
+      ],
+      "advising": [
+        "博士生导师",
+        "Feiteng Nie本人主页明确写明受王胜指导，并列出武汉大学博士起始时间和本篇论文。",
+        "https://niefeiteng.github.io/"
+      ],
+      "employee": [
+        "徐泉清 · Quanqing Xu",
+        "论文署 OceanBase、Ant Group；同期 ACM SIGMOD 议程也列相同企业单位，个人职业档案列为蚂蚁金服高级技术专家。",
+        "https://sg.linkedin.com/in/quanqing-qq-xu-ab4b3921"
+      ],
+      "title": "FedAPM: Federated Learning via ADMM with Partial Model Personalization",
+      "short": "FedAPM",
+      "date": "2025-06-05",
+      "year": 2025,
+      "venue": "KDD 2025",
+      "area": "联邦学习",
+      "paper": "https://doi.org/10.1145/3711896.3736954",
+      "extra": [
+        [
+          "原稿及代码库定位",
+          "https://arxiv.org/html/2506.04672v1"
+        ],
+        [
+          "首次公开日期和作者",
+          "https://arxiv.org/abs/2506.04672v1"
+        ],
+        [
+          "OceanBase 官方论文书目",
+          "https://github.com/oceanbase/publications"
+        ],
+        [
+          "同期 ACM SIGMOD 署名",
+          "https://2025.sigmod.org/program_full_detail.shtml"
+        ],
+        [
+          "王胜主页提供的正式论文 PDF",
+          "https://sheng.whu.edu.cn/papers/25kdd.pdf"
+        ]
+      ],
+      "evidence": "FedAPM 首版列Feiteng Nie、其博士导师王胜及 OceanBase、蚂蚁集团的徐泉清和杨传辉共同署名，OceanBase 公开书目录入这项成果。Feiteng Nie公开履历列明自 2024 年 9 月在武大攻读博士并由王胜指导；由论文链接的 FedAPM 代码库在 2025 年 5 月 28 日登记其提交首个实验实现。作者个人档案另列其蚂蚁实习自 2026 年 11 月开始，本篇的研究参与依据是同项代码提交、合著和企业项目书目。"
     }
   ]
 };

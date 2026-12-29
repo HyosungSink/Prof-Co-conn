@@ -41693,7 +41693,18 @@ const facultyPaperAudits = {
       "https://zsk66.netlify.app/",
       "https://github.com/oceanbase/publications",
       "https://kdd.org/kdd2025/research-track-papers-2/",
-      "https://2024.sigmodconf.hosting.acm.org/program_sigmod.shtml"
+      "https://2024.sigmodconf.hosting.acm.org/program_sigmod.shtml",
+      "https://doi.org/10.1145/3711896.3736954",
+      "https://sheng.whu.edu.cn/papers/25kdd.pdf",
+      "https://arxiv.org/html/2506.04672v1",
+      "https://arxiv.org/abs/2506.04672v1",
+      "https://niefeiteng.github.io/",
+      "https://github.com/whu-totemdb/FedAPM/commit/ed1d2c9a1ae04b3d102b114a2ac90f94cd7b35e4",
+      "https://cs.whu.edu.cn/info/1019/2445.htm",
+      "https://sg.linkedin.com/in/quanqing-qq-xu-ab4b3921",
+      "https://2025.sigmod.org/program_full_detail.shtml",
+      "https://github.com/zsk66/F3KM-MATLAB/commits/main/",
+      "https://github.com/zsk66/F3KM-master/commits/master/"
     ],
     "papers": [
       {
@@ -41763,8 +41774,11 @@ const facultyPaperAudits = {
         "title": "FedAPM: Federated Learning via ADMM with Partial Model Personalization",
         "year": 2025,
         "url": "https://sheng.whu.edu.cn/papers/25kdd.pdf",
-        "note": "KDD 原文及 OceanBase 官方书目列在读博士朱盛坤及武大导师王胜、蚂蚁徐泉清和杨传辉，原文另有蚂蚁科研基金。未见具名资料证明朱在企业参加此项研究；其于 2026 年 7 月双署港理工和 OceanBase 的不同论文不能回推。",
-        "outcome": "lead"
+        "note": "首稿 2025-06-05，KDD 正式 DOI 与 OceanBase 公司书目同题同作。第二作者Feiteng Nie自2024年9月为武汉大学博士生且本人具名列王胜为导师。论文链接的武大实验代码库由Feiteng Nie的账号在2025-05-28提交首个实验实现，与其本人公开学术主页的账户可对应。徐泉清同篇署蚂蚁 OceanBase、同期SIGMOD正式议程同单位且个人职业档案列蚂蚁高级技术专家。由同篇企业项目书目与具名实际贡献确认；后来的2026年11月蚂蚁实习没有作为本项研究证据。第一作者朱盛坤的同期企业项目职责仍独立待核。",
+        "outcome": "confirmed",
+        "relationIds": [
+          "ant-fedapm-whu-sheng-wang"
+        ]
       },
       {
         "title": "On Simplifying Large-Scale Spatial Vectors: Fast, Memory-Efficient, and Cost-Predictable k-means",
@@ -41798,7 +41812,7 @@ const facultyPaperAudits = {
         "title": "F3KM: Federated, Fair, and Fast k-means",
         "year": 2023,
         "url": "https://sheng.whu.edu.cn/papers/24SIGMOD.pdf",
-        "note": "ACM 于 2023-12 先刊、2024 SIGMOD 报告。首作者朱盛坤是武大在读博士，具名导师王胜、彭智勇，企业同篇作者徐泉清等；OceanBase 官方列本篇但未说明朱本人在企业参与此项工作；保留线索。",
+        "note": "ACM 2023 年 12 月先刊，2024 年 SIGMOD 报告。第一作者朱盛坤本人列王胜、彭智勇为武汉大学博士导师，博士学籍自 2023 年 9 月起。本人账号将 MATLAB 和 Scala 两个仓库明确归于本篇；所见 MATLAB 提交多为 2023 年 4 月及以前，Scala 提交在 2022 年 11–12 月，早于该段学籍。原稿列徐泉清等 OceanBase 合著且企业书目列本篇，尚需能与在读阶段对应的具名项目贡献材料。",
         "outcome": "lead"
       },
       {
