@@ -1,5 +1,131 @@
 // Indexed by verified Google Scholar ID so joint appointments share the same audit.
 const facultyPaperAudits = {
+  "tAK5l1IAAAAJ": {
+    "from": "2023-01-01",
+    "through": "2026-11-12",
+    "exhausted": false,
+    "sources": [
+      "https://www.polyu.edu.hk/comp/people/academic-staff/prof-zhang-lei-john/",
+      "https://arxiv.org/html/2604.10103v1",
+      "https://arxiv.org/html/2604.10103v2",
+      "https://github.com/leeruibin/hybrid-forcing/commit/7ef42154f5c528ba1c2c613f4ab3870a882b806b",
+      "https://leeruibin.github.io/assets/Ruibin_Li_CV.pdf",
+      "https://openreview.net/profile?id=~Ruibin_Li1",
+      "https://openreview.net/profile?id=~Tao_Yang18",
+      "https://arxiv.org/html/2608.12107v1"
+    ],
+    "papers": [
+      {
+        "year": 2026,
+        "title": "Long-Horizon Streaming Video Generation via Hybrid Attention with Decoupled Distillation",
+        "url": "https://arxiv.org/html/2604.10103v1",
+        "outcome": "confirmed",
+        "note": "2026-04-11 首版列港理工博士生李锐斌双署港理工和字节、导师张磊同篇、Tao Yang 署字节。本人明确列同期字节流式视频研究职责，并在实习期内于 4 月 2 日完成本论文所链接实现的首个提交。两版归并。"
+      },
+      {
+        "year": 2026,
+        "title": "Avatar-Forever: Decoupled Parallel Training for High-Quality Real-Time Infinite Avatars",
+        "url": "https://arxiv.org/html/2608.12107v1",
+        "outcome": "existing",
+        "note": "首版将字节实习期间完成此项研究的脚注标给李锐斌，港理工导师张磊及字节企业作者同篇。与 Hybrid Forcing 分属两篇，关系已在索引登记。"
+      }
+    ],
+    "note": "已从原文、具名指导档案和项目材料开始逐篇核查，完整书目仍待梳理。"
+  },
+  "zyMJ1V0AAAAJ": {
+    "from": "2023-01-01",
+    "through": "2026-11-12",
+    "exhausted": false,
+    "sources": [
+      "https://homepage.hit.edu.cn/liuting",
+      "https://zeng-yirong.github.io/",
+      "https://zeng-yirong.github.io/en/",
+      "https://aclanthology.org/2025.emnlp-main.701.pdf",
+      "https://github.com/zeng-yirong/iTool",
+      "https://aclanthology.org/2026.acl-long.1204.pdf"
+    ],
+    "papers": [
+      {
+        "year": 2025,
+        "title": "iTool: Reinforced Fine-Tuning with Dynamic Deficiency Calibration for Advanced Tool Use",
+        "url": "https://aclanthology.org/2025.emnlp-main.701.pdf",
+        "outcome": "lead",
+        "note": "EMNLP 正式版列曾屹荣和刘挺署哈工大，华为作者同篇。曾屹荣本人列刘挺为博士导师和 2024 年 9 月至 2026 年 9 月华为小艺实习；本人维护此次论文代码。仍缺将 iTool 具名列入本项华为研究的职责说明。"
+      },
+      {
+        "year": 2026,
+        "title": "TinyJudge: Unverifiable Constraint Alignment via Lightweight Specialist Ensembles",
+        "url": "https://aclanthology.org/2026.acl-long.1204.pdf",
+        "outcome": "existing",
+        "note": "ACL 正式版首页共同第一作者标注包含曾屹荣，明确列华为实习期间完成研究，具名博士导师刘挺与华为作者同篇。关系索引已有该篇。"
+      }
+    ],
+    "note": "已从原文、具名指导档案和项目材料开始逐篇核查，完整书目仍待梳理。"
+  },
+  "UKqaI5IAAAAJ": {
+    "from": "2023-01-01",
+    "through": "2026-11-12",
+    "exhausted": false,
+    "sources": [
+      "https://www.cs.tsinghua.edu.cn/info/1122/6641.htm",
+      "https://dongqian.bj.cn/",
+      "https://searchscience.baidu.com/team.html",
+      "https://arxiv.org/html/2306.02371v1",
+      "https://doi.org/10.1145/3583780.3614923",
+      "https://arxiv.org/html/2309.17078v1",
+      "https://arxiv.org/html/2309.17078v2",
+      "https://github.com/CSQianDong/RLCF"
+    ],
+    "papers": [
+      {
+        "year": 2023,
+        "title": "I3 Retriever: Incorporating Implicit Interaction in Pre-trained Language Models for Passage Retrieval",
+        "url": "https://arxiv.org/html/2306.02371v1",
+        "outcome": "existing",
+        "note": "2023-06-04 首稿与 CIKM 正式版归并。清华在读作者董骞及其博士导师艾清遥与百度检索作者同篇。百度官网列董骞为实习生、Yiding Liu 为搜索研发工程师；本篇的关系已登记。"
+      },
+      {
+        "year": 2023,
+        "title": "Unsupervised Large Language Model Alignment for Information Retrieval via Contrastive Feedback",
+        "url": "https://arxiv.org/html/2309.17078v2",
+        "outcome": "lead",
+        "note": "2023-09-29 首稿与改题的 SIGIR 版归并。董骞与艾清遥、刘奕群、马少平三位具名导师同篇，Yiding Liu 等署百度，董骞本人维护论文所链接的 RLCF 实现。仍缺这项工作在百度的具名研究职责。"
+      }
+    ],
+    "note": "已从原文、具名指导档案和项目材料开始逐篇核查，完整书目仍待梳理。"
+  },
+  "NJOnxh4AAAAJ": {
+    "from": "2023-01-01",
+    "through": "2026-11-12",
+    "exhausted": false,
+    "sources": [
+      "https://www.cs.tsinghua.edu.cn/info/1121/3557.htm",
+      "https://dongqian.bj.cn/",
+      "https://searchscience.baidu.com/team.html",
+      "https://arxiv.org/html/2306.02371v1",
+      "https://doi.org/10.1145/3583780.3614923",
+      "https://arxiv.org/html/2309.17078v1",
+      "https://arxiv.org/html/2309.17078v2",
+      "https://github.com/CSQianDong/RLCF"
+    ],
+    "papers": [
+      {
+        "year": 2023,
+        "title": "I3 Retriever: Incorporating Implicit Interaction in Pre-trained Language Models for Passage Retrieval",
+        "url": "https://arxiv.org/html/2306.02371v1",
+        "outcome": "existing",
+        "note": "2023-06-04 首稿与 CIKM 正式版归并。董骞公开履历具名列刘奕群为博士导师，两人及百度检索员工 Yiding Liu 同篇。学生的百度实习已在官方名录和现有关系记录核对。"
+      },
+      {
+        "year": 2023,
+        "title": "Unsupervised Large Language Model Alignment for Information Retrieval via Contrastive Feedback",
+        "url": "https://arxiv.org/html/2309.17078v2",
+        "outcome": "lead",
+        "note": "2023-09-29 首稿与改题的 SIGIR 版归并。刘奕群和具名受其指导的董骞同篇，与百度作者合著。董骞提交本篇的公开实现；还需证明他在本项百度研究中的具体职责。"
+      }
+    ],
+    "note": "已从原文、具名指导档案和项目材料开始逐篇核查，完整书目仍待梳理。"
+  },
   "vfihrQwAAAAJ": {
     "from": "2023-01-01",
     "through": "2026-11-12",

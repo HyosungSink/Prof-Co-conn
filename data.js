@@ -47,6 +47,26 @@ const survey = {
   ],
   records: [
     {
+      id: 'bytedance-hybridforcing-polyu-lei-zhang',
+      paperId: 'arxiv:2604.10103',
+      company: '字节跳动',
+      team: 'Global Applied ML · 视频生成',
+      school: '香港理工大学',
+      studentSchool: '香港理工大学',
+      faculty: [ '张磊 · Lei Zhang', '香港理工大学电子计算学系讲座教授，同篇署香港理工大学。', 'https://www.polyu.edu.hk/comp/people/academic-staff/prof-zhang-lei-john/' ],
+      employee: [ 'Tao Yang', '公开履历列自 2023 年起任字节跳动研究员，首稿和 4 月修订稿均署字节跳动。', 'https://openreview.net/profile?id=~Tao_Yang18' ],
+      student: [ '李锐斌 · Ruibin Li', '自 2022 年在港理工读博。本人履历列 2025 年 3 月至 2026 年 6 月在字节 Global Applied ML 团队做实时流式视频生成研究；首稿双署港理工和字节跳动。', 'https://leeruibin.github.io/assets/Ruibin_Li_CV.pdf' ],
+      title: 'Long-Horizon Streaming Video Generation via Hybrid Attention with Decoupled Distillation',
+      short: 'Hybrid Forcing',
+      date: '2026-04-11',
+      venue: 'arXiv 预印本',
+      area: '视觉与多模态',
+      paper: 'https://arxiv.org/html/2604.10103v1',
+      extra: [ [ '第一作者公开的项目实现首个提交', 'https://github.com/leeruibin/hybrid-forcing/commit/7ef42154f5c528ba1c2c613f4ab3870a882b806b' ], [ '论文项目页', 'https://leeruibin.github.io/HybridForcing.github.io/' ], [ '署名相同的修订稿', 'https://arxiv.org/html/2604.10103v2' ] ],
+      evidence: '李锐斌在字节 Global Applied ML 负责实时流式视频生成期间，于 2026-04-02 提交了该论文所链接仓库的首版实现。4 月 11 日预印本将他列为港理工、字节双署第一作者，张磊署港理工，Tao Yang 署字节。以这篇论文自己的署名、项目提交及同期研究职责作为依据。',
+      advising: [ '博士导师', '李锐斌的公开履历具名列港理工博士导师张磊；本人学术档案亦列自 2023 年起由张磊指导，并有认证的港理工博士学籍。', 'https://openreview.net/profile?id=~Ruibin_Li1' ]
+    },
+    {
       id: 'kuaishou-genopt-uestc-fan-zhou',
       paperId: 'arxiv:2608.04421',
       company: '快手',
