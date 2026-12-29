@@ -3,7 +3,7 @@ const facultyPaperAudits = {
   "565p6AkAAAAJ": {
     "from": "2023-01-01",
     "through": "2026-11-12",
-    "exhausted": false,
+    "exhausted": true,
     "sources": [
       "https://facultyprofiles.hkust-gz.edu.cn/faculty-personal-page/?id=691",
       "https://xy-zinc.github.io/",
@@ -11,7 +11,16 @@ const facultyPaperAudits = {
       "https://waves.seas.upenn.edu/projects/blinkwise/",
       "https://api.crossref.org/works/10.1145/3711875.3729150",
       "https://api.crossref.org/works/10.1145/3774906.3800488",
-      "https://api.crossref.org/works/10.1126/sciadv.adz7415"
+      "https://api.crossref.org/works/10.1126/sciadv.adz7415",
+      "https://orcid.org/0000-0002-1085-9340",
+      "https://api.crossref.org/works?filter=orcid:0000-0002-1085-9340&rows=100",
+      "https://waves.seas.upenn.edu/publications/",
+      "https://iovs.arvojournals.org/view/journals/iovs/66/8/article-p5351.xml",
+      "https://ieeexplore.ieee.org/abstract/document/10753012",
+      "https://ieeexplore.ieee.org/document/10238023/",
+      "https://ieeexplore.ieee.org/abstract/document/10188017",
+      "https://ieeexplore.ieee.org/document/10188037/",
+      "https://pubmed.ncbi.nlm.nih.gov/37327430/"
     ],
     "papers": [
       {
@@ -40,7 +49,7 @@ const facultyPaperAudits = {
         "title": "Tracking Blink Dynamics and Mental States on Glasses",
         "url": "https://doi.org/10.1145/3711875.3729150",
         "outcome": "no-evidence",
-        "note": "宾夕法尼亚大学公开项目 BlinkWise 和 ACM MobiSys 2025 的同题原作均列 Xin Yang 及同列作者；ACM 登记 6 月 23 日出版、9 月 25 日在线。Crossref 作者单位均为宾夕法尼亚大学，项目页未见范围内企业参与项目的具名说明。"
+        "note": "宾夕法尼亚大学项目页与 ACM MobiSys 2025 的同题原作对应，ACM 登记 6 月 23 日出版、9 月 25 日在线。同年 ARVO 的 Tracking Blink Dynamics on Smart Glasses Using mmWave Radar 为同一 BlinkWise 研究的会议摘要，报告相同的眼镜原型、20 位受试者和 94.4% 的眨眼检测精确率，按同一研究归并。Crossref 作者单位均为宾夕法尼亚大学，未见范围内企业参与项目的具名说明。"
       },
       {
         "year": 2025,
@@ -69,9 +78,44 @@ const facultyPaperAudits = {
         "url": "https://www.nature.com/articles/s41467-023-39850-2",
         "outcome": "no-evidence",
         "note": "Nature Communications 正式稿于 2023-07-19 上线，Xin Yang 署新加坡国立大学。作者单位为高校与科研机构，致谢列新加坡公共科研资助及高校奖学金，未见范围内企业参与。"
+      },
+      {
+        "year": 2024,
+        "title": "Highly Integrated Two-Port Rectenna System for Wirelessly Powering Multisite Autonomous Vascular Implantable Networks",
+        "url": "https://ieeexplore.ieee.org/abstract/document/10753012",
+        "outcome": "no-evidence",
+        "note": "IEEE 正式记录注明 2024-11-14 首发、2025 年 6 月入卷。Xin Yang 署宾夕法尼亚大学，作者页同时列格拉斯哥大学、埃克塞特大学、新加坡国立大学等学术机构。已核出版信息和逐人单位，未见范围内企业署名。"
+      },
+      {
+        "year": 2023,
+        "title": "A Coupling-Robust Sensing System Based on Nonlinear Parity-Time-Symmetry Circuit",
+        "url": "https://ieeexplore.ieee.org/document/10238023/",
+        "outcome": "no-evidence",
+        "note": "2023 IEEE AP-S/USNC-URSI 会议稿，IEEE Xplore 记录 9 月 7 日收录。Chenhui Li、Xin Yang 和 John S. Ho 均署新加坡国立大学。独立 DOI 10.1109/USNC-URSI52151.2023.10238023，与同年的 PRL 文章分列。"
+      },
+      {
+        "year": 2023,
+        "title": "Non-contact mmWave Physiological Sensor in Eyewear Based on Spoof Localized Surface Plasmons",
+        "url": "https://ieeexplore.ieee.org/abstract/document/10188017",
+        "outcome": "no-evidence",
+        "note": "IMS 2023 论文，2023-07-28 收录于 IEEE Xplore。作者页列 Xin Yang 等人署新加坡国立大学、Mingmin Zhao 署宾夕法尼亚大学。该论文采用等离激元传感，和 2025 年 BlinkWise 的眼睑运动研究分列。未见范围内企业参与证据。"
+      },
+      {
+        "year": 2023,
+        "title": "Seatbelt-Embroidered Metamaterials for In-Vehicle Vital Sign Monitoring",
+        "url": "https://ieeexplore.ieee.org/document/10188037/",
+        "outcome": "no-evidence",
+        "note": "IMS 2023 论文，2023-07-28 收录于 IEEE Xplore。Xin Yang 署新加坡国立大学，作者页另列该校与新加坡航空联合实验室。新加坡航空不在本次企业范围，未见目标企业署名。"
+      },
+      {
+        "year": 2023,
+        "title": "Stochastic Exceptional Points for Noise-Assisted Sensing",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/37327430/",
+        "outcome": "no-evidence",
+        "note": "Physical Review Letters 2023-06-02 公开，DOI 10.1103/PhysRevLett.130.227201；出版社登记 Xin Yang 的 ORCID 0000-0002-1085-9340。期刊索引的作者单位为新加坡国立大学、浙江大学、上海科技大学及湖南师范大学，未见目标企业署名。"
       }
     ],
-    "note": "由港科大（广州）个人身份档案、本人书目、Google 学术按年份结果及论文出版来源交叉。已逐篇核对首批八项，余下 IEEE、APS 论文及 ARVO 摘要与会议长文的版本关系仍待核查。"
+    "note": "按本人书目、Google 学术按年份列出的窗口内条目、ORCID 的 11 项作品、Crossref 以本人 ORCID 登记的 9 项作品及宾夕法尼亚大学 WAVES 实验室书目交叉，逐篇核查 2023-01-01 至 2026-11-12 可核对的 13 篇公开论文。ARVO 初步摘要按同一 BlinkWise 工作归并；排除索引中的专利和调查期前的论文。IEEE 整流天线论文按 2024 年首次上线纳入。已核公开书目中未见符合项目口径的校企研究关系。"
   },
   "-ykV7IQAAAAJ": {
     "from": "2023-01-01",
