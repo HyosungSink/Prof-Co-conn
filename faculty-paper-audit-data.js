@@ -1,5 +1,111 @@
 // Indexed by verified Google Scholar ID so joint appointments share the same audit.
 const facultyPaperAudits = {
+  "3IV-UTsAAAAJ": {
+    "from": "2023-01-01",
+    "through": "2026-11-12",
+    "exhausted": true,
+    "sources": [
+      "https://www.cse.cuhk.edu.hk/people/faculty/jimmy-ho-man-lee/",
+      "https://www.cse.cuhk.edu.hk/%7Ejlee/newPubl.html",
+      "https://dblp.org/pid/l/JimmyHoManLee",
+      "https://orcid.org/0000-0001-9526-5850",
+      "https://scholar.google.com/citations?hl=en&user=3IV-UTsAAAAJ&view_op=list_works&sortby=pubdate&pagesize=100",
+      "https://doi.org/10.4230/LIPIcs.CP.2023.2"
+    ],
+    "papers": [
+      {
+        "year": 2025,
+        "title": "Transition Dominance in Domain-Independent Dynamic Programming",
+        "url": "https://doi.org/10.4230/LIPIcs.CP.2025.5",
+        "outcome": "no-evidence",
+        "note": "CP 会议正式页列港中大、多伦多大学、日本国立情报学研究所和莫纳什大学。公开资助栏列高校与政府科研经费，未见可确认的范围内企业关系。"
+      },
+      {
+        "year": 2024,
+        "title": "Multi-Stage Predict+Optimize for (Mixed Integer) Linear Programs",
+        "url": "https://www.cse.cuhk.edu.hk/%7Ejlee/publ/24/neurIPS24multiStageP+O.pdf",
+        "outcome": "no-evidence",
+        "note": "NeurIPS 2024 正式论文首页列港中大、加州大学戴维斯分校和莫纳什大学。按正式书目单独登记，与 2023 年 Two-Stage 为不同研究。"
+      },
+      {
+        "year": 2024,
+        "title": "Indoor Hydroponics Robot System for Automated Seeding and Logistics",
+        "url": "https://www.cse.cuhk.edu.hk/%7Ejlee/publ/24/icca24VMOrobots.pdf",
+        "outcome": "no-evidence",
+        "note": "教师书目与 IEEE DOI 10.1109/ICCA62789.2024.10591918 对应，四位作者均署港中大。原文说明在香港的水培研发中心运行项目，所见披露未提供范围内企业作者或具名职责。"
+      },
+      {
+        "year": 2023,
+        "title": "Two-Stage Predict+Optimize for Mixed Integer Linear Programs with Unknown Parameters in Constraints",
+        "url": "https://arxiv.org/html/2311.08022v1",
+        "outcome": "no-evidence",
+        "note": "NeurIPS 会录将 Mixed Integer Linear Programs 简写作 MILPs，作者和作品相同。首版列港中大、威斯康星大学麦迪逊分校，致谢列公开科研资助。"
+      },
+      {
+        "year": 2023,
+        "title": "Exploiting Functional Constraints in Automatic Dominance Breaking for Constraint Optimization",
+        "url": "https://www.cse.cuhk.edu.hk/%7Ejlee/publ/23/jair23ExploitFunctConstr.pdf",
+        "outcome": "no-evidence",
+        "note": "JAIR 正式题录 DOI 10.1613/jair.1.14714。原文首页分别列 Jimmy H. M. Lee 署港中大、Allen Z. Zhong 署莫纳什大学。"
+      },
+      {
+        "year": 2023,
+        "title": "Automatic Generation of Dominance Breaking Nogoods for a Class of Constraint Optimization Problems",
+        "url": "https://www.cse.cuhk.edu.hk/%7Ejlee/publ/23/aij23AutoDomBreak.pdf",
+        "outcome": "no-evidence",
+        "note": "期刊 DOI 10.1016/j.artint.2023.103974。公开全文首页两名作者均署港中大，出版登记列香港大学教育资助委员会及研究资助局资助。"
+      },
+      {
+        "year": 2023,
+        "title": "Branch & Learn with Post-hoc Correction for Predict+Optimize with Unknown Parameters in Constraints",
+        "url": "https://arxiv.org/html/2303.06698v1",
+        "outcome": "no-evidence",
+        "note": "首稿与 CPAIOR 正式版 DOI 10.1007/978-3-031-33271-5_18 归并。首稿列港中大和威斯康星大学麦迪逊分校，致谢列公开科研资助。"
+      },
+      {
+        "year": 2023,
+        "title": "Finding Good Partial Assignments during Restart-Based Branch and Bound Search",
+        "url": "https://www.cse.cuhk.edu.hk/%7Ejlee/publ/23/aaai23goodPartAsgn.pdf",
+        "outcome": "no-evidence",
+        "note": "AAAI 正式 DOI 10.1609/aaai.v37i4.25518，论文首页列 Hongbo Li 署东北师范大学，Jimmy H. M. Lee 署港中大。"
+      },
+      {
+        "year": 2023,
+        "title": "Predict+Optimize for Packing and Covering LPs with Unknown Parameters in Constraints",
+        "url": "https://www.cse.cuhk.edu.hk/%7Ejlee/publ/23/aaai23PplusO.pdf",
+        "outcome": "no-evidence",
+        "note": "AAAI 正式 DOI 10.1609/aaai.v37i4.25513，正式稿的作者单位为港中大与威斯康星大学麦迪逊分校。"
+      }
+    ],
+    "note": "以港中大教师本人书目和 DBLP 交叉确认 9 篇研究论文，归并两组预印本与会议版。另核 CP 邀请报告条目为单人教学演讲摘要。Google 学术的近期书目包含暗物质和临床研究等同名条目，归属以校方书目和期刊正式署名为准。"
+  },
+  "tvFekxwAAAAJ": {
+    "from": "2023-01-01",
+    "through": "2026-11-12",
+    "exhausted": false,
+    "sources": [
+      "https://research.monash.edu/en/persons/peter-stuckey/",
+      "https://dblp.org/pid/s/PeterJStuckey",
+      "https://www.cse.cuhk.edu.hk/%7Ejlee/newPubl.html"
+    ],
+    "papers": [
+      {
+        "year": 2025,
+        "title": "Transition Dominance in Domain-Independent Dynamic Programming",
+        "url": "https://doi.org/10.4230/LIPIcs.CP.2025.5",
+        "outcome": "no-evidence",
+        "note": "正式页列 Peter J. Stuckey 署莫纳什大学。其余四位同篇作者署多伦多大学、日本国立情报学研究所、香港中文大学或莫纳什大学。所列资助为高校与政府科研经费。"
+      },
+      {
+        "year": 2024,
+        "title": "Multi-Stage Predict+Optimize for (Mixed Integer) Linear Programs",
+        "url": "https://www.cse.cuhk.edu.hk/%7Ejlee/publ/24/neurIPS24multiStageP+O.pdf",
+        "outcome": "no-evidence",
+        "note": "正式论文首页列 Peter J. Stuckey 署莫纳什大学，其他作者署港中大或加州大学戴维斯分校。未见可确认的范围内企业关系。"
+      }
+    ],
+    "note": "已从两篇与港中大教师共同发表的论文开始核查，完整书目仍在梳理。"
+  },
   "JYe-E_wAAAAJ": {
     "from": "2023-01-01",
     "through": "2026-11-12",
