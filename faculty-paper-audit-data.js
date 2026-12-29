@@ -1,5 +1,69 @@
 // Indexed by verified Google Scholar ID so joint appointments share the same audit.
 const facultyPaperAudits = {
+  "Yq5vG04AAAAJ": {
+    "from": "2023-01-01",
+    "through": "2026-11-12",
+    "exhausted": false,
+    "sources": [
+      "https://sds.cuhk.edu.cn/en/teacher/947",
+      "https://cosmital.github.io/publications/",
+      "https://scholar.google.com/citations?user=Yq5vG04AAAAJ&hl=en&view_op=list_works&sortby=pubdate&pagesize=100",
+      "https://openreview.net/profile?id=~Mohamed_Chiheb_Yaakoubi1",
+      "https://openreview.net/profile?id=~Malik_Tiomoko1"
+    ],
+    "papers": [
+      {
+        "year": 2026,
+        "title": "A Central Limit Theorem for Regularized M-Estimators",
+        "url": "https://arxiv.org/abs/2608.15034",
+        "outcome": "no-evidence",
+        "note": "2026 年 8 月首发，Cosme Louart 为唯一作者。"
+      },
+      {
+        "year": 2026,
+        "title": "Characterization of Gaussian Universality Breakdown in High-Dimensional Empirical Risk Minimization",
+        "url": "https://openreview.net/forum?id=UHQDfvZBFi",
+        "outcome": "lead",
+        "note": "ICML 正式题录与 arXiv:2604.03146 为同一论文。首稿署名和 OpenReview 认证机构档案确认 Mohamed Chiheb Yaakoubi 自 2026 年在香港中文大学（深圳）读博。Cosme Louart 同篇署该校，廖振宇同篇署华中科技大学。Malik Tiomoko 同篇署华为诺亚巴黎实验室，公开履历列华为研究员。还缺具名博士指导及学生参与本项华为研究的直接披露。"
+      },
+      {
+        "year": 2026,
+        "title": "High-Dimensional Analysis of Bootstrap Ensemble Classifiers",
+        "url": "https://openreview.net/forum?id=HRNBXXmTwh",
+        "outcome": "no-evidence",
+        "note": "AISTATS 正式论文与 2025 年首发的 arXiv:2505.14587 为同一工作。论文作者单位列华为诺亚巴黎实验室、法国 Télécom SudParis、阿联酋 TII、Fraunhofer HHI、阿尔托大学及 Cosme Louart 的港中大校方署名。未找到同篇范围内高校在读学生。"
+      },
+      {
+        "year": 2025,
+        "title": "Generalization in Representation Models via Random Matrix Theory: Application to Recurrent Networks",
+        "url": "https://arxiv.org/html/2511.02401",
+        "outcome": "no-evidence",
+        "note": "Yessin Moakher 同篇署法国 École Polytechnique 和巴黎华为诺亚，Malik Tiomoko 署华为诺亚。其他作者为港中大（深圳）的 Cosme Louart 与华中科技大学的廖振宇。未找到同篇范围内高校在读学生。"
+      },
+      {
+        "year": 2025,
+        "title": "A Random Matrix Perspective of Echo State Networks: From Precise Bias–Variance Characterization to Optimal Regularization",
+        "url": "https://arxiv.org/abs/2509.22011",
+        "outcome": "no-evidence",
+        "note": "2025 年 9 月独立公开题录，作者与 arXiv:2511.02401 相同，题目和研究范围不同。两版均未找到范围内高校在读学生参与的证据。"
+      },
+      {
+        "year": 2024,
+        "title": "Analysing Multi-Task Regression via Random Matrix Theory with Application to Time Series Forecasting",
+        "url": "https://proceedings.neurips.cc/paper_files/paper/2024/hash/d06c529fe328638e6ce420b89999f636-Abstract-Conference.html",
+        "outcome": "no-evidence",
+        "note": "正式论文与 arXiv:2406.10327 同篇。另查 2024 年精简研讨会版本 Enhancing Multivariate Time Series Forecasting via Multi-Task Learning and Random Matrix Theory。正式首稿第一作者 Romain Ilbert 署法国巴黎的 LIPADE，华为研究人员同篇署诺亚巴黎实验室，范围内高校署名为港中大（深圳）的 Cosme Louart。未找到同篇范围内高校在读学生。"
+      },
+      {
+        "year": 2024,
+        "title": "A calculus of scalar maximally monotone operators for aggregation and tail control",
+        "url": "https://arxiv.org/abs/2402.08206",
+        "outcome": "no-evidence",
+        "note": "首版题为 Operation with concentration inequalities and Conjugate of parallel sum，同一 arXiv 编号归并。Cosme Louart 为唯一作者。"
+      }
+    ],
+    "note": "已比对本人论文页、Google 学术目录及上述正式出处。arXiv:2601.03518 已撤回，学位论文及首发不在时间窗口内的预印本未计入。Google 学术另列 A Non-Universal Convex Non-Gaussian Min–Max Theorem and Its Implications for High-Dimensional ML，尚待核对独立公开出处及版本归属。"
+  },
   "os5vAPsAAAAJ": {
     "from": "2023-01-01",
     "through": "2026-11-12",
@@ -4787,6 +4851,7 @@ const facultyPaperAudits = {
       "https://www.icaigc.org/2023.html",
       "https://xiefan-guo.github.io/i4vgen/",
       "https://arxiv.org/html/2507.22604",
+      "https://xiefan-guo.github.io/shortft/",
       "https://xiefan-guo.github.io/papers.html",
       "https://arxiv.org/html/2404.04650",
       "https://xiefan-guo.github.io/initno/",
@@ -4804,7 +4869,7 @@ const facultyPaperAudits = {
         "title": "ShortFT: Diffusion Model Alignment via Shortcut-based Fine-Tuning",
         "url": "https://arxiv.org/html/2507.22604",
         "outcome": "lead",
-        "note": "学生、导师与企业作者已确定；还需找到郭谢帆在阿里巴巴实习期间参与本篇的具名说明。"
+        "note": "已核郭谢帆的 ICCV 2025 论文目录和本人 ShortFT 项目页。arXiv 首稿只列北航单位，致谢列国家重点研发计划。作者参与另一项阿里巴巴研究 I4VGen 的披露不能证明本项的企业职责。仍缺本篇的具名企业研究贡献。"
       },
       {
         "title": "InitNO: Boosting Text-to-Image Diffusion Models via Initial Noise Optimization",
