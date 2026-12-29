@@ -5017,7 +5017,9 @@ const facultyPaperAudits = {
       "https://cs.whu.edu.cn/info/1019/2892.htm",
       "https://www.qihuangzhong.top/",
       "https://www.qihuangzhong.top/publication.html",
-      "https://liamding.cc/"
+      "https://liamding.cc/",
+      "https://arxiv.org/html/2606.01099v1",
+      "https://doi.org/10.1145/3770855.3818446"
     ],
     "papers": [
       {
@@ -5067,6 +5069,13 @@ const facultyPaperAudits = {
         "url": "https://doi.org/10.1109/TASLP.2023.3290431",
         "outcome": "lead",
         "note": "两位导师、京东作者均具名；首发时学生尚在京东实习期间，仍需补同一项目的具体参与证据。"
+      },
+      {
+        "year": 2026,
+        "title": "MiCU: End-to-End Smart Home Command Understanding with Large Language Model",
+        "url": "https://arxiv.org/html/2606.01099v1",
+        "outcome": "no-evidence",
+        "note": "2026-05-31 首版列杜博署武大计算机学院。首作者 Haowei Han 在小米实习期间完成本研究，并有四名小米作者；致谢列武汉大学与金山联合实验室。小米和金山均超出本次调查的公司范围，原文未见范围内企业参与。"
       }
     ],
     "note": "先核对钟起煌在京东探索研究院期间的论文。教师名录所列范围内的完整论文清单还有待梳理。"
@@ -7244,7 +7253,11 @@ const facultyPaperAudits = {
       "https://github.com/wyx11112/SGDC",
       "https://github.com/wyx11112/SGDC/commit/55be89e0abc8dc6e6cb5705177c4600622552f4b",
       "https://aclanthology.org/2026.emnlp-industry.16/",
-      "https://orcid.org/0009-0004-7345-8837"
+      "https://orcid.org/0009-0004-7345-8837",
+      "https://arxiv.org/html/2602.22580v1",
+      "https://doi.org/10.1145/3788853.3803085",
+      "https://openreview.net/profile?id=~Yuhao_Lin5",
+      "https://arxiv.org/html/2606.01099v1"
     ],
     "papers": [
       {
@@ -7273,7 +7286,7 @@ const facultyPaperAudits = {
         "url": "https://arxiv.org/abs/2511.14227",
         "year": 2025,
         "outcome": "no-evidence",
-        "note": "论文原文显示小米相关团队；小米不是本次调查的 14 家企业之一。未发现范围内企业署名。"
+        "note": "2026-05-31 首版将江佳伟列为武大计算机学院通讯作者，具名注明 Haowei Han 在小米实习期间完成本研究。四名小米作者同篇，致谢列武汉大学与金山联合实验室。两家公司均超出调查范围，首版未见范围内企业参与。"
       },
       {
         "title": "Rethinking Positional Encoding and Interaction Granularity for CTR Prediction",
@@ -7333,10 +7346,10 @@ const facultyPaperAudits = {
       },
       {
         "title": "FuxiShuffle: An Adaptive and Resilient Shuffle Service for Distributed Data Processing on Alibaba Cloud",
-        "url": "https://arxiv.org/abs/2602.22580",
+        "url": "https://arxiv.org/html/2602.22580v1",
         "year": 2026,
         "outcome": "lead",
-        "note": "SIGMOD 作者表明确武大林宇豪、阿里云员工与通讯江佳伟；正式版影印本的首页脚注具名确认学生在阿里云实研。武大两院新闻证实林宇豪参加江佳伟和洪亮指导的竞赛，也记录了在读身份。这些材料只证实特定竞赛的团队指导；还缺研究期论文或学位导师的直接证据。"
+        "note": "2026-02-26 首版及 SIGMOD 工业赛道名录均列武大林宇豪、江佳伟和 Zhipeng Tang 等八位阿里云作者。林宇豪的认证档案列 2024 至 2029 年武大博士学籍，具名列江佳伟为博士导师。首版未见林宇豪个人企业职责的具名声明，ACM 正式全文本次未能复核。保留待核，需取得正式原文或项目资料补齐该项证据。"
       },
       {
         "title": "DM-RAG: Enhancing User Support in Dameng Databases with Retrieval-Augmented Generation",
@@ -54297,6 +54310,8 @@ const facultyPaperAudits = {
       "https://arxiv.org/abs/2601.09239v3",
       "https://arxiv.org/html/2601.09239v6",
       "https://github.com/discrete-speech/DSA-Tokenizer",
+      "https://github.com/Hanlin1004",
+      "https://github.com/discrete-speech/DSA-Tokenizer/commits?author=Hanlin1004",
       "https://iscslp.org/2026/ISCSLP2026_Program_Book.pdf",
       "https://arxiv.org/abs/2608.16235",
       "https://arxiv.org/pdf/2608.16235v2",
@@ -54664,7 +54679,7 @@ const facultyPaperAudits = {
         "title": "DSA-Tokenizer: Disentangled Semantic-Acoustic Tokenization via Flow Matching-based Hierarchical Fusion",
         "url": "https://arxiv.org/abs/2601.09239",
         "outcome": "lead",
-        "note": "2026-01-14 首版首页注明张瀚霖在华为实习期间完成工作。港城大名录确认其全日制博士身份，宋林琦为同篇通讯作者，Daxin Tan、Haochen Tan 等署华为 Leibniz。汪建平在 1 月前两版署名，5 月 26 日第三版和 6 月 7 日第六版均未列其名。项目公开仓库的引用与第六版署名一致，仍缺宋林琦对张瀚霖的同期具名指导来源。",
+        "note": "2026-01-14 首版首页注明张瀚霖在华为实习期间完成工作。港城大名录确认其全日制博士身份，宋林琦为同篇通讯作者，Daxin Tan、Haochen Tan 等署华为 Leibniz。张瀚霖本人代码主页列港城大，项目仓库列其账号为提交者。汪建平在 1 月前两版署名，5 月 26 日第三版和 6 月 7 日第六版均未列其名。仍缺同篇高校教师对张瀚霖的同期具名指导来源。",
         "year": 2026
       },
       {
