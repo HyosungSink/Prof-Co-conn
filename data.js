@@ -47,6 +47,26 @@ const survey = {
   ],
   records: [
     {
+      id: 'kuaishou-genopt-uestc-fan-zhou',
+      paperId: 'arxiv:2608.04421',
+      company: '快手',
+      team: 'Kuaishou Technology',
+      school: '电子科技大学',
+      studentSchool: '电子科技大学',
+      faculty: [ '周帆 · Fan Zhou', '电子科技大学信息与软件工程学院教授、研究生导师，同篇署电子科技大学。', 'https://sise.uestc.edu.cn/info/1035/9375.htm' ],
+      employee: [ 'Wenzheng Shu', '同篇作者署快手并使用快手单位邮箱。其公开档案列自 2025 年起在快手任研究员，机构已验证。', 'https://openreview.net/profile?id=~Wenzheng_Shu1' ],
+      student: [ '陈格格 · Gege Chen', '本人档案列 2023 至 2026 年为电子科技大学信息与软件工程学院硕士生。首稿具名注明在快手实习期间完成本研究。', 'https://openreview.net/profile?id=~Gege_Chen1' ],
+      title: 'Generative Optimization for Incentivized Advertising with Global Level Constraints',
+      short: 'GenOpt',
+      date: '2026-08-05',
+      venue: 'KDD 2026',
+      area: '推荐与检索',
+      paper: 'https://arxiv.org/html/2608.04421v1',
+      extra: [ [ 'ACM 正式版', 'https://doi.org/10.1145/3770855.3818423' ], [ '周帆的公开学术档案', 'https://openreview.net/profile?id=~Fan_Zhou11' ], [ '学生的 ORCID', 'https://orcid.org/0009-0003-4777-2841' ] ],
+      evidence: '2026-08-05 首版明确标注陈格格在快手实习期间完成这项研究，并将陈格格及周帆署为电子科技大学、Wenzheng Shu 署为快手。陈格格的档案列出当期硕士学籍及具名导师，另列其于 2026 年转任快手研究员。实习起止月未公开。ACM 卷期于 2026-08-08 出版，同一论文计一次。',
+      advising: [ '学术指导', '陈格格的公开档案将 Fan Zhou 列入导师栏，指导区间为 2023 至 2026 年，与档案所列电子科技大学硕士在读区间一致。该条目链接至与周帆校方主页一致的本人档案。', 'https://openreview.net/profile?id=~Gege_Chen1' ]
+    },
+    {
       id: 'alibaba-swe-ci-sysu-chuan-chen',
       paperId: 'arxiv:2603.03823',
       company: '阿里巴巴',

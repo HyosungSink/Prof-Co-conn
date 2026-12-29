@@ -13782,6 +13782,10 @@ const facultyPaperAudits = {
       "https://sites.google.com/view/intelligent-computing-lab/people",
       "https://doi.org/10.1145/3770855.3818423",
       "https://arxiv.org/html/2608.04421v1",
+      "https://openreview.net/profile?id=~Gege_Chen1",
+      "https://openreview.net/profile?id=~Fan_Zhou11",
+      "https://openreview.net/profile?id=~Wenzheng_Shu1",
+      "https://orcid.org/0009-0003-4777-2841",
       "https://faculty.uestc.edu.cn/zhoufan/zh_CN/xsxx/169317/list/index.htm",
       "http://faculty.uestc.edu.cn/zhoufan/zh_CN/index.htm"
     ],
@@ -13790,8 +13794,8 @@ const facultyPaperAudits = {
         "title": "Generative Optimization for Incentivized Advertising with Global Level Constraints",
         "url": "https://arxiv.org/html/2608.04421v1",
         "year": 2026,
-        "outcome": "lead",
-        "note": "KDD 同题论文的 2026-08-05 作者公开稿首页明确陈格格以电子科技大学署名并在快手实习完成本研究；同篇企业作者署快手，电子科大周帆、Wenxin Tai 署该校。实验室公开名录列陈格格自 2023 年起为软件工程硕士生，但导师栏列多位教师。周帆校方主页确认其教授及导师身份，校方学生栏目未显示具名记录。仍缺与研究时段对应的陈格格个人指导或联培材料。"
+        "outcome": "confirmed",
+        "note": "2026-08-05 首版首页具名注明电子科大硕士生陈格格在快手实习完成这项研究，周帆、快手研究员 Wenzheng Shu 同篇署名。陈格格本人档案中，2023 至 2026 年的电子科技大学硕士学籍与周帆的具名指导区间一致。Wenzheng Shu 的快手机构已验证，任期自 2025 年起。ACM 正式版和预印本合计一条。"
       },
       {
         "title": "Reward Balancing Revisited: Enhancing Offline Reinforcement Learning for Recommender Systems",
