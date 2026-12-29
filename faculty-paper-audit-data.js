@@ -3078,7 +3078,12 @@ const facultyPaperAudits = {
       "https://arxiv.org/abs/2510.18573v1",
       "https://openreview.net/profile?id=~Jiayan_Teng1",
       "https://openreview.net/profile?id=~Xiaotao_Gu1",
-      "https://openreview.net/forum?id=l8PM2RukoP"
+      "https://openreview.net/forum?id=l8PM2RukoP",
+      "https://arxiv.org/abs/2609.39692",
+      "https://arxiv.org/pdf/2609.39692v1",
+      "https://github.com/CriliasMiller/GFD-OPD",
+      "https://openreview.net/forum?id=rkcUMqhFai",
+      "https://openreview.net/profile?id=~wenxu_wu1"
     ],
     "papers": [
       {
@@ -3092,10 +3097,11 @@ const facultyPaperAudits = {
         ]
       },
       {
-        "title": "GFD-OPD",
-        "url": "https://arxiv.org/abs/2609.39692",
+        "title": "GFD-OPD: Guidance-Folded On-Policy Distillation of Diffusion Models Across Scales",
+        "url": "https://arxiv.org/pdf/2609.39692v1",
+        "year": 2026,
         "outcome": "lead",
-        "note": "学生与导师可对应，尚未找到可归属这一篇的企业实研材料。"
+        "note": "arXiv 首版于 2026-09-30 公开，ICLR 2027 投稿后撤回。PDF 首页分别标注共同一作：合工大 Zhenxing Zhang 的脚注说明在智谱实习时完成本研究，清华 Jiayan Teng 的脚注说明其为技术负责人。Jiayan Teng 自 2024 年 12 月起在清华读博，具名导师唐杰与他同篇。Wenxu Wu 是原稿唯一署智谱的作者，但列有这篇论文的本人 OpenReview 履历记载自 2024 年起为字节跳动研究员，研究期间在智谱的正式任职仍待独立来源核实。"
       },
       {
         "title": "ProcVLM: Learning Procedure-Grounded Progress Rewards for Robotic Manipulation",
@@ -48548,10 +48554,14 @@ const facultyPaperAudits = {
       "https://dblp.uni-trier.de/pid/228/6822.html",
       "https://orcid.org/0000-0002-9810-7599",
       "https://arxiv.org/html/2604.11056v1",
+      "https://arxiv.org/html/2604.11056v2",
       "https://arxiv.org/html/2511.09171",
       "https://arxiv.org/html/2510.07888",
       "https://yzhangee.github.io/group/",
       "https://ieeexplore.ieee.org/document/9950536/",
+      "https://api.crossref.org/works/10.1109/TIT.2022.3222231",
+      "https://www.jmlr.org/papers/v25/22-1088.html",
+      "https://arxiv.org/abs/2202.04294",
       "https://facultyprofiles.hkust-gz.edu.cn/faculty-personal-page?id=453",
       "https://zixinzh.github.io/homepage/cv/cv_zixin_zhong_2024_08_04_eng_github.pdf",
       "https://extend-lab.com/insights/learning-communication-efficient-protocols-in-marl/",
@@ -48564,7 +48574,7 @@ const facultyPaperAudits = {
         "title": "Where Hindsight Credit Can Reside: A Signed-Capacity View of Token Updates in RLVR",
         "url": "https://arxiv.org/abs/2604.11056",
         "outcome": "lead",
-        "note": "同一 arXiv ID v1 原题 Rethinking Token-Level Credit Assignment in RLVR；v2 具名华为 Zhuo Zheng、Qihong Lin。首作者 Yuhang He 与 Haodong Wu 等是同篇 Yongqi Zhang 的港科广组员，尚无同篇在华为实研证据，也未核实由钟梓昕具名指导。"
+        "note": "2026-04-13 的 arXiv 首稿题为 Rethinking Token-Level Credit Assignment in RLVR。2026-05-26 的同编号修订版明确列出华为 Zhuo Zheng、Qihong Lin，修订日期在调查截止前。首作者 Yuhang He 与 Haodong Wu 等是同篇 Yongqi Zhang 的港科广组员，仍待核实学生在该项华为研究中的具名职责及钟梓昕的具名指导关系。"
       },
       {
         "year": 2026,
@@ -48630,7 +48640,7 @@ const facultyPaperAudits = {
         "note": "IEEE 最终 PDF 为 2026-08-03 刊出，三位作者均署港科广。采用 IEI、SEI、TEI 的完整多轮框架，与 arXiv 2511.09171 同篇，同组另有独立 RLJ 记录；2025-10-09 预研稿 2510.07888 虽多 Sixi Cheng 与新加坡科技设计大学署名，核心实验和指标由这两篇正式作品覆盖，无需另计。"
       }
     ],
-    "note": "按学校履历、本人科研书目和简历、DBLP 快照、港科广合作者实验室及出版社交叉。排除另一 ORCID 的两篇沈阳自动化所研究；Springer NCAA 2024 糖尿病文本以及 NCAA 2026 SCRROM 会议项目均为华南师大合作簇，前者作者署华南师大，后者仅检出会议议程，未见本人同一性证据。两篇 IEEE 期刊分别记 2023 卷期和 2022 先行稿。"
+    "note": "按学校履历、本人科研书目和简历、DBLP 快照、港科广合作者实验室及出版社交叉。排除另一 ORCID 的两篇沈阳自动化所研究；Springer NCAA 2024 糖尿病文本及 NCAA 2026 SCRROM 属华南师大合作簇，未见本人同一性证据。Optimal Clustering with Bandit Feedback 虽于 2024 年刊于 JMLR，同题同作者预印本已于 2022-02-09 公开，超出调查期。IEEE 9950536 对应 Almost Optimal Variance-Constrained Best Arm Identification，DOI 10.1109/TIT.2022.3222231 于 2022-11-14 注册，卷期为 2023 年 4 月，Crossref 没有单列在线公开日，仍待核对原始出版日期。"
   },
   "y0lN_XsAAAAJ": {
     "from": "2023-01-01",
@@ -70627,7 +70637,9 @@ const facultyPaperAudits = {
       "https://arxiv.org/abs/2609.34784",
       "https://arxiv.org/html/2609.34784v1",
       "https://arxiv.org/abs/2610.13088",
-      "https://arxiv.org/html/2610.13088v1"
+      "https://arxiv.org/html/2610.13088v1",
+      "https://openreview.net/forum?id=VN4dhrI42d",
+      "https://openreview.net/forum?id=UHAOP8Gc7N"
     ],
     "papers": [
       {
@@ -70837,7 +70849,7 @@ const facultyPaperAudits = {
         "year": 2026,
         "title": "Focusing: View-Consistent Sparse Voxels for Efficient 3D VAE Training",
         "url": "https://proceedings.mlr.press/v306/chen26cn.html",
-        "note": "ICML 2026 正式稿署陈序辉为软件所、国科大和字节跳动共同一作，字节焦少慧同篇；以深度剔除潜在体素训练三维 VAE。软件所 2020 录取及王文成国科大导师页证明王文成是正式博士导师；侯飞与王文成曾共同指导陈序辉参与另一个 SparseMC 赛事，不足以确立本篇侯飞正式指导。尚缺字节方面对陈序辉在本项目参与方式的具名说明，双署名不足以确认。较早匿名 ICLR 稿与方法相同、确切公开日待查。",
+        "note": "ICML 2026 正式稿署陈序辉为软件所、国科大和字节跳动共同一作，字节焦少慧同篇；以深度剔除潜在体素训练三维 VAE。软件所 2020 录取及王文成国科大导师页证明王文成是正式博士导师；侯飞与王文成曾共同指导陈序辉参与另一个 SparseMC 赛事，不足以确立本篇侯飞正式指导。尚缺字节方面对陈序辉在本项目参与方式的具名说明，双署名不足以确认。ICLR 2026 投稿页名录与正式稿七位作者顺序相同，题名及潜在体素剔除方法一致；页面登记 2025-09-19 投稿，首次向公众开放的日期待核。PMLR 所链接的 ICML 页面明确自 2026-06-25 对所有人可见，两版只计一篇。",
         "outcome": "lead"
       },
       {
@@ -70944,6 +70956,8 @@ const facultyPaperAudits = {
       "https://doi.org/10.1145/3829340.3842222",
       "https://dblp.org/pid/25/3415-1",
       "https://proceedings.mlr.press/v306/chen26cn.html",
+      "https://openreview.net/forum?id=VN4dhrI42d",
+      "https://openreview.net/forum?id=UHAOP8Gc7N",
       "https://www.tandfonline.com/doi/full/10.1080/13658816.2023.2284908"
     ],
     "papers": [
@@ -71092,7 +71106,7 @@ const facultyPaperAudits = {
         "url": "https://proceedings.mlr.press/v306/chen26cn.html",
         "year": 2026,
         "outcome": "lead",
-        "note": "ICML2026正式PMLR条目列王文成为作者，深度剔除潜在体素的view-consistent sparse-voxel VAE训练。重读国科大具名导师页，陈序辉为王文成现指导博士；沿用同篇侯飞审计中已记录的正式稿双署名事实：陈序辉署软件所/UCAS/字节且与具名字节作者合作，但未找到字节对其本项实习/参与方式的具名证据，故仅线索，不迁移其他项目指导或将双署名直接确证。较早匿名ICLR版本同一研究，首次公开日仍待核；本项2026为已核正式发表年份，不能凭此宣布版本闭合。"
+        "note": "ICML2026正式PMLR条目列王文成为作者，深度剔除潜在体素的view-consistent sparse-voxel VAE训练。重读国科大具名导师页，陈序辉为王文成现指导博士；沿用同篇侯飞审计中已记录的正式稿双署名事实：陈序辉署软件所/UCAS/字节且与具名字节作者合作，但未找到字节对其本项实习/参与方式的具名证据，故仅线索，不迁移其他项目指导或将双署名直接确证。ICLR 2026 投稿页名录与正式稿七位作者顺序相同，题名及潜在体素剔除方法一致；页面登记 2025-09-19 投稿，首次向公众开放的日期待核。PMLR 所链接的 ICML 页面明确自 2026-06-25 对所有人可见，两版只计一篇。"
       },
       {
         "title": "Hexagon-based adaptive hierarchies for efficient point-in-spherical-polygon tests on GPUs",
