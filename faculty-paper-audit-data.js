@@ -9171,9 +9171,17 @@ const facultyPaperAudits = {
       "https://arxiv.org/pdf/2407.01085v1",
       "https://github.com/LucaOne",
       "https://deepspatial2024.github.io/",
-      "https://arxiv.org/abs/2512.22972v1"
+      "https://arxiv.org/abs/2512.22972v1",
+      "https://jingliangli.com/affordance-survey/"
     ],
     "papers": [
+      {
+        "title": "From Passive Perception to Active Interaction: A Survey of Affordance Learning for Embodied AI",
+        "url": "https://www.preprints.org/manuscript/202610.0392",
+        "year": 2026,
+        "outcome": "no-evidence",
+        "note": "2026-10-07 公开的预印本列熊辉为通讯作者，署港科广，与同篇作者丁方强同校。原稿机构页列各作者署高校，未见调查范围内企业具名参与。"
+      },
       {
         "title": "Wavelet-based Multi-View Fusion of 4D Radar Tensor and Camera for Robust 3D Object Detection",
         "url": "https://arxiv.org/pdf/2512.22972v2",
@@ -74492,7 +74500,13 @@ const facultyPaperAudits = {
       "https://arxiv.org/abs/2303.00462v1",
       "https://arxiv.org/html/2606.10832v1",
       "https://arxiv.org/html/2602.11554v1",
-      "https://arxiv.org/abs/2512.22972v1"
+      "https://arxiv.org/abs/2512.22972v1",
+      "https://arxiv.org/abs/2101.08446",
+      "https://openreview.net/forum?id=sBqpiose0E",
+      "https://api.crossref.org/works/10.1145/3658617.3697655",
+      "https://ieeexplore.ieee.org/stamp/stamp.jsp?arnumber=11686857",
+      "https://ieeexplore.ieee.org/stamp/stamp.jsp?arnumber=11657452",
+      "https://jingliangli.com/affordance-survey/"
     ],
     "papers": [
       {
@@ -74578,9 +74592,110 @@ const facultyPaperAudits = {
         "year": 2025,
         "outcome": "no-evidence",
         "note": "2025-12-28 首稿，2026-01-15 修订。PDF 首页脚注列丁方强署麻省理工学院，熊辉署港科广，Jianan Liu 署 Motional AI，其余为高校作者。Motional AI 超出本调查企业范围。"
+      },
+      {
+        "title": "ThermoHands: A Benchmark for 3D Hand Pose Estimation from Egocentric Thermal Images",
+        "url": "https://arxiv.org/html/2403.09871v5",
+        "year": 2024,
+        "outcome": "no-evidence",
+        "note": "2024-03-14 首发，后列入 SenSys 2025。修订版列丁方强署爱丁堡大学，另有佐治亚理工学院、伦敦大学学院及 Cisco Research 作者。Cisco 超出本调查企业范围。"
+      },
+      {
+        "title": "RadarOcc: Robust 3D Occupancy Prediction with 4D Imaging Radar",
+        "url": "https://arxiv.org/html/2405.14014v4",
+        "year": 2024,
+        "outcome": "no-evidence",
+        "note": "2024-05-22 首稿与 NeurIPS 正式题录对应。丁方强署爱丁堡大学，同篇作者另署佐治亚理工学院、纽约大学和伦敦大学学院，致谢列英国 EPSRC 资助。未见调查范围内企业具名参与。"
+      },
+      {
+        "title": "milliFlow: Scene Flow Estimation on mmWave Radar Point Cloud for Human Motion Sensing",
+        "url": "https://arxiv.org/html/2306.17010v8",
+        "year": 2023,
+        "outcome": "no-evidence",
+        "note": "2023-06-29 首发，后列入 ECCV 2024。原文作者署爱丁堡大学、麻省理工学院和伦敦大学学院，丁方强列第一作者。致谢列英国 EPSRC 资助。"
+      },
+      {
+        "title": "RaTrack: Moving Object Detection and Tracking with 4D Radar Point Cloud",
+        "url": "https://arxiv.org/html/2309.09737v7",
+        "year": 2023,
+        "outcome": "no-evidence",
+        "note": "2023-09-18 首稿与 ICRA 2024 作品对应。丁方强为共同第一作者，署爱丁堡大学。其余机构为英国皇家艺术学院、剑桥大学和伦敦大学学院，致谢列英国 EPSRC 资助。"
+      },
+      {
+        "title": "Dexterous Manipulation through Imitation Learning: A Survey",
+        "url": "https://arxiv.org/pdf/2504.03515v5",
+        "year": 2025,
+        "outcome": "no-evidence",
+        "note": "2025-04-04 首发，12 月修订版首页机构脚注列丁方强署麻省理工学院，侯增广署中国科学院自动化研究所等研究机构。作者栏和资助说明未见调查范围内企业具名参与。"
+      },
+      {
+        "title": "APTO: Accelerating Serialization-Based Point Cloud Transformers with Position-Aware Pruning",
+        "url": "https://doi.org/10.1145/3658617.3697655",
+        "year": 2025,
+        "outcome": "no-evidence",
+        "note": "ASPDAC 正式题录列丁方强署爱丁堡大学，其余作者主要署中国科学院计算技术研究所及中国科学院大学，Guihai Yan 另署 YUSUR Technology。该企业超出本调查范围。"
+      },
+      {
+        "title": "Bridge-Disease Curriculum Transfer Enables Smartphone-Based Balance Assessment in Rare Neurologic Disorders",
+        "url": "https://doi.org/10.1109/TNSRE.2026.3732658",
+        "year": 2026,
+        "outcome": "no-evidence",
+        "note": "IEEE 首页列 2026-09-11 发表。丁方强等作者署麻省理工学院，另有麻省总医院及西澳大利亚大学医学院作者。首页机构和资助声明未见调查范围内企业。"
+      },
+      {
+        "title": "AI-Based Digital Assessment of Gross Motor Function in Metachromatic Leukodystrophy",
+        "url": "https://doi.org/10.1109/TNSRE.2026.3724168",
+        "year": 2026,
+        "outcome": "no-evidence",
+        "note": "IEEE 首页列 2026-08-17 发表，丁方强署麻省理工学院。合著者署印第安纳大学及 Takeda Development Center Americas，后者超出本调查企业范围。"
+      },
+      {
+        "title": "From Passive Perception to Active Interaction: A Survey of Affordance Learning for Embodied AI",
+        "url": "https://www.preprints.org/manuscript/202610.0392",
+        "year": 2026,
+        "outcome": "no-evidence",
+        "note": "预印本于 2026-10-07 公开。原稿机构页列丁方强和通讯作者熊辉署港科广，许华哲署清华大学，其他署名为高校。未见调查范围内企业具名参与。"
       }
     ],
-    "note": "已核本人书目中的 12 篇论文及首稿日期，部分近期预印本的修订版与首稿已逐项对照。其余书目仍在梳理。"
+    "note": "已核 21 篇论文。All-Day Object Tracking 虽编入 2023 年卷期，首稿于 2021-01-21 公开。RSS Pioneers 的 Robust Spatial Perception 是三页既有成果和研究计划介绍。SCORE-DETR 与 Forecasting Backdraft 已核题录，仍待核作者机构及参与披露。"
+  },
+  "tU0CwGwAAAAJ": {
+    "from": "2023-01-01",
+    "through": "2026-11-12",
+    "exhausted": false,
+    "sources": [
+      "http://people.ucas.ac.cn/~houzengguang?language=en",
+      "https://arxiv.org/abs/2504.03515"
+    ],
+    "papers": [
+      {
+        "title": "Dexterous Manipulation through Imitation Learning: A Survey",
+        "url": "https://arxiv.org/pdf/2504.03515v5",
+        "year": 2025,
+        "outcome": "no-evidence",
+        "note": "2025-04-04 首发，原稿及修订版署 Zeng-Guang Hou 为作者。修订版机构脚注列中国科学院自动化研究所，与国科大公开履历一致；论文未披露调查范围内企业具名参与。"
+      }
+    ],
+    "note": "已从公开综述核对原文署名，完整书目待梳理。"
+  },
+  "t9HPFawAAAAJ": {
+    "from": "2023-01-01",
+    "through": "2026-11-12",
+    "exhausted": false,
+    "sources": [
+      "https://iiis.tsinghua.edu.cn/rydw/qzjs/xuhuazhe.htm",
+      "https://jingliangli.com/affordance-survey/"
+    ],
+    "papers": [
+      {
+        "title": "From Passive Perception to Active Interaction: A Survey of Affordance Learning for Embodied AI",
+        "url": "https://www.preprints.org/manuscript/202610.0392",
+        "year": 2026,
+        "outcome": "no-evidence",
+        "note": "2026-10-07 公开的预印本列许华哲署清华大学，与清华交叉信息研究院官方师资页面一致。预印本机构页列各作者署高校，未见调查范围内企业具名参与。"
+      }
+    ],
+    "note": "已从公开综述核对原文署名，完整书目待梳理。"
   },
   "T7Wa3GQAAAAJ": {
     "from": "2023-01-01",
