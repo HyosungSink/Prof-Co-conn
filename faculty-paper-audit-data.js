@@ -7007,7 +7007,12 @@ const facultyPaperAudits = {
       "https://2026.sigmod.org/sigmod_industry_papers.shtml",
       "https://cs.whu.edu.cn/info/1054/43721.htm",
       "https://ems.whu.edu.cn/info/1647/275071.htm",
-      "https://orcid.org/0000-0002-6330-9182"
+      "https://orcid.org/0000-0002-6330-9182",
+      "https://api.crossref.org/works/10.1145/3637528.3671682",
+      "https://github.com/oceanbase/publications",
+      "https://scholar.google.com/citations?user=tMhxbHYAAAAJ",
+      "https://github.com/wyx11112/SGDC",
+      "https://github.com/wyx11112/SGDC/commit/55be89e0abc8dc6e6cb5705177c4600622552f4b"
     ],
     "papers": [
       {
@@ -7029,7 +7034,7 @@ const facultyPaperAudits = {
         "url": "https://obbusiness-private.oss-cn-shanghai.aliyuncs.com/resource-download/report/self-supervised%20learning%20for%20graph%20dataset%20condensation.pdf",
         "year": 2024,
         "outcome": "lead",
-        "note": "论文正式出版为 KDD 2024（10.1145/3637528.3671682），2026 为镜像站时间；原文具名 OceanBase 员工，但学生同项企业参与仍待证。"
+        "note": "ACM 向 Crossref 登记的上线日为 2024-08-24，KDD DOI 10.1145/3637528.3671682。公司托管原文将武汉大学的 Yuxiang Wang 和香港 CPII 的 Xiao Yan 标为共同第一作者，江佳伟为通讯作者，Quanqing Xu 署蚂蚁集团 OceanBase。公司研究书目单列本篇，原文链接的 SGDC 仓库显示账号 wyx11112 在 2024-06-07 提交实现代码。Yuxiang Wang 的 Google 学术列武汉大学及本篇；研究期间的在读身份、具名指导及该账号与学生的对应关系仍待独立来源核实。"
       },
       {
         "title": "DevPiolt: Operation Recommendation for IoT Devices at Xiaomi Home",
