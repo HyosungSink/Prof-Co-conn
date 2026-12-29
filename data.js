@@ -49034,6 +49034,56 @@ const survey = {
         ]
       ],
       "evidence": "港中文在读博士陆徐东为论文第一作者，导师李鸿升为共同通讯作者。论文首页逐人标注 Huawei Research 的 Yang Bo 为同项项目负责人，陈锦芃亦署华为；陈锦芃的公开履历证实当时为华为香港研究员。陆徐东本人确认师生关系和 2025-08 至 2026-05 的华为实习，另用论文列明的同名账号公开该论文完整流式评测代码及测试标注。确认实际参与同一合作；现有资料未逐项披露学生在华为实习期间承担哪些内部工作。"
+    },
+    {
+      "id": "tencent-sad-whu-yu-wu",
+      "paperId": "arxiv:2511.01419",
+      "company": "腾讯",
+      "team": "腾讯优图实验室",
+      "school": "武汉大学",
+      "studentSchool": "武汉大学",
+      "faculty": [
+        "武宇 · Yu Wu",
+        "武汉大学教授。ICLR 正式稿列他为共同通讯作者，Huayang Huang 的公开教育履历列他自 2024 年起为该生博士导师。",
+        "https://jszy.whu.edu.cn/wuyu7/zh_CN/index.htm"
+      ],
+      "student": [
+        "Huayang Huang",
+        "从 2024 年起在武汉大学计算机学院读博士。ICLR 正式稿首页将其标为等贡献作者，脚注明确本研究在腾讯优图实习期间完成。",
+        "https://openreview.net/profile?id=~Huayang_Huang1"
+      ],
+      "advising": [
+        "博士生导师",
+        "Huayang Huang 的 OpenReview 档案将 Yu Wu 具名列为博士导师，起始时间为 2024 年，并列出同一篇 ICLR 论文。",
+        "https://openreview.net/profile?id=~Huayang_Huang1"
+      ],
+      "employee": [
+        "Donghao Luo",
+        "论文同篇署腾讯优图实验室并为共同通讯作者。本人 OpenReview 履历列 2018 年起在腾讯优图实验室担任研究员。",
+        "https://openreview.net/profile?id=~Donghao_Luo1"
+      ],
+      "title": "Towards One-step Causal Video Generation via Adversarial Self-Distillation",
+      "short": "SAD",
+      "year": 2025,
+      "date": "2025-11-03",
+      "venue": "ICLR 2026",
+      "area": "多模态数据与生成",
+      "paper": "https://proceedings.iclr.cc/paper_files/paper/2026/file/3ae86071c169649bff21188c536163dc-Paper-Conference.pdf",
+      "extra": [
+        [
+          "预印本首发日期与作者",
+          "https://arxiv.org/abs/2511.01419"
+        ],
+        [
+          "2025 年初论文中的博士学籍简介",
+          "https://arxiv.org/html/2502.09434v1"
+        ],
+        [
+          "ICLR 正式题录",
+          "https://openreview.net/forum?id=P3O0fNmnWa"
+        ]
+      ],
+      "evidence": "ICLR 正式稿首页以同一实习脚注标明武大作者 Huayang Huang 在腾讯优图实习期间完成本项工作。2025 年 2 月作者简介确认其为武大在读博士；本人公开档案明确写明武宇自 2024 年起是其博士导师。武宇同篇为共同通讯作者，另一名通讯作者 Donghao Luo 同篇署腾讯优图且公开履历记录其自 2018 年起为该实验室研究员。同题预印本首版与 ICLR 正式稿按一篇计。"
     }
   ]
 };

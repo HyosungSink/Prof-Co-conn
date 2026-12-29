@@ -47730,7 +47730,12 @@ const facultyPaperAudits = {
       "https://arxiv.org/html/2511.01419v2",
       "https://github.com/Hannah1102",
       "https://fyycs.github.io/medclaw/",
-      "https://jszy.whu.edu.cn/wuyu7/zh_CN/xsxx/1471120/list/index.htm"
+      "https://jszy.whu.edu.cn/wuyu7/zh_CN/xsxx/1471120/list/index.htm",
+      "https://openreview.net/profile?id=~Huayang_Huang1",
+      "https://openreview.net/profile?id=~Donghao_Luo1",
+      "https://arxiv.org/html/2502.09434v1",
+      "https://openreview.net/forum?id=P3O0fNmnWa",
+      "https://openreview.net/profile?id=~Yongqi_Yang1"
     ],
     "papers": [
       {
@@ -47743,9 +47748,12 @@ const facultyPaperAudits = {
       {
         "title": "Towards One-Step Causal Video Generation via Adversarial Self-Distillation",
         "url": "https://proceedings.iclr.cc/paper_files/paper/2026/hash/3ae86071c169649bff21188c536163dc-Abstract-Conference.html",
-        "outcome": "lead",
-        "note": "复核 ICLR 2026 正式稿首页和 arXiv 第二版，两位武汉大学作者杨永祺与 Huayang Huang 均标同一腾讯优图实习脚注。武宇与腾讯优图 Donghao Luo 同列通讯。2025 年 2 月另一篇论文的作者简介确认 Huayang Huang 于 2024 年获武大硕士并在该校计算机学院攻读博士。武大教师主页确认武宇为教授和博士生导师，公开学生页及本项目代码页未提供具名指导说明。武大 2022 年竞赛报道的杨永祺条目是另一项目，不能用于本项指导。待核研究期间武宇对杨永祺或 Huayang Huang 的具名指导，并补杨永祺同期学籍。",
-        "year": 2025
+        "outcome": "confirmed",
+        "note": "首版于2025-11-03公开，ICLR 2026正式稿首页的等贡献脚注将 Huayang Huang 与腾讯优图实习期间完成本项工作相连。2025年初原文及本人公开档案确认其为武大在读博士，档案明确列武宇自2024年起担任其博士导师。武宇与腾讯优图研究员 Donghao Luo 在同篇共同通讯，Luo 本人履历确认其自2018年起担任该实验室研究员。杨永祺也为同期武大硕士及同篇实习作者，目前来源仅把其与武宇列为合著关系，本项确认以 Huang 的具名导师链为据。",
+        "year": 2025,
+        "relationIds": [
+          "tencent-sad-whu-yu-wu"
+        ]
       },
       {
         "title": "Momentor: Advancing Video Large Language Model with Fine-Grained Temporal Reasoning",
