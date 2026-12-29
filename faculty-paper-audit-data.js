@@ -4159,14 +4159,16 @@ const facultyPaperAudits = {
     "sources": [
       "https://ai.ruc.edu.cn/szdw/zrjs/wxt/index.htm",
       "https://curryxiaohu.github.io/",
-      "https://github.com/SKURA502/ProtoTS"
+      "https://github.com/SKURA502/ProtoTS",
+      "https://ai.ruc.edu.cn/xwgg/xyxw/2026015101.html",
+      "https://ai.ruc.edu.cn/GSAI_HOME/FACULTYn/XitingWang/index.htm"
     ],
     "papers": [
       {
         "title": "Unlocking Implicit Experience: Synthesizing Tool-Use Trajectories from Text",
         "url": "https://aclanthology.org/2026.acl-long.452.pdf",
         "outcome": "lead",
-        "note": "许志豪在美团 LongCat 实习的同篇脚注和在读材料齐全；未找到王希廷具名为其校内导师的原始来源。"
+        "note": "同篇原文曾核实许志豪的美团 LongCat 实习脚注。许志豪本人主页列其为中国人民大学高瓴人工智能学院 2024 至 2027 年硕士生，并注明 2025 年 11 月至 2026 年 4 月任美团 LongCat 研究实习生。学院 ACL 2026 报道也列明许志豪、王希廷为该文共同作者。仍待原始材料证实研究同期王希廷对许志豪的具名校内指导关系。"
       },
       {
         "title": "ProtoTS: Learning Hierarchical Prototypes for Explainable Time Series Forecasting",
@@ -15908,7 +15910,8 @@ const facultyPaperAudits = {
       "https://arxiv.org/abs/2606.27828",
       "https://arxiv.org/html/2606.27828v1",
       "https://mrakas.github.io/video-mme-logical/",
-      "https://manyuan97.github.io/"
+      "https://manyuan97.github.io/",
+      "https://refkxh.github.io/"
     ],
     "papers": [
       {
@@ -15943,7 +15946,7 @@ const facultyPaperAudits = {
         "url": "https://arxiv.org/html/2606.27828v1",
         "year": 2026,
         "outcome": "lead",
-        "note": "首版2026-06-26。原文署名与作者项目首页对应。项目页列Hohin Kwan、Xianghao Kong、Anyi Rao为港科大，Ray Zhang为港中文，Hongyu Li、Jiahao Xie、Si Liu为北航Colab。Hongyu Li标为项目负责人，Jiahao Xie标为通讯作者；Manyuan Zhang列名且未标单位。其本人履历列同题论文及2025年至今在美团M17任研究员，字节跳动系2018年实习。仍须核实本项目中Manyuan Zhang所代表单位及美团的具体研究参与，以及具名学生研究期间的学籍、指导关系与参与对应企业研究的职责。项目榜单上的Seed、Qwen和Kimi为模型评测对象。"
+        "note": "首版公开于2026-06-26。原文与作者项目页列北航、港科大和港中文作者，北航Hongyu Li为项目负责人、解佳豪为通讯作者。孔祥浩（Xianghao Kong）本人列同题论文，并注明2025年9月起在港科大攻读博士，导师为饶安逸和屈华民。其北航硕士阶段由刘偲指导，已于2025年1月结束。孔祥浩的美团实习为2021年7月至2022年7月，早于本项研究。其2026年起的腾讯光子实习也缺少与本稿相关的项目披露。共同作者Manyuan Zhang的履历列其自2025年任美团M17研究员，本稿及项目页未标注其单位。仍待核实美团在本项研究中的具体参与，以及学生对该企业项目的研究职责。"
       }
     ]
   },
@@ -46853,7 +46856,11 @@ const facultyPaperAudits = {
       "https://arxiv.org/abs/2606.27828",
       "https://arxiv.org/html/2606.27828v1",
       "https://mrakas.github.io/video-mme-logical/",
-      "https://manyuan97.github.io/"
+      "https://manyuan97.github.io/",
+      "https://cislab.hkust-gz.edu.cn/members/yinhan-zhang/",
+      "https://github.com/YinHan-Zhang/MagicPrompt",
+      "https://arxiv.org/abs/2610.30926",
+      "https://arxiv.org/html/2610.30926v2"
     ],
     "papers": [
       {
@@ -46874,7 +46881,7 @@ const facultyPaperAudits = {
         "title": "Making MLLM Latents Matter: Factor-Aware Predictive Learning for Cinematic Video Generation",
         "url": "https://arxiv.org/pdf/2610.30926v1",
         "outcome": "lead",
-        "note": "第一作者明确标项目负责但仅署港科大；同篇 Alan Zhao 和若干职员署腾讯视频，且其本人列腾讯研究岗。作者新项目含两项独立实验，不能沿用先前 ShotVerse 的企业标记；缺同篇企业参与来源。",
+        "note": "首版2026-10-22公开。作者项目页列Songlin Yang为共同一作和项目负责人。作者本人履历列其在港科大攻读博士，由饶安逸及傅红波指导，并列腾讯视频AI中心学生研究员经历。第二版原文和项目页均将Songlin Yang与饶安逸署为港科大，将Alan Zhao等七位同篇作者署为腾讯视频。仍待具名来源说明Songlin Yang在本稿承担的职责是否属于该腾讯研究岗位所开展的项目。",
         "year": 2026
       },
       {
@@ -46902,7 +46909,7 @@ const facultyPaperAudits = {
         "title": "MagicPrompt: Ultra-Lightweight Prompt Tuning for Video Generation",
         "url": "https://arxiv.org/pdf/2607.14595v1",
         "outcome": "lead",
-        "note": "原文明确在腾讯实习时完成，第一作者 Yinhan Zhang 有腾讯和港校署名；2024 秋至 2026 春为港科大（广州）硕士，2026 年转往香港科大攻博。现组名录列饶安逸为所在组负责人，但须核对已知 2026 年 6 月录用时是否已受其具名指导或有正式同期联合培养。另一位学生 Xianghao Kong 只署港科大，不能移用各自的腾讯经历。",
+        "note": "沿用首版论文记载的腾讯实习线索。第一作者Yinhan Zhang本人履历列2026年1月起在腾讯游戏从事研究实习，港科大（广州）CIS Lab名录确认其在2024年9月至2026年5月为该组硕士生。本人履历把港科大博士阶段起始列为2026年8月，晚于6月录用。仍待核对项目期间饶安逸对其具名指导或同期联合培养。共同作者孔祥浩的港科大博士学籍、饶安逸和屈华民具名导师及腾讯光子实习已由本人主页补证。现有论文与项目材料仍缺孔祥浩本人在该稿的具体企业研究职责。",
         "year": 2026
       },
       {
@@ -47064,7 +47071,7 @@ const facultyPaperAudits = {
         "url": "https://arxiv.org/html/2606.27828v1",
         "year": 2026,
         "outcome": "lead",
-        "note": "首版2026-06-26。原文署名与作者项目首页对应。项目页列Hohin Kwan、Xianghao Kong、Anyi Rao为港科大，Ray Zhang为港中文，Hongyu Li、Jiahao Xie、Si Liu为北航Colab。Hongyu Li标为项目负责人，Jiahao Xie标为通讯作者；Manyuan Zhang列名且未标单位。其本人履历列同题论文及2025年至今在美团M17任研究员，字节跳动系2018年实习。仍须核实本项目中Manyuan Zhang所代表单位及美团的具体研究参与，以及具名学生研究期间的学籍、指导关系与参与对应企业研究的职责。项目榜单上的Seed、Qwen和Kimi为模型评测对象。"
+        "note": "首版公开于2026-06-26。原文与作者项目页列北航、港科大和港中文作者，北航Hongyu Li为项目负责人、解佳豪为通讯作者。孔祥浩（Xianghao Kong）本人列同题论文，并注明2025年9月起在港科大攻读博士，导师为饶安逸和屈华民。其北航硕士阶段由刘偲指导，已于2025年1月结束。孔祥浩的美团实习为2021年7月至2022年7月，早于本项研究。其2026年起的腾讯光子实习也缺少与本稿相关的项目披露。共同作者Manyuan Zhang的履历列其自2025年任美团M17研究员，本稿及项目页未标注其单位。仍待核实美团在本项研究中的具体参与，以及学生对该企业项目的研究职责。"
       }
     ],
     "note": "已逐篇记录 29 项；相同预印本和正式版合并，明显扩展的不同出版物按各自署名核查。校方门户与作者书目仍有未复核条目，覆盖为部分。"
@@ -73487,7 +73494,8 @@ const facultyPaperAudits = {
       "https://arxiv.org/abs/2603.26486",
       "https://arxiv.org/html/2603.26486v1",
       "https://arxiv.org/abs/2608.14015",
-      "https://arxiv.org/html/2608.14015v1"
+      "https://arxiv.org/html/2608.14015v1",
+      "https://refkxh.github.io/"
     ],
     "papers": [
       {
@@ -73551,7 +73559,7 @@ const facultyPaperAudits = {
         "url": "https://arxiv.org/html/2606.27828v1",
         "year": 2026,
         "outcome": "lead",
-        "note": "首版2026-06-26。原文署名与作者项目首页对应。项目页列Hohin Kwan、Xianghao Kong、Anyi Rao为港科大，Ray Zhang为港中文，Hongyu Li、Jiahao Xie、Si Liu为北航Colab。Hongyu Li标为项目负责人，Jiahao Xie标为通讯作者；Manyuan Zhang列名且未标单位。其本人履历列同题论文及2025年至今在美团M17任研究员，字节跳动系2018年实习。仍须核实本项目中Manyuan Zhang所代表单位及美团的具体研究参与，以及具名学生研究期间的学籍、指导关系与参与对应企业研究的职责。项目榜单上的Seed、Qwen和Kimi为模型评测对象。"
+        "note": "首版公开于2026-06-26。原文与作者项目页列北航、港科大和港中文作者，北航Hongyu Li为项目负责人、解佳豪为通讯作者。孔祥浩（Xianghao Kong）本人列同题论文，并注明2025年9月起在港科大攻读博士，导师为饶安逸和屈华民。其北航硕士阶段由刘偲指导，已于2025年1月结束。孔祥浩的美团实习为2021年7月至2022年7月，早于本项研究。其2026年起的腾讯光子实习也缺少与本稿相关的项目披露。共同作者Manyuan Zhang的履历列其自2025年任美团M17研究员，本稿及项目页未标注其单位。仍待核实美团在本项研究中的具体参与，以及学生对该企业项目的研究职责。"
       },
       {
         "title": "SemanticNVS: Improving Semantic Scene Understanding in Generative Novel View Synthesis",
@@ -73656,7 +73664,9 @@ const facultyPaperAudits = {
       "https://arxiv.org/html/2501.18922v1",
       "https://arxiv.org/html/2501.18922v4",
       "https://github.com/LHRLAB/KBQA-o1",
-      "https://teacher.bupt.edu.cn/ehaihong/zh_CN/index.htm"
+      "https://teacher.bupt.edu.cn/ehaihong/zh_CN/index.htm",
+      "https://arxiv.org/abs/2211.13469",
+      "https://ojs.aaai.org/index.php/AAAI/article/view/25576"
     ],
     "papers": [
       {
@@ -73666,7 +73676,8 @@ const facultyPaperAudits = {
         "outcome": "no-evidence",
         "note": "首版于2025-01-31公开，第四版于2025-05-30更新。ICML正式题录与预印本同题且作者一致。核对首版与第四版署名区及第四版致谢。原文列北邮、南洋理工、北京计算机技术及应用研究所和新加坡国立大学；宋美娜与鄂海红署北邮，吴小宝署南洋理工。致谢列国家自然科学基金、北邮优秀博士生基金及教育部工程研究中心。通义千问在已读正文中是候选模型。已读披露中未发现范围内企业参与研究。"
       }
-    ]
+    ],
+    "note": "NQE 的同题同作者预印本首发于2022-11-24，早于调查期。AAAI 正式论文集于2023-06-26刊出。其余书目继续梳理。"
   },
   "Y1oag4sAAAAJ": {
     "from": "2023-01-01",
