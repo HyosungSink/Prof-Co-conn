@@ -1,5 +1,73 @@
 // Indexed by verified Google Scholar ID so joint appointments share the same audit.
 const facultyPaperAudits = {
+  "5Q3pYrsAAAAJ": {
+    "from": "2023-01-01",
+    "through": "2026-11-12",
+    "exhausted": false,
+    "sources": [
+      "https://www.cse.cuhk.edu.hk/people/faculty/man-hon-wong/",
+      "https://www.cse.cuhk.edu.hk/~mhwong",
+      "https://dblp.org/pid/w/ManHonWong.html",
+      "https://orcid.org/0009-0000-8553-6004"
+    ],
+    "papers": [
+      {
+        "year": 2024,
+        "title": "scCaT: An explainable capsulating architecture for sepsis diagnosis transferring from single-cell RNA sequencing",
+        "url": "https://journals.plos.org/ploscompbiol/article/authors?id=10.1371/journal.pcbi.1012083",
+        "outcome": "no-evidence",
+        "note": "PLOS 正式版与 bioRxiv:2024.04.17.590014 为同一研究。作者机构包括港中大和数家高校、医院，另有商汤研究作者。商汤不在调查设定的 14 家企业内。"
+      },
+      {
+        "year": 2023,
+        "title": "Deciphering associations between gut microbiota and clinical factors using microbial modules",
+        "url": "https://doi.org/10.1093/bioinformatics/btad213",
+        "outcome": "no-evidence",
+        "note": "牛津大学出版社的正式题录显示，本篇作者来自港中大、港中大（深圳）、香港树仁大学、深圳市人民医院及相关临床研究中心。未见范围内企业署名。"
+      },
+      {
+        "year": 2023,
+        "title": "bvnGPS: a generalizable diagnostic model for acute bacterial and viral infection using integrative host transcriptomics and pretrained neural networks",
+        "url": "https://doi.org/10.1093/bioinformatics/btad109",
+        "outcome": "no-evidence",
+        "note": "牛津大学出版社的作者机构记录列港中大、上海交大、深圳市人民医院等高校和医疗机构，资助为政府科研项目。未见范围内企业作者。"
+      }
+    ],
+    "note": "已核对 3 篇期刊正式记录。DBLP 的作者索引另列 MESH；其论文署名连到 ORCID 0009-0000-8553-6004，公开档案登记 2021 至 2025 年为港中大信息工程系学生。校方档案中的同名兼任副教授 1993 年已获博士，故 MESH 不归到该教师书目。其余书目仍在核对。"
+  },
+  "NJ6YPT4AAAAJ": {
+    "from": "2023-01-01",
+    "through": "2026-11-12",
+    "exhausted": false,
+    "sources": [
+      "https://cse.hkust.edu.hk/admin/people/faculty/profile/wilfred",
+      "https://dblp.org/pid/n/WilfredNg.html"
+    ],
+    "papers": [
+      {
+        "year": 2025,
+        "title": "Multi-Item-Query Attention for Stable Sequential Recommendation",
+        "url": "https://arxiv.org/html/2509.24424v1",
+        "outcome": "no-evidence",
+        "note": "CIKM 正式版 DOI 10.1145/3746252.3760817 与预印本为同篇。三位作者在两个版本均署香港科技大学，未见范围内企业作者。"
+      },
+      {
+        "year": 2024,
+        "title": "From GARCH to Neural Network for Volatility Forecast",
+        "url": "https://arxiv.org/html/2402.06642v1",
+        "outcome": "no-evidence",
+        "note": "AAAI 正式版 DOI 10.1609/aaai.v38i15.29643 与首稿归并。首稿作者署北师港浸大联合国际学院与香港科技大学，未见范围内企业作者。"
+      },
+      {
+        "year": 2024,
+        "title": "Financial Assets Dependency Prediction Utilizing Spatiotemporal Patterns",
+        "url": "https://arxiv.org/html/2406.11886v1",
+        "outcome": "no-evidence",
+        "note": "预印本作者单位为香港科技大学和北师港浸大联合国际学院，未见范围内企业作者。"
+      }
+    ],
+    "note": "已核对 DBLP 在调查期内列出的 3 篇独立作品，将 CIKM 和 AAAI 正式版分别与各自预印本归并。校方与其他公开书目的调查期覆盖仍待核对。"
+  },
   "zDP7MBUAAAAJ": {
     "from": "2023-01-01",
     "through": "2026-11-12",
