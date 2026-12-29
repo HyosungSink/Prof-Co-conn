@@ -47745,7 +47745,8 @@ const facultyPaperAudits = {
       "https://proceedings.iclr.cc/paper_files/paper/2026/file/3ae86071c169649bff21188c536163dc-Paper-Conference.pdf",
       "https://arxiv.org/html/2511.01419v2",
       "https://github.com/Hannah1102",
-      "https://fyycs.github.io/medclaw/"
+      "https://fyycs.github.io/medclaw/",
+      "https://jszy.whu.edu.cn/wuyu7/zh_CN/xsxx/1471120/list/index.htm"
     ],
     "papers": [
       {
@@ -47759,7 +47760,7 @@ const facultyPaperAudits = {
         "title": "Towards One-Step Causal Video Generation via Adversarial Self-Distillation",
         "url": "https://proceedings.iclr.cc/paper_files/paper/2026/hash/3ae86071c169649bff21188c536163dc-Abstract-Conference.html",
         "outcome": "lead",
-        "note": "ICLR 正式论文首页的同一星号分别标杨永祺、Huayang Huang（均武汉大学）与徐鹏（腾讯）；脚注说明等贡献暨在腾讯优图实习中完成，支持本项目企业参与。2025 年 2 月另一篇共同署名原文作者简介确认 Huayang Huang 在武汉大学取得硕士学位（2024）并为该校计算机学院在读博士。武宇和腾讯 Donghao Luo 同列通讯；暂未找到具体指导其中哪位实习生的独立证据，仍待补。",
+        "note": "复核 ICLR 2026 正式稿首页和 arXiv 第二版，两位武汉大学作者杨永祺与 Huayang Huang 均标同一腾讯优图实习脚注。武宇与腾讯优图 Donghao Luo 同列通讯。2025 年 2 月另一篇论文的作者简介确认 Huayang Huang 于 2024 年获武大硕士并在该校计算机学院攻读博士。武大教师主页确认武宇为教授和博士生导师，公开学生页及本项目代码页未提供具名指导说明。武大 2022 年竞赛报道的杨永祺条目是另一项目，不能用于本项指导。待核研究期间武宇对杨永祺或 Huayang Huang 的具名指导，并补杨永祺同期学籍。",
         "year": 2025
       },
       {
