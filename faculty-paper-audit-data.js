@@ -5217,6 +5217,9 @@ const facultyPaperAudits = {
       "https://arxiv.org/abs/2603.00632",
       "https://arxiv.org/html/2603.00632v1",
       "https://arxiv.org/pdf/2603.00632v1",
+      "https://doi.org/10.1145/3770855.3818486",
+      "https://openreview.net/profile?id=~Zheng_Hu4",
+      "https://openreview.net/profile?id=~Yongsen_Pan2",
       "https://faculty.uestc.edu.cn/caishimin/zh_CN/index.htm",
       "https://faculty.uestc.edu.cn/caishimin/zh_CN/xsxx/155950/list/index.htm"
     ],
@@ -5224,8 +5227,9 @@ const facultyPaperAudits = {
       {
         "title": "Stop Treating Collisions Equally: Qualification-Aware Semantic ID Learning for Recommendation at Industrial Scale",
         "url": "https://arxiv.org/pdf/2603.00632v1",
-        "outcome": "lead",
-        "note": "2026-02-28 的预印本首页用同一脚注分别标注 Zheng Hu 和 Yongsen Pan 在快手实习期间完成本项工作，两人均署电子科技大学。蔡世民同篇署电子科技大学，快手署名的 Yuxin Chen 为通讯作者。此前核验已取得胡铮在电子科大就读及蔡世民在同期另一篇研究中指导过他的证据。此次核对的校方公开学生页未列具名条目，仍待核实与本项工作的研究时间相符的校内指导关系。",
+        "outcome": "existing",
+        "relationIds": ["kuaishou-quasid-uestc-fuji-ren"],
+        "note": "首版标明胡铮和 Yongsen Pan 在快手实习期间完成本研究。胡铮公开档案具名列同篇作者任福继为电子科大博士导师，关系已归任福继。蔡世民是同篇电子科大作者，仍缺两位实习学生中任一位由他同期具名指导的依据。",
         "year": 2026
       }
     ],

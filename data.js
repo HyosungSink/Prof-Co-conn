@@ -47,6 +47,26 @@ const survey = {
   ],
   records: [
     {
+      id: 'kuaishou-quasid-uestc-fuji-ren',
+      paperId: 'arxiv:2603.00632',
+      company: '快手',
+      team: '电商推荐',
+      school: '电子科技大学',
+      studentSchool: '电子科技大学',
+      faculty: [ '任福继 · Fuji Ren', '电子科技大学讲席教授，论文首稿署电子科技大学并担任通讯作者。', 'https://news.uestc.edu.cn/info/1051/21903.htm' ],
+      employee: [ '欧文武 · Wenwu Ou', '2025 年 1 月已回到快手任职，预印本与 KDD 正式题录均列其为快手作者。', 'https://finance.sina.com.cn/tech/roll/2025-01-09/doc-ineeitpc6547801.shtml' ],
+      student: [ '胡铮 · Zheng Hu', '校方履历记载 2020 年 9 月至 2026 年 6 月在电子科技大学硕博连读，并曾在快手研究实习一年。', 'https://faculty.swjtu.edu.cn/huzheng12/zh_CN/index.htm' ],
+      title: 'Stop Treating Collisions Equally: Qualification-Aware Semantic ID Learning for Recommendation at Industrial Scale',
+      short: 'QuaSID',
+      date: '2026-02-28',
+      venue: 'KDD 2026',
+      area: '推荐与检索',
+      paper: 'https://arxiv.org/pdf/2603.00632v1',
+      extra: [ [ 'ACM 正式题录', 'https://doi.org/10.1145/3770855.3818486' ], [ '具名实习说明的首稿 HTML', 'https://arxiv.org/html/2603.00632v1' ], [ '同篇实习作者 Yongsen Pan 的公开学籍及导师', 'https://openreview.net/profile?id=~Yongsen_Pan2' ] ],
+      evidence: '首稿首页的实习脚注标给胡铮和 Yongsen Pan，明确本项研究在快手实习期间完成。胡铮在首稿公开时仍是电子科大在读博士生。其具名博士导师任福继及快手任职作者欧文武均同篇；KDD 正式版与该首稿归并。',
+      advising: [ '博士导师', '胡铮本人公开档案列任福继于 2020 至 2026 年指导其电子科技大学博士阶段，并附与校方履历一致的学术主页。', 'https://openreview.net/profile?id=~Zheng_Hu4' ]
+    },
+    {
       id: 'meituan-opd-tsinghua-keyou-you',
       paperId: 'arxiv:2609.05198',
       company: '美团',
