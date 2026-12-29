@@ -48740,7 +48740,7 @@ const facultyPaperAudits = {
   "xy9V7MEAAAAJ": {
     "from": "2023-01-01",
     "through": "2026-11-12",
-    "exhausted": false,
+    "exhausted": true,
     "sources": [
       "https://zixinzh.github.io/homepage/",
       "https://zixinzh.github.io/homepage/research/",
@@ -48760,7 +48760,16 @@ const facultyPaperAudits = {
       "https://zixinzh.github.io/homepage/cv/cv_zixin_zhong_2024_08_04_eng_github.pdf",
       "https://extend-lab.com/insights/learning-communication-efficient-protocols-in-marl/",
       "https://pangzirui.com/",
-      "https://link.springer.com/chapter/10.1007/978-981-97-7004-5_24"
+      "https://link.springer.com/chapter/10.1007/978-981-97-7004-5_24",
+      "https://scholar.google.com/citations?hl=en&user=xy9V7MEAAAAJ&view_op=list_works&sortby=pubdate",
+      "https://arxiv.org/search/?query=Zixin+Zhong&searchtype=author",
+      "https://api.crossref.org/works?filter=orcid:0000-0002-9810-7599&rows=100",
+      "https://extend-lab.com/publications/",
+      "https://ieeexplore.ieee.org/abstract/document/9962799",
+      "https://arxiv.org/abs/2210.12625v1",
+      "https://arxiv.org/abs/2201.10142v1",
+      "https://arxiv.org/abs/2110.08627v1",
+      "https://arxiv.org/abs/2611.20674"
     ],
     "papers": [
       {
@@ -48831,10 +48840,17 @@ const facultyPaperAudits = {
         "title": "Learning Efficient Communication Protocols for Multi-Agent Reinforcement Learning",
         "url": "https://doi.org/10.1109/TMLCN.2026.3719222",
         "outcome": "no-evidence",
-        "note": "IEEE 最终 PDF 为 2026-08-03 刊出，三位作者均署港科广。采用 IEI、SEI、TEI 的完整多轮框架，与 arXiv 2511.09171 同篇，同组另有独立 RLJ 记录；2025-10-09 预研稿 2510.07888 虽多 Sixi Cheng 与新加坡科技设计大学署名，核心实验和指标由这两篇正式作品覆盖，无需另计。"
+        "note": "IEEE 最终 PDF 为 2026-08-03 刊出，三位作者均署港科广。采用 IEI、SEI、TEI 的完整多轮框架，与 arXiv 2511.09171 同篇，实验采用 Traffic Junction。另有独立的 RLJ 论文和包含不同拓扑实验的 2510.07888。"
+      },
+      {
+        "year": 2025,
+        "title": "Network Topology and Information Efficiency of Multi-Agent Systems: Study based on MARL",
+        "url": "https://arxiv.org/html/2510.07888v1",
+        "outcome": "no-evidence",
+        "note": "2025-10-09 首版署钟梓昕、Xinren Zhang、于佳冬为港科广，Sixi Cheng 为新加坡科技设计大学。文章另有有向无环图拓扑及同质、异质网格任务的实验，和同组 IEEE 的 Traffic Junction 实验分别核查。原文未见调查范围内企业的具名参与。"
       }
     ],
-    "note": "按学校履历、本人科研书目和简历、DBLP 快照、港科广合作者实验室及出版社交叉。排除另一 ORCID 的两篇沈阳自动化所研究；Springer NCAA 2024 糖尿病文本及 NCAA 2026 SCRROM 属华南师大合作簇，未见本人同一性证据。Optimal Clustering with Bandit Feedback 虽于 2024 年刊于 JMLR，同题同作者预印本已于 2022-02-09 公开，超出调查期。IEEE 9950536 对应 Almost Optimal Variance-Constrained Best Arm Identification，DOI 10.1109/TIT.2022.3222231 于 2022-11-14 注册，卷期为 2023 年 4 月，Crossref 没有单列在线公开日，仍待核对原始出版日期。"
+    "note": "本人研究书目、Google 学术完整目录、arXiv 精确署名、ORCID、Crossref 及 EXTEND 实验室题录对账后，调查期内共 11 篇。同名跨校记录已排除。Almost Optimal Variance-Constrained Best Arm Identification 和 Fast Beam Alignment 的 arXiv 首稿分别为 2022-01-25、2022-10-23，IEEE 分别于 2022-11-14、2022-11-23 公开，均在调查期前。Optimal Clustering 和 Pareto Frontier 最早于 2022-02-09 和 2021-10-16 公开。LEAF-OPD 于 2026-11-16 首发，晚于截止日。"
   },
   "y0lN_XsAAAAJ": {
     "from": "2023-01-01",
@@ -49102,7 +49118,8 @@ const facultyPaperAudits = {
       "https://research-information.bris.ac.uk/en/publications/scheduling-and-fusion-for-multimodal-federated-learning-in-energy/",
       "https://opus.lib.uts.edu.au/rest/bitstreams/5982b33a-39b9-4fc7-8bd0-ee50d790f212/retrieve",
       "https://arxiv.org/abs/2502.07211",
-      "https://arxiv.org/abs/2603.22727"
+      "https://arxiv.org/abs/2603.22727",
+      "https://arxiv.org/html/2510.07888v1"
     ],
     "papers": [
       {
@@ -49125,6 +49142,13 @@ const facultyPaperAudits = {
         "url": "https://rlj.cs.umass.edu/2026/papers/Paper55.html",
         "outcome": "no-evidence",
         "note": "RLJ 正式稿仅三位港科广作者，EXTEND 与钟梓昕主页均证明书目信息。试验重点是用 IEI 约束消息熵，与同组 IEEE 的完整三指标框架不是重复出版记录；同一预印本 2606.07200 已合并。"
+      },
+      {
+        "year": 2025,
+        "title": "Network Topology and Information Efficiency of Multi-Agent Systems: Study based on MARL",
+        "url": "https://arxiv.org/html/2510.07888v1",
+        "outcome": "no-evidence",
+        "note": "2025-10-09 首版列于佳冬、钟梓昕、Xinren Zhang 署港科广，Sixi Cheng 署新加坡科技设计大学。原文另有有向无环图拓扑及同质、异质网格任务的实验，和同组两篇正式稿分别核查。未见调查范围内企业的具名参与。"
       },
       {
         "year": 2026,
