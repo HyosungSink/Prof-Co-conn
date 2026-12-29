@@ -1,5 +1,27 @@
 // Indexed by verified Google Scholar ID so joint appointments share the same audit.
 const facultyPaperAudits = {
+  "k-chMpIAAAAJ": {
+    "from": "2023-01-01",
+    "through": "2026-11-12",
+    "exhausted": false,
+    "sources": [
+      "http://faculty.hitsz.edu.cn/zhangmeishan",
+      "https://openreview.net/forum?id=rywd4Tm9jn",
+      "https://arxiv.org/html/2611.10840v1",
+      "https://openreview.net/profile?id=~Peiming_Guo1",
+      "https://guopeiming.github.io/"
+    ],
+    "papers": [
+      {
+        "year": 2026,
+        "title": "Simple Test-Time Refinement for Plot-to-Code Generation via Visual-Code Diagnostics",
+        "url": "https://openreview.net/forum?id=rywd4Tm9jn",
+        "outcome": "lead",
+        "note": "NeurIPS 题录与 arXiv:2611.10840 同篇。郭培铭列哈工大（深圳）博士学籍及具名导师张民、张梅山，两位均同篇。其本人履历列 2026 年 7 至 9 月在华为实习。首稿列 Huawei CodeArts 团队三名作者及 CCF－华为胡杨林基金项目编号。还需具名材料核实郭培铭在华为实习期间承担了本篇的研究职责。"
+      }
+    ],
+    "note": "已核一篇公开论文。完整书目仍待逐篇梳理。"
+  },
   "AK9VF30AAAAJ": {
     "from": "2023-01-01",
     "through": "2026-11-12",
@@ -239,12 +261,23 @@ const facultyPaperAudits = {
     "through": "2026-11-12",
     "exhausted": false,
     "sources": [
+      "https://openreview.net/forum?id=rywd4Tm9jn",
+      "https://arxiv.org/html/2611.10840v1",
+      "https://openreview.net/profile?id=~Peiming_Guo1",
+      "https://guopeiming.github.io/",
       "http://faculty.hitsz.edu.cn/MinZhang",
       "https://zhangmin-nlp-ai.github.io/Students-Supervised/",
       "https://raojay7.github.io/",
       "https://aclanthology.org/people/jun-rao/"
     ],
     "papers": [
+      {
+        "year": 2026,
+        "title": "Simple Test-Time Refinement for Plot-to-Code Generation via Visual-Code Diagnostics",
+        "url": "https://openreview.net/forum?id=rywd4Tm9jn",
+        "outcome": "lead",
+        "note": "NeurIPS 题录与 arXiv:2611.10840 同篇。郭培铭列哈工大（深圳）博士学籍及具名导师张民、张梅山，两位均同篇。其本人履历列 2026 年 7 至 9 月在华为实习。首稿列 Huawei CodeArts 团队三名作者及 CCF－华为胡杨林基金项目编号。还需具名材料核实郭培铭在华为实习期间承担了本篇的研究职责。"
+      },
       {
         "year": 2026,
         "title": "Mining or Synthesis? Rethinking Exploration Efficiency in Iterative Alignment of Mathematical Reasoning",
@@ -325,7 +358,7 @@ const facultyPaperAudits = {
         "note": "2023 年在线发布，2024 年刊发。饶隽的实习履历列京东探索研究院 2021 年 11 月至 2022 年 4 月项目并注明企业导师丁亮。张民的名录列饶隽自 2023 年 3 月起为其指导的博士生，仍需该段实习期间的校内硕士指导证据。"
       }
     ],
-    "note": "先核对与饶隽的 8 篇共同论文，核实两段华为实习成果并区分更早的京东实习。张民的完整论文书目仍在梳理。"
+    "note": "已核对与饶隽的共同论文，区分两段华为实习和更早的京东实习，并记录郭培铭一篇华为合著的证据缺口。张民的完整论文书目仍在梳理。"
   },
   "5Q3pYrsAAAAJ": {
     "from": "2023-01-01",
