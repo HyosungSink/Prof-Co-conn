@@ -74381,6 +74381,71 @@ const facultyPaperAudits = {
     ],
     "note": "已从两篇公开署名的合著论文开始梳理，完整书目正在核对。"
   },
+  "7Ws0QHYAAAAJ": {
+    "from": "2023-01-01",
+    "through": "2026-11-12",
+    "exhausted": false,
+    "sources": [
+      "https://sai.sjtu.edu.cn/cn/facultydetails/zzjs/zhangzhipeng",
+      "https://zhipengzhang.cn/",
+      "https://uason-chen.github.io/",
+      "https://openaccess.thecvf.com/content/ICCV2025/html/Wang_Mamba-3VL_Taming_State_Space_Model_for_3D_Vision_Language_Learning_ICCV_2025_paper.html"
+    ],
+    "papers": [
+      {
+        "title": "Mamba-3VL: Taming State Space Model for 3D Vision Language Learning",
+        "url": "https://openaccess.thecvf.com/content/ICCV2025/papers/Wang_Mamba-3VL_Taming_State_Space_Model_for_3D_Vision_Language_Learning_ICCV_2025_paper.pdf",
+        "year": 2025,
+        "outcome": "lead",
+        "note": "ICCV 正式原文和张志鹏个人书目均列其为通讯作者。第一作者 Yuan Wang 同署清华大学与腾讯 ARC Lab，原文的腾讯实习脚注未具名。陈禹昕个人页列腾讯 ARC Lab 研究员及本篇论文。仍待核实在读作者身份、具名指导及脚注对应的作者。"
+      }
+    ],
+    "note": "已核一篇本人同篇署名的 ICCV 论文，完整书目待梳理。"
+  },
+  "sm_uYE8AAAAJ": {
+    "from": "2023-01-01",
+    "through": "2026-11-12",
+    "exhausted": false,
+    "sources": [
+      "https://cs.ustc.edu.cn/2020/0906/c23235a460129/page.htm",
+      "https://arxiv.org/abs/2605.11739",
+      "https://openreview.net/forum?id=DZ7U9SWcJx",
+      "https://openreview.net/profile?id=~Cai_Yuchen1",
+      "https://orcid.org/0009-0001-5438-9459"
+    ],
+    "papers": [
+      {
+        "title": "Learning to Foresee: Unveiling the Unlocking Efficiency of On-Policy Distillation",
+        "url": "https://arxiv.org/html/2605.11739v3",
+        "year": 2026,
+        "outcome": "lead",
+        "note": "2026-05-12 首发，NeurIPS 正式题录列孙广中为合著者。原文具名注明 Yuchen Cai 在腾讯实习期间完成本研究，其 OpenReview 档案列同篇刘贵全为博士导师，并列博士学习为 2022 至 2025 年。仍待核实开展本项工作时的在读状态。"
+      }
+    ],
+    "note": "已核首篇有明确腾讯实习脚注的合著，完整书目待梳理。"
+  },
+  "pXkPq3YAAAAJ": {
+    "from": "2023-01-01",
+    "through": "2026-11-12",
+    "exhausted": false,
+    "sources": [
+      "https://facultyprofiles.hkust-gz.edu.cn/faculty-personal-page/ZHAO-Tianxiang/tianxiangz#new_tab",
+      "https://tianxiangzhao.github.io/",
+      "https://arxiv.org/abs/2605.11739",
+      "https://openreview.net/forum?id=DZ7U9SWcJx",
+      "https://openreview.net/profile?id=~Cai_Yuchen1"
+    ],
+    "papers": [
+      {
+        "title": "Learning to Foresee: Unveiling the Unlocking Efficiency of On-Policy Distillation",
+        "url": "https://arxiv.org/html/2605.11739v3",
+        "year": 2026,
+        "outcome": "lead",
+        "note": "2026-05-12 首发，原文列 Tianxiang Zhao 署香港科技大学（广州），与本人履历所载 2026 年 2 月入职相符。腾讯实习脚注对应 Yuchen Cai，其公开档案列中科大刘贵全为博士导师。仍待核实该作者在研究时的在读状态，以及港科广分支的具名学生与指导证据。"
+      }
+    ],
+    "note": "已核首篇同篇合著与公开任职，完整书目待梳理。"
+  },
   "T7Wa3GQAAAAJ": {
     "from": "2023-01-01",
     "through": "2026-11-12",
