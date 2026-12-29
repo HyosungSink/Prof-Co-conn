@@ -47,6 +47,26 @@ const survey = {
   ],
   records: [
     {
+      id: 'alibaba-spatialgeneval-bupt-man-zhang',
+      paperId: 'arxiv:2601.20354',
+      company: '阿里巴巴',
+      team: '高德（Amap）',
+      school: '北京邮电大学',
+      studentSchool: '北京邮电大学',
+      faculty: [ '张曼 · Man Zhang', '北京邮电大学人工智能学院教授、博士生导师，以北邮署名共同发表。', 'https://teacher.bupt.edu.cn/zhangman/zh_CN/index/244915/list/index.htm' ],
+      employee: [ 'Xuecai Hu', '公开履历列自 2025 年起任阿里高德研究员，与本篇作者单位一致。', 'https://openreview.net/profile?id=~Xuecai_Hu2' ],
+      student: [ '王增宾 · Zengbin Wang', '本人资料列 2022 至 2026 年在北邮读博，2025 至 2026 年在阿里巴巴实习；论文第一作者双署北邮和阿里高德。', 'https://openreview.net/profile?id=~Zengbin_Wang1' ],
+      title: 'Everything in Its Place: Benchmarking Spatial Intelligence of Text-to-Image Models',
+      short: 'SpatialGenEval',
+      date: '2026-01-26',
+      venue: 'ICLR 2026',
+      area: '视觉与多模态',
+      paper: 'https://arxiv.org/html/2601.20354v2',
+      extra: [ [ 'ICLR 正式题录', 'https://openreview.net/forum?id=ddFN3lWpIr' ], [ '阿里高德项目仓库', 'https://github.com/AMAP-ML/SpatialGenEval' ], [ '第一作者上传评测代码的记录', 'https://github.com/AMAP-ML/SpatialGenEval/commit/ff0f0ecc625f715b0e93777173d83520d622efa0' ] ],
+      evidence: '同题同署名的会议论文与预印本归并。原文说明研究在阿里高德实习期间完成，王增宾为唯一双署北邮和阿里高德的作者。本人公开履历确认同期北邮博士学籍和阿里实习，并以 wzb-bupt 账号在高德项目仓库上传评测代码。博士导师张曼和高德研究员 Xuecai Hu 均为论文作者。',
+      advising: [ '博士导师', '张曼的北邮官方学生档案具名列王增宾于 2022 年 9 月入学；王增宾的公开学术档案具名列张曼为 2022 至 2026 年的博士导师。', 'https://teacher.bupt.edu.cn/zhangman/zh_CN/xsxx/244929/content/59754.htm#xsxx' ]
+    },
+    {
       id: 'bytedance-hybridforcing-polyu-lei-zhang',
       paperId: 'arxiv:2604.10103',
       company: '字节跳动',

@@ -3,6 +3,7 @@
 const facultyMetrics = {
   checked: "2026-11-13",
   profiles: [
+    ["张曼 · Man Zhang", [21, "yPvtwagAAAAJ", "https://scholar.google.com/citations?user=yPvtwagAAAAJ&hl=en", "Google 学术总 H 指数，2026-12-30 核对"]],
     ["An Zhang", [37, "BcX7GJcAAAAJ"]],
     ["Bei Yu", [65, "tGneTm4AAAAJ"]],
     ["Erkun Yang", [22, "jo8L49AAAAAJ", "https://adscientificindex.com/scientist/erkun-yang/1450481/", "AD Scientific Index 收录的 Google 学术快照"]],
