@@ -6,7 +6,7 @@ function paperKeys(record) {
     const host = url.hostname.replace(/^www\./, '');
     const path = decodeURIComponent(url.pathname).replace(/\/$/, '');
     const arxiv = host === 'arxiv.org' && path.match(/^\/(?:abs|html|pdf)\/((?:\d{4}\.\d{4,5}|[a-z-]+\/\d{7}))(?:v\d+)?(?:\.pdf)?$/i);
-    const acl = host === 'aclanthology.org' && path.match(/^\/((?:\d{4}\.[\w-]+\.[\w-]+\.\d+|[A-Z]\d{2}-\d{4}))(?:v\d+)?(?:\.pdf)?$/i);
+    const acl = host === 'aclanthology.org' && path.match(/^\/((?:\d{4}\.[\w-]+(?:\.[\w-]+)?\.\d+|[A-Z]\d{2}-\d{4}))(?:v\d+)?(?:\.pdf)?$/i);
     const openReview = host === 'openreview.net' && /^\/(?:forum|pdf)$/.test(path) && url.searchParams.get('id');
     if (arxiv) keys.push(`id:arxiv:${arxiv[1].toLowerCase()}`);
     if (acl) keys.push(`id:acl:${acl[1].toLowerCase()}`);
