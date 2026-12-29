@@ -9170,9 +9170,17 @@ const facultyPaperAudits = {
       "https://www.pengfeiwang.net/publications",
       "https://arxiv.org/pdf/2407.01085v1",
       "https://github.com/LucaOne",
-      "https://deepspatial2024.github.io/"
+      "https://deepspatial2024.github.io/",
+      "https://arxiv.org/abs/2512.22972v1"
     ],
     "papers": [
+      {
+        "title": "Wavelet-based Multi-View Fusion of 4D Radar Tensor and Camera for Robust 3D Object Detection",
+        "url": "https://arxiv.org/pdf/2512.22972v2",
+        "year": 2025,
+        "outcome": "no-evidence",
+        "note": "2025-12-28 首稿及 2026-01-15 修订版均列 Hui Xiong。修订版 PDF 首页列熊辉署港科广人工智能学域，Jianan Liu 署 Motional AI，其他作者署高校。Motional AI 超出本调查企业范围。"
+      },
       {
         "title": "Anti-Length Shift: Dynamic Outlier Truncation for Training Efficient Reasoning Models",
         "url": "https://aclanthology.org/2026.acl-long.1047/",
@@ -74481,7 +74489,10 @@ const facultyPaperAudits = {
       "https://arxiv.org/abs/2512.12378v1",
       "https://arxiv.org/abs/2601.07060v1",
       "https://arxiv.org/abs/2512.17897v1",
-      "https://arxiv.org/abs/2303.00462v1"
+      "https://arxiv.org/abs/2303.00462v1",
+      "https://arxiv.org/html/2606.10832v1",
+      "https://arxiv.org/html/2602.11554v1",
+      "https://arxiv.org/abs/2512.22972v1"
     ],
     "papers": [
       {
@@ -74511,9 +74522,65 @@ const facultyPaperAudits = {
         "year": 2023,
         "outcome": "no-evidence",
         "note": "2023-03-01 首稿与本人书目所列 CVPR 2023 作品对应。丁方强及另一位作者署爱丁堡大学，另两位署代尔夫特理工大学。致谢列英国 EPSRC 经费与 Google 云研究额度，未见调查范围内企业的具名参与。"
+      },
+      {
+        "title": "Refine Actions If Needed: Adaptive Action Chunk Refinement for Robot Manipulation",
+        "url": "https://arxiv.org/html/2610.19765v1",
+        "year": 2026,
+        "outcome": "no-evidence",
+        "note": "2026-10-14 首版列丁方强署港科广并为通讯作者。其余署名涉及北京理工大学、上海交通大学、牛津大学和南洋理工大学，作者栏未见调查范围内企业。"
+      },
+      {
+        "title": "Radar2Plan: Benchmarking 4D Radar for End-to-End Open-Loop Ego-Trajectory Planning",
+        "url": "https://arxiv.org/html/2610.06121v1",
+        "year": 2026,
+        "outcome": "no-evidence",
+        "note": "2026-10-05 首版列丁方强为合著者，原文署名栏列港科广、上海交通大学和牛津大学，未见调查范围内企业具名参与。"
+      },
+      {
+        "title": "mmHRI: Towards Privacy-Preserving Human-Robot Interaction with Millimeter-Wave Radar",
+        "url": "https://arxiv.org/html/2609.34220v2",
+        "year": 2026,
+        "outcome": "no-evidence",
+        "note": "2026-09-28 首稿和 09-30 修订版署丁方强为港科广。其余作者署南洋理工大学和湖南大学，未见调查范围内企业作者。"
+      },
+      {
+        "title": "GUIDE: Goal-Initialized Directional Understanding for End-to-End Legged Navigation",
+        "url": "https://arxiv.org/html/2606.10832v2",
+        "year": 2026,
+        "outcome": "no-evidence",
+        "note": "2026-06-09 首稿使用 Visual Navigation 副标题，09-24 修订版同编号改为 Legged Navigation，并列丁方强署港科广。中国电信 TeleAI 作者署名明确，该企业超出本调查范围。"
+      },
+      {
+        "title": "Physion-Eval: Evaluating Physical Realism in Generated Video via Human Reasoning",
+        "url": "https://arxiv.org/html/2603.19607v1",
+        "year": 2026,
+        "outcome": "no-evidence",
+        "note": "2026-03-20 首版列丁方强署麻省理工学院，其余另署斯坦福、哈佛、Physion Labs 与 Character AI。末者的作者脚注说明相关工作在该公司之外完成。原文未见调查范围内企业。"
+      },
+      {
+        "title": "Seeking Physics in Diffusion Noise",
+        "url": "https://arxiv.org/html/2603.14294v1",
+        "year": 2026,
+        "outcome": "no-evidence",
+        "note": "2026-03-15 首版三位作者分别署布朗大学、爱丁堡大学及麻省理工学院，丁方强署麻省理工学院。原文作者栏未见调查范围内企业。"
+      },
+      {
+        "title": "HyperDet: 3D Object Detection with Hyper 4D Radar Point Clouds",
+        "url": "https://arxiv.org/html/2602.11554v5",
+        "year": 2026,
+        "outcome": "no-evidence",
+        "note": "2026-02-12 首版与 09-21 第五版同编号，修订版列丁方强为港科广通讯作者。其他作者署港科广、爱丁堡大学或牛津大学，作者栏未见调查范围内企业。"
+      },
+      {
+        "title": "Wavelet-based Multi-View Fusion of 4D Radar Tensor and Camera for Robust 3D Object Detection",
+        "url": "https://arxiv.org/pdf/2512.22972v2",
+        "year": 2025,
+        "outcome": "no-evidence",
+        "note": "2025-12-28 首稿，2026-01-15 修订。PDF 首页脚注列丁方强署麻省理工学院，熊辉署港科广，Jianan Liu 署 Motional AI，其余为高校作者。Motional AI 超出本调查企业范围。"
       }
     ],
-    "note": "已从本人公开书目及原稿核对四篇论文和首次公开日期，完整书目待梳理。"
+    "note": "已核本人书目中的 12 篇论文及首稿日期，部分近期预印本的修订版与首稿已逐项对照。其余书目仍在梳理。"
   },
   "T7Wa3GQAAAAJ": {
     "from": "2023-01-01",
