@@ -46,12 +46,15 @@ const facultyPaperAudits = {
   "C1uDgL8AAAAJ": {
     "from": "2023-01-01",
     "through": "2026-11-12",
-    "exhausted": false,
+    "exhausted": true,
     "sources": [
       "https://saasweb.hku.hk/staff/jinhongd",
       "https://jinhongdu-lab.github.io/publications/",
       "https://scholar.google.com/citations?user=C1uDgL8AAAAJ&hl=en&view_op=list_works&sortby=pubdate&pagesize=100",
-      "https://openreview.net/forum?id=Fx8AtzGlTS"
+      "https://openreview.net/forum?id=Fx8AtzGlTS",
+      "https://www.biorxiv.org/content/10.64898/2026.10.05.756839v1.article-info",
+      "https://openreview.net/forum?id=p3Y9B90R5x",
+      "https://doi.org/10.1080/01621459.2022.2133718"
     ],
     "papers": [
       {
@@ -87,7 +90,7 @@ const facultyPaperAudits = {
         "title": "Revisiting Optimism and Model Complexity in the Wake of Overparameterized Machine Learning",
         "url": "https://arxiv.org/html/2410.01259",
         "outcome": "no-evidence",
-        "note": "首稿作者列加州大学伯克利分校与卡内基梅隆大学统计或机器学习单位。"
+        "note": "已核公开稿作者列加州大学伯克利分校与卡内基梅隆大学统计或机器学习单位。"
       },
       {
         "year": 2026,
@@ -151,9 +154,107 @@ const facultyPaperAudits = {
         "url": "https://doi.org/10.1093/jrsssb/qkae092",
         "outcome": "no-evidence",
         "note": "作者目录记录 2024 年在线出版，Google 学术按 2025 卷期列，同一 arXiv:2310.01374 去重。已核公开稿作者表与单位，未见范围内企业署名。"
+      },
+      {
+        "year": 2026,
+        "title": "Transcriptional perturbation effects remain structured beyond the leading global trend",
+        "url": "https://www.biorxiv.org/content/10.64898/2026.10.05.756839v1.article-info",
+        "outcome": "no-evidence",
+        "note": "生物预印本页面记录 2026 年 10 月 11 日公开。作者单位列芝加哥大学、达特茅斯学院和香港大学，未见范围内企业署名。"
+      },
+      {
+        "year": 2026,
+        "title": "Risk-Calibrated Balancing for High-Dimensional Causal Extrapolation",
+        "url": "https://arxiv.org/pdf/2609.34482v1",
+        "outcome": "no-evidence",
+        "note": "首版首页脚注列 Fenglin Yang 署中央财经大学，其余作者署香港大学，未见范围内企业作者。"
+      },
+      {
+        "year": 2026,
+        "title": "Semiparametric Inference for Dynamic Causal Effects from Observational Time Series",
+        "url": "https://arxiv.org/html/2609.27531",
+        "outcome": "no-evidence",
+        "note": "公开稿列 Shibo Yu、Yan Chen、Jin-Hong Du 和 Guodong Li 共同署香港大学统计及精算学系。"
+      },
+      {
+        "year": 2026,
+        "title": "AI-Augmented Statistical Network Estimation with Proxy Gene Embeddings",
+        "url": "https://arxiv.org/pdf/2607.05774v1",
+        "outcome": "no-evidence",
+        "note": "首版列 Yan Chen 与 Jin-Hong Du 署香港大学，Weijing Tang 署卡内基梅隆大学，未见范围内企业。"
+      },
+      {
+        "year": 2026,
+        "title": "Uncovering causal relationships in single-cell omic studies with causarray",
+        "url": "https://doi.org/10.1093/bib/bbag175",
+        "outcome": "no-evidence",
+        "note": "出版方题录列香港大学、卡内基梅隆大学与匹兹堡大学作者。2025 年 bioRxiv:10.1101/2025.01.30.635593 与正式稿作一篇。"
+      },
+      {
+        "year": 2026,
+        "title": "Assumption-lean post-integrated inference with surrogate-control outcomes",
+        "url": "https://doi.org/10.1093/biomet/asag004",
+        "outcome": "no-evidence",
+        "note": "Biometrika 与 arXiv:2410.04996 同篇。公开稿作者署香港大学与卡内基梅隆大学。"
+      },
+      {
+        "year": 2025,
+        "title": "Causal inference for genomic data with multiple heterogeneous outcomes",
+        "url": "https://doi.org/10.1080/01621459.2025.2468014",
+        "outcome": "no-evidence",
+        "note": "期刊与 arXiv:2404.09119 归并。公开稿作者机构为卡内基梅隆大学，未见范围内企业。"
+      },
+      {
+        "year": 2025,
+        "title": "Augmented doubly robust post-imputation inference for proteomic data",
+        "url": "https://doi.org/10.1214/25-AOAS2012",
+        "outcome": "no-evidence",
+        "note": "正式题录列首尔大学与卡内基梅隆大学作者。arXiv:2403.15802 与期刊版按同篇。"
+      },
+      {
+        "year": 2024,
+        "title": "Joint trajectory inference for single-cell genomics using deep learning with a mixture prior",
+        "url": "https://doi.org/10.1073/pnas.2316256121",
+        "outcome": "no-evidence",
+        "note": "2024 年 PNAS 正式稿作者署卡内基梅隆大学、得州大学奥斯汀分校、芝加哥大学。2020 年题录为同一工作的早期预印本。"
+      },
+      {
+        "year": 2023,
+        "title": "Bagging in overparameterized learning: Risk characterization and risk monotonization",
+        "url": "https://www.jmlr.org/papers/v24/23-0887.html",
+        "outcome": "no-evidence",
+        "note": "JMLR 正式出版在 2023 年，早期 arXiv:2210.11445 按同篇。公开稿作者署加州大学伯克利分校及卡内基梅隆大学。"
+      },
+      {
+        "year": 2026,
+        "title": "Effects of distance metrics and scaling on the perturbation discrimination score",
+        "url": "https://openreview.net/forum?id=p3Y9B90R5x",
+        "outcome": "no-evidence",
+        "note": "ICLR 研讨会题录与 2025 年 arXiv:2511.16954 同篇。预印本列芝加哥大学、达特茅斯学院及香港大学作者。"
+      },
+      {
+        "year": 2026,
+        "title": "Flow-Disentangled Feature Importance",
+        "url": "https://openreview.net/forum?id=Fx8AtzGlTS",
+        "outcome": "no-evidence",
+        "note": "ICLR 正式稿署中山大学、St. Jude Children’s Research Hospital 和香港大学。与 Du、Roeder、Wasserman 的 2025 年预印本标题、作者及正式记录不同，各计一篇。"
+      },
+      {
+        "year": 2026,
+        "title": "Distance-Preserving Representations for Genomic Spatial Reconstruction",
+        "url": "https://doi.org/10.1109/TCBBIO.2025.3628794",
+        "outcome": "no-evidence",
+        "note": "正式卷期 2026，作者列卡内基梅隆大学及香港大学。作者目录注明为 BIOKDD 2024 短稿的扩展，两版共用 arXiv:2408.00911，按同一工作核对；早期会议稿两人均署卡内基梅隆大学。"
+      },
+      {
+        "year": 2026,
+        "title": "Conditional Value-at-Risk portfolio optimization in high dimensions",
+        "url": "https://doi.org/10.4310/SII.260602011232",
+        "outcome": "no-evidence",
+        "note": "正式题录三位作者分署香港大学与中国科学技术大学，未见范围内企业署名。"
       }
     ],
-    "note": "已对照本人论文目录、Google 学术与正式出版记录，分批核实作者署名。仍有目录条目的正式版本、作者机构和工作边界待复查。"
+    "note": "交叉核对本人论文目录、Google 学术及正式会刊，逐篇记录 28 项。正式版、同编号扩展与单列补充材料按同一工作核对。High-dimensional portfolio selection with cardinality constraints 2022 年已由期刊正式在线出版，2023 年为同稿卷期，已从调查期计数排除。学位论文亦未计入。"
   },
   "k-chMpIAAAAJ": {
     "from": "2023-01-01",
