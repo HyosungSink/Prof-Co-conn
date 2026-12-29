@@ -1,5 +1,113 @@
 // Indexed by verified Google Scholar ID so joint appointments share the same audit.
 const facultyPaperAudits = {
+  "0nquEkQAAAAJ": {
+    "from": "2023-01-01",
+    "through": "2026-11-12",
+    "exhausted": true,
+    "sources": [
+      "https://cse.hkust.edu.hk/admin/people/faculty/profile/scheng",
+      "https://cse.hkust.edu.hk/faculty/scheng/",
+      "https://dblp.org/pid/c/SiuWingCheng.html",
+      "https://scholar.google.com/citations?user=0nquEkQAAAAJ&hl=en&view_op=list_works&sortby=pubdate&pagesize=100",
+      "https://arxiv.org/search/?query=Siu-Wing+Cheng&searchtype=author",
+      "https://orcid.org/0000-0002-3557-9935",
+      "https://doi.org/10.4230/DagRep.13.5.165"
+    ],
+    "papers": [
+      {
+        "year": 2026,
+        "title": "Sparse Signal Recovery from Random Measurements",
+        "url": "https://arxiv.org/html/2601.10569v1",
+        "outcome": "no-evidence",
+        "note": "首稿与 IEEE ISIT 正式记录 10.1109/ISIT62367.2026.11653919 归并。两位作者均署香港科技大学。"
+      },
+      {
+        "year": 2025,
+        "title": "A Dynamic Working Set Method for Compressed Sensing",
+        "url": "https://arxiv.org/html/2505.09370v1",
+        "outcome": "no-evidence",
+        "note": "预印本与 COCOON 正式版 10.1007/978-981-95-0218-9_12 归并。正式题录确认 Siu-Wing Cheng 署名；首稿列两位作者的共同单位为香港科技大学。"
+      },
+      {
+        "year": 2025,
+        "title": "Simplification of Trajectory Streams",
+        "url": "https://doi.org/10.4230/LIPIcs.SoCG.2025.34",
+        "outcome": "no-evidence",
+        "note": "2025 年预印本及 SoCG 版与 2026 年期刊版归并。会议出版页列 Siu-Wing Cheng、Haoqiang Huang 署香港科技大学，Le Jiang 署中国科学技术大学，资助来自香港研究资助局。"
+      },
+      {
+        "year": 2025,
+        "title": "Constant Approximation of Fréchet Distance in Strongly Subquadratic Time",
+        "url": "https://arxiv.org/html/2503.12746v1",
+        "outcome": "no-evidence",
+        "note": "核对预印本与 STOC 正式题录 10.1145/3717823.3718157。首稿列香港科技大学和中国人民大学作者，所核披露未见范围内企业作者。"
+      },
+      {
+        "year": 2024,
+        "title": "Fréchet Distance in Subquadratic Time",
+        "url": "https://arxiv.org/html/2407.05231v1",
+        "outcome": "no-evidence",
+        "note": "2024 年预印本与 2025 年 SODA 成果 10.1137/1.9781611978322.173 归并。预印本两位作者均署香港科技大学。"
+      },
+      {
+        "year": 2024,
+        "title": "A Fast Method for Lasso and Logistic Lasso",
+        "url": "https://arxiv.org/html/2402.02463v1",
+        "outcome": "no-evidence",
+        "note": "预印本列 Siu-Wing Cheng 和 Man Ting Wong 均署香港科技大学，所核披露未见范围内企业作者。"
+      },
+      {
+        "year": 2024,
+        "title": "Polynomial-time Combinatorial Algorithm for General Max-Min Fair Allocation",
+        "url": "https://doi.org/10.1007/s00453-023-01105-3",
+        "outcome": "no-evidence",
+        "note": "2023 年在线发表，2024 年编入 Algorithmica 卷期。正式页列香港科技大学、国立清华大学与国立台湾大学，资助来自香港研资局和台湾科研基金。"
+      },
+      {
+        "year": 2023,
+        "title": "Geometric Matching and Bottleneck Problems",
+        "url": "https://doi.org/10.4230/LIPIcs.SoCG.2024.31",
+        "outcome": "no-evidence",
+        "note": "2023 年预印本首版题作 Geometric Assignment and Geometric Bottleneck，后来改题并于 SoCG 2024 发表。四位作者署名机构包括卢布尔雅那大学、香港科技大学和拜罗伊特大学；会议出版披露未见范围内企业作者。"
+      },
+      {
+        "year": 2023,
+        "title": "Solving Fréchet Distance Problems by Algebraic Geometric Methods",
+        "url": "https://arxiv.org/html/2308.14569v1",
+        "outcome": "no-evidence",
+        "note": "2023 年预印本与 SODA 2024 正式版 10.1137/1.9781611977912.158 归并。两位作者均署香港科技大学。"
+      },
+      {
+        "year": 2023,
+        "title": "Shortest Journeys in Directed Temporal Graphs",
+        "url": "https://doi.org/10.1142/S0129054123420030",
+        "outcome": "no-evidence",
+        "note": "期刊出版登记确认 Siu-Wing Cheng 是唯一作者，署香港科技大学，资助列香港研究资助局。"
+      },
+      {
+        "year": 2023,
+        "title": "Approximate Nearest Neighbor for Polygonal Curves under Fréchet Distance",
+        "url": "https://arxiv.org/html/2304.14643v1",
+        "outcome": "no-evidence",
+        "note": "2023 年预印本和 ICALP 正式版 10.4230/LIPIcs.ICALP.2023.40 归并。原文列两位作者均署香港科技大学。"
+      },
+      {
+        "year": 2023,
+        "title": "Curve Simplification and Clustering under Fréchet Distance",
+        "url": "https://arxiv.org/html/2207.07809v2",
+        "outcome": "no-evidence",
+        "note": "2022 年预印本首稿与调查期内 SODA 2023 正式论文 10.1137/1.9781611977554.ch51 归并。两位作者署香港科技大学。"
+      },
+      {
+        "year": 2023,
+        "title": "Solving Proximity Problems for Polygonal Shapes via Polynomials",
+        "url": "https://arxiv.org/html/2308.05998v3",
+        "outcome": "no-evidence",
+        "note": "2023 年 8 月首稿与 2026 年 8 月修订稿归并。公开全文列香港科技大学和波恩大学作者，资助来自香港研究资助局与德国研究基金会。"
+      }
+    ],
+    "note": "交叉核对校方个人书目、DBLP、Google 学术和 arXiv 作者清单，将同一研究的会议版、期刊版和预印本归并。Dagstuhl 23221 为研讨会议程与成果汇总；2022 年发布的研究若本期只有预印本修订也未另计。"
+  },
   "3IV-UTsAAAAJ": {
     "from": "2023-01-01",
     "through": "2026-11-12",
