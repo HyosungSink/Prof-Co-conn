@@ -73099,7 +73099,10 @@ const facultyPaperAudits = {
       "https://p-b-p-b.github.io/",
       "https://eprint.iacr.org/2026/1717",
       "https://eprint.iacr.org/2023/452",
-      "https://doi.org/10.1109/INFOCOM53939.2023.10228972"
+      "https://doi.org/10.1109/INFOCOM53939.2023.10228972",
+      "https://eprint.iacr.org/2026/3405",
+      "https://eprint.iacr.org/2026/3472",
+      "https://arxiv.org/abs/2611.03415v1"
     ],
     "papers": [
       {
@@ -73227,9 +73230,16 @@ const facultyPaperAudits = {
         "year": 2023,
         "outcome": "no-evidence",
         "note": "已核IEEE摘要及完整八名作者的单位，UBC独立正式书目列2023-05-18发表。Zhou署CMU，其他作者署清华、Toronto、UBC、上海树图区块链研究院及IMO Ventures；Conflux/树图和IMO Ventures均不属于本库14家企业，不能计范围关系。未检得更早公开稿；IEEE完整技术正文需登录，致谢及具体学生身份未读取。"
+      },
+      {
+        "title": "O2N2: Efficient Doubly Oblivious Approximate Nearest Neighbor Search",
+        "url": "https://arxiv.org/html/2611.03415v1",
+        "year": 2026,
+        "outcome": "lead",
+        "note": "2026-11-02 首版列 Zhechen Li、Zimai Guo 署北京大学，Chang Shi 和周铭洵署香港科技大学，Cheng Hong 署蚂蚁集团。首版署名支持校企合著线索，仍缺在读身份、具名指导及本项企业任务证据。"
       }
     ],
-    "note": "官方个人书目25项已与DBLP的23个去重工作及ORCID已公开2项交叉，已有18项核查记录、6项早于2023年范围；PRIMUS虽获Asiacrypt2026接收且官方摘要可读，但尚缺2026-11-12之前已公开的时间凭据及论文原文，不自动合并为另一篇同作者PIR工作，保持梳理中。"
+    "note": "已结合本人书目核对 19 篇调查期内公开论文，新增 2026-11-02 首发的 O2N2。ASIACRYPT 会议程序列 PRIMUS 在 12 月报告，IACR 载明其 ePrint 于 2026-12-21 批准公开；ePrint 2026/3472 于 2026-12-22 批准公开，两篇均晚于本轮截止。作者书目所列 One Shuffler 的公开首发凭据仍待核对。"
   },
   "Q9AV25UAAAAJ": {
     "from": "2023-01-01",
