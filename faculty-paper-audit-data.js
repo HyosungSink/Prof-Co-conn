@@ -1,5 +1,43 @@
 // Indexed by verified Google Scholar ID so joint appointments share the same audit.
 const facultyPaperAudits = {
+  "mObXnNIAAAAJ": {
+    "from": "2023-01-01",
+    "through": "2026-11-12",
+    "exhausted": false,
+    "sources": [
+      "https://homepage.hit.edu.cn/xuruifeng",
+      "https://hlt.hitsz.edu.cn/tdjs.htm",
+      "https://hlt.hitsz.edu.cn/info/1001/1575.htm",
+      "https://hlt.hitsz.edu.cn/info/1001/1584.htm"
+    ],
+    "papers": [
+      {
+        "year": 2025,
+        "title": "KDRL: Post-Training Reasoning LLMs via Unified Knowledge Distillation and Reinforcement Learning",
+        "url": "https://arxiv.org/html/2506.02208v1",
+        "outcome": "confirmed",
+        "note": "首稿将华为诺亚方舟实习说明具名标给许鸿凌。哈工大校方公告确认其为徐睿峰指导的 2023 级硕士生，华为高级工程师 Qi Zhu 与徐睿峰均为同篇通讯作者。",
+        "relationIds": [ "huawei-kdrl-hit-ruifeng-xu" ]
+      },
+      {
+        "year": 2023,
+        "title": "A Synthetic Data Generation Framework for Grounded Dialogues",
+        "url": "https://aclanthology.org/2023.acl-long.608v2.pdf",
+        "outcome": "confirmed",
+        "note": "ACL 正式修订稿保留首作者鲍建竹的华为诺亚方舟实验室实习说明。校方名单确认其博士导师徐睿峰，华为研究人员糜飞同篇署名。两版归并。",
+        "relationIds": [ "huawei-syndg-hit-ruifeng-xu" ]
+      },
+      {
+        "year": 2023,
+        "title": "Retrieval-free Knowledge Injection through Multi-Document Traversal for Dialogue Models",
+        "url": "https://aclanthology.org/2023.acl-long.364v1.pdf",
+        "outcome": "existing",
+        "note": "已按论文首作者王睿的华为实习脚注和徐睿峰的校方硕士指导记录收录。华为研究人员糜飞同篇署名。",
+        "relationIds": [ "huawei-retrievalfree-hit-xu" ]
+      }
+    ],
+    "note": "从校方可具名对照的三篇华为合著论文开始，分别核对三名在读学生与徐睿峰的指导关系。调查期完整书目仍在梳理。"
+  },
   "aQblKVwAAAAJ": {
     "from": "2023-01-01",
     "through": "2026-11-12",
