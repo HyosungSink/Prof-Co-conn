@@ -1,5 +1,70 @@
 // Indexed by verified Google Scholar ID so joint appointments share the same audit.
 const facultyPaperAudits = {
+  "Azu2w_MAAAAJ": {
+    "from": "2023-01-01",
+    "through": "2026-11-12",
+    "exhausted": true,
+    "sources": [
+      "https://cse.hkust.edu.hk/admin/people/faculty/profile/arya",
+      "https://cse.hkust.edu.hk/faculty/arya/publications.html",
+      "https://scholar.google.com/citations?hl=en&user=Azu2w_MAAAAJ&view_op=list_works&sortby=pubdate",
+      "https://dblp.org/pid/49/57",
+      "https://arxiv.org/search/?query=Sunil+Arya&searchtype=author",
+      "https://arxiv.org/abs/2611.36466"
+    ],
+    "papers": [
+      {
+        "year": 2026,
+        "title": "Duality Bounds for Convexified Packing in Hilbert Geometry",
+        "url": "https://arxiv.org/html/2608.05533v1",
+        "outcome": "no-evidence",
+        "note": "原文列安雅信署香港科技大学、David M. Mount 署马里兰大学。未见可确认的范围内企业关系。"
+      },
+      {
+        "year": 2026,
+        "title": "On the Duality of Coverings in Hilbert Geometry",
+        "url": "https://arxiv.org/html/2603.18929v1",
+        "outcome": "no-evidence",
+        "note": "原文作者署香港科技大学、马里兰大学。所列资助为香港研究资助局项目。"
+      },
+      {
+        "year": 2026,
+        "title": "Cauchy's Surface Area Formula in the Funk Geometry",
+        "url": "https://arxiv.org/html/2601.16468v1",
+        "outcome": "no-evidence",
+        "note": "预印本和 SoCG 正式版（10.4230/LIPIcs.SoCG.2026.8）归并。原文两位作者署香港科技大学、马里兰大学，列香港研究资助局资助。"
+      },
+      {
+        "year": 2026,
+        "title": "Optimal Area-Sensitive Bounds for Polytope Approximation",
+        "url": "https://doi.org/10.1007/s00454-025-00815-5",
+        "outcome": "no-evidence",
+        "note": "核对 2026 年 1 月发表的期刊全文，归并 2023 年预印本；期刊注明 2012 年会议初稿。三位作者分别署香港科技大学、艾克斯－马赛大学、马里兰大学，所列资助为香港研资局、法国 ANR 和美国 NSF。"
+      },
+      {
+        "year": 2025,
+        "title": "Support Vector Machines in the Hilbert Geometry",
+        "url": "https://doi.org/10.4230/LIPIcs.WADS.2025.3",
+        "outcome": "no-evidence",
+        "note": "WADS 出版记录列安雅信署香港科技大学，其余四位作者署马里兰大学。安雅信所列资助为香港研究资助局项目。"
+      },
+      {
+        "year": 2023,
+        "title": "Optimal Volume-Sensitive Bounds for Polytope Approximation",
+        "url": "https://arxiv.org/html/2303.09586v1",
+        "outcome": "no-evidence",
+        "note": "2023 年预印本、SoCG 论文和 2025 年期刊版归并。原文作者署香港科技大学、马里兰大学；列明香港研究资助局项目。"
+      },
+      {
+        "year": 2023,
+        "title": "Economical Convex Coverings and Applications",
+        "url": "https://arxiv.org/html/2303.08349v1",
+        "outcome": "no-evidence",
+        "note": "原文注明 2023 年 SODA 会议版，和 2024 年期刊版归并。作者署香港科技大学、艾克斯－马赛大学、马里兰大学；所列资助为香港研资局、法国 ANR 和美国 NSF。"
+      }
+    ],
+    "note": "核对学校个人论文表、已核实的 Google 学术主页、DBLP 和 arXiv 作者检索。将同一论文的预印本和正式版合并。排除 2019 年 SODA 论文的原题重传、软件包、整册会议录、姓名误匹配和 2026-11-26 才提交的论文。"
+  },
   "tAK5l1IAAAAJ": {
     "from": "2023-01-01",
     "through": "2026-11-12",
