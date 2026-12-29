@@ -1,5 +1,28 @@
 // Indexed by verified Google Scholar ID so joint appointments share the same audit.
 const facultyPaperAudits = {
+  "vUvt8JYAAAAJ": {
+    "from": "2023-01-01",
+    "through": "2026-11-12",
+    "exhausted": false,
+    "sources": [
+      "https://cs.nju.edu.cn/yuanyao/",
+      "https://cs.nju.edu.cn/yuanyao/teaching.htm",
+      "https://scholar.google.com/citations?user=vUvt8JYAAAAJ&hl=en",
+      "https://arxiv.org/abs/2509.24239v1",
+      "https://arxiv.org/html/2509.24239v4",
+      "https://siqi-bao.github.io/"
+    ],
+    "papers": [
+      {
+        "year": 2025,
+        "title": "ChessArena: A Chess Testbed for Evaluating Strategic Reasoning Capabilities of Large Language Models",
+        "url": "https://cs.nju.edu.cn/yuanyao/static/acl2026a.pdf",
+        "outcome": "confirmed",
+        "note": "2025-09-29 首版与 ACL 2026 正式稿合并。正式稿首页给 Jincheng Liu 加注，注明在百度实习期间完成本研究。南京大学姚远将其具名列入硕士名单，百度 NLP 在任高级研发工程师 Siqi Bao 与两人同篇。"
+      }
+    ],
+    "note": "已从本人主页列出的 ACL 论文和硕士指导记录开始，完整书目仍在梳理。"
+  },
   "Azu2w_MAAAAJ": {
     "from": "2023-01-01",
     "through": "2026-11-12",

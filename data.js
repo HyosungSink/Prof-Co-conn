@@ -47,6 +47,26 @@ const survey = {
   ],
   records: [
     {
+      id: 'baidu-chessarena-nju-yuan-yao',
+      paperId: 'arxiv:2509.24239',
+      company: '百度',
+      team: '百度 NLP',
+      school: '南京大学',
+      studentSchool: '南京大学',
+      faculty: [ '姚远 · Yuan Yao', '南京大学计算机学院教授，正式稿为南京大学署名通讯作者。', 'https://cs.nju.edu.cn/yuanyao/' ],
+      employee: [ 'Siqi Bao', '本人主页记载 2017 年加入百度 NLP，任高级研发工程师。正式稿署百度并列其百度邮箱。', 'https://siqi-bao.github.io/' ],
+      student: [ 'Jincheng Liu', '姚远的南京大学主页将其列为 2026 年毕业的硕士；2025 年首稿与 ACL 版均署南京大学，正式稿单独标明其在百度实习期内完成本项研究。', 'https://cs.nju.edu.cn/yuanyao/teaching.htm' ],
+      title: 'ChessArena: A Chess Testbed for Evaluating Strategic Reasoning Capabilities of Large Language Models',
+      short: 'ChessArena',
+      date: '2025-09-29',
+      venue: 'ACL 2026',
+      area: '语言模型与智能体',
+      paper: 'https://cs.nju.edu.cn/yuanyao/static/acl2026a.pdf',
+      extra: [ [ '2025 年首版题录', 'https://arxiv.org/abs/2509.24239v1' ], [ '带实习脚注的修订稿', 'https://arxiv.org/html/2509.24239v4' ], [ '论文项目仓库', 'https://github.com/XiaoFaJiang/ChessArena' ] ],
+      evidence: 'ACL 稿首页在第一作者 Jincheng Liu 名后加注，明确本项研究在百度实习期间完成。该作者署南京大学，且列在同篇通讯作者姚远的南京大学硕士名单中。Siqi Bao 同篇署百度，本人公开主页记载其百度 NLP 任职。2025 年预印本与 2026 年 ACL 版合并为同一条。',
+      advising: [ '硕士导师', '姚远在南京大学个人主页的学生栏目具名列出 Jincheng Liu 为 2026 年毕业的硕士。', 'https://cs.nju.edu.cn/yuanyao/teaching.htm' ]
+    },
+    {
       id: 'alibaba-spatialgeneval-bupt-man-zhang',
       paperId: 'arxiv:2601.20354',
       company: '阿里巴巴',
