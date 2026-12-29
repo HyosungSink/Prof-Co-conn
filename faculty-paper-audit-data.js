@@ -1,5 +1,48 @@
 // Indexed by verified Google Scholar ID so joint appointments share the same audit.
 const facultyPaperAudits = {
+  "7oLbhAwAAAAJ": {
+    "from": "2023-01-01",
+    "through": "2026-11-12",
+    "exhausted": false,
+    "sources": [
+      "https://person.zju.edu.cn/msong",
+      "https://wantbook-book.github.io/",
+      "https://openreview.net/profile?id=~Wei_Luo9",
+      "https://openreview.net/forum?id=OCikE8Xieh"
+    ],
+    "papers": [
+      {
+        "year": 2026,
+        "title": "NINJA: A Navigator–Inspector Joint Architecture for Context-Efficient Issue Localization",
+        "url": "https://openreview.net/forum?id=OCikE8Xieh",
+        "outcome": "lead",
+        "note": "NeurIPS 2026 题录与 arXiv:2611.10027 为同篇。方文凯本人主页列 2024 年在浙大开始直博及具名导师宋明黎，二人同篇。Wei Luo 同篇署达摩院，公开机构履历列达摩院研究员。方文凯还列有独立的腾讯实习项目，未查到在本项阿里研究中承担的具名职责。"
+      }
+    ],
+    "note": "已核一篇公开论文。完整书目仍待逐篇梳理。"
+  },
+  "hTEZzf4AAAAJ": {
+    "from": "2023-01-01",
+    "through": "2026-11-12",
+    "exhausted": false,
+    "sources": [
+      "https://www.cs.sjtu.edu.cn/jiaoshiml/zhouxuanhe.html",
+      "https://arxiv.org/pdf/2611.06449v1",
+      "https://openreview.net/profile?id=~Boyu_Niu1",
+      "https://xuanhe.gitbook.io/xuanhe-zhou",
+      "https://github.com/theseus-labs-rsi/AmbiHTMLBench/commit/9d934b7db700af6dda80bcd150c404ff2fe6d922"
+    ],
+    "papers": [
+      {
+        "year": 2026,
+        "title": "AmbiHTMLBench: A Benchmark for HTML-based Visually Rich Document parsing",
+        "url": "https://arxiv.org/pdf/2611.06449v1",
+        "outcome": "lead",
+        "note": "2026-11-04 公开。第一作者 Boyu Niu 认证档案列上交本科在读与导师周煊赫，周煊赫团队页将该生列名。周煊赫、吴帆同篇署上交及 Theseus Labs。Boyu Niu 还署小红书，并在项目仓库具名提交客观评测实现。Han Wang、Hao Wu、Kai Zuo、Xu Tang 亦署小红书。仍缺说明该生在小红书一侧承担此项研究的直接证据。"
+      }
+    ],
+    "note": "已核一篇公开论文。完整书目仍待逐篇梳理。"
+  },
   "C1uDgL8AAAAJ": {
     "from": "2023-01-01",
     "through": "2026-11-12",
@@ -7060,6 +7103,9 @@ const facultyPaperAudits = {
     "through": "2026-11-12",
     "exhausted": false,
     "sources": [
+      "https://arxiv.org/html/2611.05862v1",
+      "https://openreview.net/profile?id=~Zhouheng_Yao1",
+      "https://github.com/Da1yuqin/CARTBench",
       "https://person.zju.edu.cn/shenyongliang",
       "https://lll6gg.github.io/",
       "https://yanyc428.github.io/",
@@ -7069,6 +7115,13 @@ const facultyPaperAudits = {
       "https://github.com/ZJU-REAL/RuACT"
     ],
     "papers": [
+      {
+        "year": 2026,
+        "title": "CARTBench: Rubric-Based Evaluation of Shopping Advice for Complex and Ambiguous Requests with Timelines",
+        "url": "https://arxiv.org/html/2611.05862v1",
+        "outcome": "lead",
+        "note": "首稿列 Jingyu He、沈永亮署浙大，另有清华、上交、小红书共同作者。上交作者 Zhouheng Yao 的认证档案列不同于本篇作者的具名指导。仍缺本篇学生的同篇具名导师及小红书本项研究职责。"
+      },
       {
         "title": "Self-Distilled Agentic Reinforcement Learning",
         "url": "https://arxiv.org/pdf/2605.15155",
@@ -75873,6 +75926,10 @@ const facultyPaperAudits = {
     "through": "2026-11-12",
     "exhausted": false,
     "sources": [
+      "https://arxiv.org/pdf/2611.06449v1",
+      "https://openreview.net/profile?id=~Boyu_Niu1",
+      "https://xuanhe.gitbook.io/xuanhe-zhou",
+      "https://github.com/theseus-labs-rsi/AmbiHTMLBench/commit/9d934b7db700af6dda80bcd150c404ff2fe6d922",
       "https://arxiv.org/abs/2611.14356",
       "https://arxiv.org/html/2611.14356v1",
       "https://www.cs.sjtu.edu.cn/jiaoshiml/niuchaoyue.html",
@@ -75883,6 +75940,13 @@ const facultyPaperAudits = {
       "https://unikeen.github.io/"
     ],
     "papers": [
+      {
+        "year": 2026,
+        "title": "AmbiHTMLBench: A Benchmark for HTML-based Visually Rich Document parsing",
+        "url": "https://arxiv.org/pdf/2611.06449v1",
+        "outcome": "lead",
+        "note": "2026-11-04 公开。第一作者 Boyu Niu 认证档案列上交本科在读与导师周煊赫，周煊赫团队页将该生列名。周煊赫、吴帆同篇署上交及 Theseus Labs。Boyu Niu 还署小红书，并在项目仓库具名提交客观评测实现。Han Wang、Hao Wu、Kai Zuo、Xu Tang 亦署小红书。仍缺说明该生在小红书一侧承担此项研究的直接证据。"
+      },
       {
         "title": "EngineAgent: Agentizing On-Device LLM Inference Engines with Inference Stack Hierarchy Awareness and Hardware Abilities",
         "url": "https://arxiv.org/html/2611.14356v1",
