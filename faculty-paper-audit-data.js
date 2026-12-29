@@ -24023,7 +24023,11 @@ const facultyPaperAudits = {
       "https://ieeexplore.ieee.org/document/11417244",
       "https://arxiv.org/abs/2212.04655",
       "https://arxiv.org/abs/2206.09853",
-      "https://arxiv.org/abs/2210.05357"
+      "https://arxiv.org/abs/2210.05357",
+      "https://arxiv.org/abs/2211.04894v1",
+      "https://arxiv.org/abs/2109.00681v1",
+      "https://arxiv.org/html/2601.12401v1",
+      "https://arxiv.org/html/2601.12401v5"
     ],
     "papers": [
       {
@@ -24094,7 +24098,7 @@ const facultyPaperAudits = {
         "url": "https://arxiv.org/pdf/2601.12401v5",
         "year": 2026,
         "outcome": "no-evidence",
-        "note": "2026 年 11 月 3 日的 v5 与早期长标题同一个 arXiv 编号。陈超锋署武大，卞亚涛只署新加坡国立；该校任职公告确认他已于 2025 年离开腾讯入职。未见本篇企业参与。"
+        "note": "已核2026-01-18首版及调查截止前的2026-11-03第五版。第五版列陈超锋署武汉大学、王志署南京大学并为通讯作者、卞亚涛署新加坡国立大学；其他署名为南京大学及澳大利亚国立大学、悉尼科技大学。致谢列基金、高校科研经费、新加坡教育部与新加坡国立大学人工智能研究所。已读署名与致谢未见范围内企业作者、实习或具名企业研究职责。卞亚涛早先的企业任职另有时间记录，未用于本篇归属。"
       },
       {
         "title": "LongEarth-R1: Benchmarking and Aligning Vision-Language Models for Long-Horizon Earth Observation Reasoning",
@@ -24244,20 +24248,6 @@ const facultyPaperAudits = {
         "note": "期刊正式卷期与合作者书目均列 2025 年。JST 逐名列南洋理工大学、江西财经大学及新加坡科技研究局；未见范围内的企业作者。"
       },
       {
-        "title": "Deep Face Video Inpainting via UV Mapping",
-        "url": "https://i.cs.hku.hk/~kykwong/publications/wyang_tip2023.pdf",
-        "year": 2023,
-        "outcome": "no-evidence",
-        "note": "正式稿和 IBM 研究院均列 MIT-IBM；后者不在调查企业范围。第一作者杨文琦由港大黄启桢指导，但无范围内企业研究证据。"
-      },
-      {
-        "title": "Exploring Video Quality Assessment on User Generated Contents from Aesthetic and Technical Perspectives",
-        "url": "https://openaccess.thecvf.com/content/ICCV2023/html/Wu_Exploring_Video_Quality_Assessment_on_User_Generated_Contents_from_Aesthetic_ICCV_2023_paper.html",
-        "year": 2023,
-        "outcome": "no-evidence",
-        "note": "ICCV 原文作者署南洋理工大学、商汤和 Tetras AI；该篇与 2022 年公开稿合并，没有范围内企业。"
-      },
-      {
         "title": "Semi-supervised Cycle-GAN for face photo-sketch translation in the wild",
         "url": "https://arxiv.org/html/2307.10281",
         "year": 2023,
@@ -24314,7 +24304,7 @@ const facultyPaperAudits = {
         "note": "Crossref 同一 ORCID 的正式期刊论文，JST 逐名机构及首作者项目对照。作者包括海南海洋科技企业和高校科研院所；该企业不在调查范围内。"
       }
     ],
-    "note": "逐名核实了两篇此前待补的 IEEE 论文作者单位和资助披露。MIMO、DisCoVQA、Neighbourhood Representative Sampling 的同作首版分别在 2022-12-09、2022-06-20、2022-10-11 公开，故从调查期计数剔除，源链接保留。仍待对照陈超锋本人完整书目与 DBLP、ORCID 的差集，并核实 DOVER 相关首版。"
+    "note": "已核两篇 IEEE 的作者与资助披露。按同作已知首版归期，MIMO、DisCoVQA、Neighbourhood Representative Sampling、DOVER、Deep Face Video Inpainting 分别在 2022-12-09、2022-06-20、2022-10-11、2022-11-09、2021-09-02 首次公开。DOVER 的 CVF 正式页链接同一 arXiv 记录，首版虽异题已列陈超锋。Deep Face 的首版与港大作者书目同题同作者。五篇均早于调查起点，来源链接保留。已读取陈超锋本人当前书目；仍在与 DBLP、ORCID 和其他题录逐项对账。"
   },
   "olXDiE0AAAAJ": {
     "from": "2023-01-01",
@@ -73950,5 +73940,26 @@ const facultyPaperAudits = {
       }
     ],
     "note": "已从本人同篇浙大署名与在读作者公开具名指导记录开始梳理。全量书目仍待逐篇核对。"
+  },
+  "cRXlxYcAAAAJ": {
+    "from": "2023-01-01",
+    "through": "2026-11-12",
+    "exhausted": false,
+    "sources": [
+      "https://heyuanmingong.github.io/",
+      "https://arxiv.org/abs/2601.12401v1",
+      "https://arxiv.org/html/2601.12401v1",
+      "https://arxiv.org/html/2601.12401v5"
+    ],
+    "papers": [
+      {
+        "title": "Beyond the Dirac Delta: Mitigating Diversity Collapse in Reinforcement Fine-Tuning for Image Generation",
+        "url": "https://arxiv.org/pdf/2601.12401v5",
+        "year": 2026,
+        "outcome": "no-evidence",
+        "note": "王志本人主页列同一 arXiv 论文及通讯作者身份。已核2026-01-18首版及调查截止前的2026-11-03第五版。第五版列陈超锋署武汉大学、王志署南京大学并为通讯作者、卞亚涛署新加坡国立大学；其他署名为南京大学及澳大利亚国立大学、悉尼科技大学。致谢列基金、高校科研经费、新加坡教育部与新加坡国立大学人工智能研究所。已读署名与致谢未见范围内企业作者、实习或具名企业研究职责。"
+      }
+    ],
+    "note": "已通过南京大学王志本人书目与同题原文交叉核对首篇，继续逐篇梳理完整书目。"
   }
 };
