@@ -73854,5 +73854,101 @@ const facultyPaperAudits = {
       }
     ],
     "note": "首次登记本人署名的COLM合著线索，保留论文、首发题录和学生本人所载联合培养证据。完整书目仍在梳理。"
+  },
+  "SHb5q08AAAAJ": {
+    "from": "2023-01-01",
+    "through": "2026-11-12",
+    "exhausted": false,
+    "sources": [
+      "https://arxiv.org/abs/2611.14356",
+      "https://arxiv.org/html/2611.14356v1",
+      "https://www.cs.sjtu.edu.cn/jiaoshiml/niuchaoyue.html",
+      "https://www.cs.sjtu.edu.cn/jiaoshiml/wufan.html",
+      "https://www.cs.sjtu.edu.cn/~fwu/group.html",
+      "https://scholar.google.com/citations?user=_X8souwAAAAJ&hl=en"
+    ],
+    "papers": [
+      {
+        "title": "EngineAgent: Agentizing On-Device LLM Inference Engines with Inference Stack Hierarchy Awareness and Hardware Abilities",
+        "url": "https://arxiv.org/html/2611.14356v1",
+        "year": 2026,
+        "outcome": "lead",
+        "note": "首版于2026-11-10公开。逐人核署名：Zhengxiang Huang、Yujie Sun、Shengheng Chen、牛超越、Zeyu Zhao、吴帆、陈贵海署上海交通大学，Zhaode Wang 和 Chengfei Lv 署阿里巴巴；牛超越为通讯作者。Zhengxiang Huang 的本人 Google 学术主页列同一论文和上交身份，未注明学籍或导师；牛超越教师主页和吴帆课题组页面也未给出对应时段具名指导。首版作者披露未将具名学生与阿里巴巴的本项研究职责相连。"
+      }
+    ],
+    "note": "已从本人的同篇上交署名开始梳理。全量书目仍待逐篇核对。"
+  },
+  "NwoNqygAAAAJ": {
+    "from": "2023-01-01",
+    "through": "2026-11-12",
+    "exhausted": false,
+    "sources": [
+      "https://arxiv.org/abs/2611.14356",
+      "https://arxiv.org/html/2611.14356v1",
+      "https://www.cs.sjtu.edu.cn/jiaoshiml/niuchaoyue.html",
+      "https://www.cs.sjtu.edu.cn/jiaoshiml/wufan.html",
+      "https://www.cs.sjtu.edu.cn/~fwu/group.html",
+      "https://scholar.google.com/citations?user=_X8souwAAAAJ&hl=en"
+    ],
+    "papers": [
+      {
+        "title": "EngineAgent: Agentizing On-Device LLM Inference Engines with Inference Stack Hierarchy Awareness and Hardware Abilities",
+        "url": "https://arxiv.org/html/2611.14356v1",
+        "year": 2026,
+        "outcome": "lead",
+        "note": "首版于2026-11-10公开。逐人核署名：Zhengxiang Huang、Yujie Sun、Shengheng Chen、牛超越、Zeyu Zhao、吴帆、陈贵海署上海交通大学，Zhaode Wang 和 Chengfei Lv 署阿里巴巴；牛超越为通讯作者。Zhengxiang Huang 的本人 Google 学术主页列同一论文和上交身份，未注明学籍或导师；牛超越教师主页和吴帆课题组页面也未给出对应时段具名指导。首版作者披露未将具名学生与阿里巴巴的本项研究职责相连。"
+      }
+    ],
+    "note": "已从本人的同篇上交署名开始梳理。全量书目仍待逐篇核对。"
+  },
+  "Docv-hkAAAAJ": {
+    "from": "2023-01-01",
+    "through": "2026-11-12",
+    "exhausted": false,
+    "sources": [
+      "https://arxiv.org/abs/2611.13946",
+      "https://arxiv.org/html/2611.13946v1",
+      "https://github.com/ZJU-LLM-Safety/TreeAgent",
+      "https://github.com/ZJU-LLM-Safety/TreeAgent/commits/main/",
+      "https://github.com/ZJU-LLM-Safety/TreeAgent/commit/7adab60e8930a0b574602d74857ffbc77f531ccf",
+      "https://github.com/WayOfGu",
+      "https://lilanovo.github.io/",
+      "https://icsr.zju.edu.cn/jsdw/list.htm"
+    ],
+    "papers": [
+      {
+        "title": "TreeAgent: Structure-Aware Memory Agent for Processing Long Hierarchical Data",
+        "url": "https://arxiv.org/html/2611.13946v1",
+        "year": 2026,
+        "outcome": "lead",
+        "note": "首版于2026-11-10公开。Wei Gu 双署浙江大学与阿里巴巴；Bo Chen 和 Zhibo Zhang 署阿里巴巴。Wei Gu 的项目账号及本人简介将其与浙大博士生身份和同项仓库的论文说明更新相连。初始代码发布记录仅署团队，暂未取得 Wei Gu 的具名导师、阿里身份性质或其在企业侧的具体职责证据。合著者齐巍巍的个人页具名列郑天航、秦湛、任奎为博士导师，郑天航及任奎同篇署浙大；未找到齐巍巍在本项阿里研究中承担具名职责的来源，不能与 Wei Gu 的阿里署名合并为同一条师生链。"
+      }
+    ],
+    "note": "已从本人同篇浙大署名与在读作者公开具名指导记录开始梳理。全量书目仍待逐篇核对。"
+  },
+  "uuQA_rcAAAAJ": {
+    "from": "2023-01-01",
+    "through": "2026-11-12",
+    "exhausted": false,
+    "sources": [
+      "https://arxiv.org/abs/2611.13946",
+      "https://arxiv.org/html/2611.13946v1",
+      "https://github.com/ZJU-LLM-Safety/TreeAgent",
+      "https://github.com/ZJU-LLM-Safety/TreeAgent/commits/main/",
+      "https://github.com/ZJU-LLM-Safety/TreeAgent/commit/7adab60e8930a0b574602d74857ffbc77f531ccf",
+      "https://github.com/WayOfGu",
+      "https://lilanovo.github.io/",
+      "https://icsr.zju.edu.cn/jsdw/list.htm"
+    ],
+    "papers": [
+      {
+        "title": "TreeAgent: Structure-Aware Memory Agent for Processing Long Hierarchical Data",
+        "url": "https://arxiv.org/html/2611.13946v1",
+        "year": 2026,
+        "outcome": "lead",
+        "note": "首版于2026-11-10公开。Wei Gu 双署浙江大学与阿里巴巴；Bo Chen 和 Zhibo Zhang 署阿里巴巴。Wei Gu 的项目账号及本人简介将其与浙大博士生身份和同项仓库的论文说明更新相连。初始代码发布记录仅署团队，暂未取得 Wei Gu 的具名导师、阿里身份性质或其在企业侧的具体职责证据。合著者齐巍巍的个人页具名列郑天航、秦湛、任奎为博士导师，郑天航及任奎同篇署浙大；未找到齐巍巍在本项阿里研究中承担具名职责的来源，不能与 Wei Gu 的阿里署名合并为同一条师生链。"
+      }
+    ],
+    "note": "已从本人同篇浙大署名与在读作者公开具名指导记录开始梳理。全量书目仍待逐篇核对。"
   }
 };
