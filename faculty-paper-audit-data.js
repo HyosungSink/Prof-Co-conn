@@ -15783,6 +15783,10 @@ const facultyPaperAudits = {
       "https://arxiv.org/pdf/2602.09401v1",
       "https://arxiv.org/abs/2607.24439",
       "https://arxiv.org/abs/2602.23132",
+      "https://arxiv.org/html/2602.23132v1",
+      "https://github.com/OrchidViolet/FatsMB",
+      "https://github.com/OrchidViolet/FatsMB/commit/dadc2bd8d36eaef782b92dc6d327e4e82f07ad4d",
+      "https://github.com/OrchidViolet/FatsMB/commit/45aa8f40f5b8483b4630bc16b8821d8dccb5458a",
       "https://arxiv.org/abs/2602.08612",
       "https://arxiv.org/abs/2502.09375",
       "https://chenyilong.cn/",
@@ -15817,9 +15821,9 @@ const facultyPaperAudits = {
       },
       {
         "title": "From Agnostic to Specific: Latent Preference Diffusion for Multi-Behavior Sequential Recommendation",
-        "url": "https://arxiv.org/abs/2602.23132",
+        "url": "https://arxiv.org/html/2602.23132v1",
         "outcome": "lead",
-        "note": "快手与国科大人员同篇，未找到杨若琛的该项目企业研究依据。"
+        "note": "2026-02-26 首稿列杨若琛为国科大第一作者，同校导师柳厅文同篇署名，Jiangxia Cao 等四名作者署快手。论文链接的项目仓库有 2025 年实现提交及首稿当日更新，公开记录只标记账号，未找到将该账号对应到杨若琛或说明他在本项快手研究中具名职责的来源。另两篇论文的快手实习脚注各自对应其披露的研究。"
       },
       {
         "title": "OneLive: Dynamically Unified Generative Framework for Live-Streaming Recommendation",
@@ -24214,7 +24218,12 @@ const facultyPaperAudits = {
       "https://arxiv.org/abs/2211.04894v1",
       "https://arxiv.org/abs/2109.00681v1",
       "https://arxiv.org/html/2601.12401v1",
-      "https://arxiv.org/html/2601.12401v5"
+      "https://arxiv.org/html/2601.12401v5",
+      "https://scholar.google.com/citations?hl=en&user=lxiqnI0AAAAJ&view_op=list_works&sortby=pubdate",
+      "https://www.techrxiv.org/doi/abs/10.36227/techrxiv.176978652.29736845",
+      "https://api2.openreview.net/notes?id=aHo9LkOkQo",
+      "https://api2.openreview.net/notes?id=A3Wpr2H30D",
+      "https://arxiv.org/abs/2612.28176"
     ],
     "papers": [
       {
@@ -24489,9 +24498,23 @@ const facultyPaperAudits = {
         "year": 2026,
         "outcome": "no-evidence",
         "note": "Crossref 同一 ORCID 的正式期刊论文，JST 逐名机构及首作者项目对照。作者包括海南海洋科技企业和高校科研院所；该企业不在调查范围内。"
+      },
+      {
+        "title": "InfinityFace: Unlocking Visual Autoregressive Text-to-Image Models for Blind Face Restoration",
+        "url": "https://openreview.net/forum?id=aHo9LkOkQo",
+        "year": 2026,
+        "outcome": "no-evidence",
+        "note": "陈超锋本人书目列其为作者并直接链接同一 OpenReview 投稿。记录自 2026-10-03 起公开，页面标为 ICLR 2027 在审投稿。所附匿名稿使用 Blind Face Restoration with a Visual Autoregressive Text-to-Image Prior 副标题，公开首页未披露作者单位。现有材料未提供可确认的企业参与证据。"
+      },
+      {
+        "title": "RAEFace: Rethinking Latent Representations for Blind Face Restoration",
+        "url": "https://openreview.net/forum?id=A3Wpr2H30D",
+        "year": 2026,
+        "outcome": "no-evidence",
+        "note": "陈超锋本人书目列其为作者并直接链接同一 OpenReview 投稿。公开元数据记录于 2026-10-03 对所有人开放。页面标为 ICLR 2027 在审投稿，所附匿名稿首页未披露作者单位。现有材料未提供可确认的企业参与证据。"
       }
     ],
-    "note": "已核两篇 IEEE 的作者与资助披露。按同作已知首版归期，MIMO、DisCoVQA、Neighbourhood Representative Sampling、DOVER、Deep Face Video Inpainting 分别在 2022-12-09、2022-06-20、2022-10-11、2022-11-09、2021-09-02 首次公开。DOVER 的 CVF 正式页链接同一 arXiv 记录，首版虽异题已列陈超锋。Deep Face 的首版与港大作者书目同题同作者。五篇均早于调查起点，来源链接保留。已读取陈超锋本人当前书目；仍在与 DBLP、ORCID 和其他题录逐项对账。"
+    "note": "已对照本人书目、ORCID 及 Google 学术按年排序的公开书目，补记两篇在截止前公开的 OpenReview 投稿。按同作已知首版归期，MIMO、DisCoVQA、Neighbourhood Representative Sampling、DOVER、Deep Face Video Inpainting 分别在 2022-12-09、2022-06-20、2022-10-11、2022-11-09、2021-09-02 首次公开。Seeing Around Occlusions 可查的 arXiv 首版为 2026-12-17，晚于调查截止。GeoChef 已查到题录，TechRxiv 原文尚待核实。"
   },
   "olXDiE0AAAAJ": {
     "from": "2023-01-01",
