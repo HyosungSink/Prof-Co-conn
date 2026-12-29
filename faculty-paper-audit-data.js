@@ -1,5 +1,28 @@
 // Indexed by verified Google Scholar ID so joint appointments share the same audit.
 const facultyPaperAudits = {
+  "JYe-E_wAAAAJ": {
+    "from": "2023-01-01",
+    "through": "2026-11-12",
+    "exhausted": false,
+    "sources": [
+      "https://www.au.tsinghua.edu.cn/info/1075/3204.htm",
+      "https://scholar.google.com/citations?user=JYe-E_wAAAAJ&hl=en",
+      "https://hzn18.github.io/",
+      "https://www.ee.tsinghua.edu.cn/info/1076/5309.htm",
+      "https://arxiv.org/html/2609.05198v1",
+      "https://arxiv.org/html/2609.05198v2"
+    ],
+    "papers": [
+      {
+        "year": 2026,
+        "title": "What Matters in On-Policy Distillation? A Perspective on Data Efficiency and Data Selection",
+        "url": "https://arxiv.org/html/2609.05198v1",
+        "outcome": "confirmed",
+        "note": "2026-09-04 首稿说明，清华博士生侯志楠在美团实习期间完成本项目；清华博士导师游科友和美团龙猫负责人蔡勋梁同篇。"
+      }
+    ],
+    "note": "已开始从有具名实习披露的预印本核查，完整书目仍在梳理。"
+  },
   "vUvt8JYAAAAJ": {
     "from": "2023-01-01",
     "through": "2026-11-12",
@@ -4136,6 +4159,11 @@ const facultyPaperAudits = {
     "exhausted": false,
     "sources": [
       "https://people.ucas.ac.cn/~xphan",
+      "https://www.icip.org.cn/team/hanxianpei/",
+      "https://openreview.net/profile?id=~Qianhao_Yuan1",
+      "https://openreview.net/profile?id=~Jie_Lou2",
+      "https://arxiv.org/html/2511.02805v1",
+      "https://aclanthology.org/2026.findings-acl.736/",
       "https://chenjiawei30.github.io/",
       "https://jw.beijing.gov.cn/gjc/tzgg_15688/202606/t20260615_4700536.html",
       "https://lazyc81.github.io/",
@@ -4145,6 +4173,13 @@ const facultyPaperAudits = {
       "https://people.ucas.ac.cn/~benhe"
     ],
     "papers": [
+      {
+        "year": 2025,
+        "title": "MemSearcher: Iterative Memory Integration for Search Agent via End-to-End Reinforcement Learning",
+        "url": "https://aclanthology.org/2026.findings-acl.736/",
+        "outcome": "confirmed",
+        "note": "2025-11-04 首稿明确注明 Qianhao Yuan 和李梓超在小红书实习期间完成本研究。博士生 Qianhao Yuan 具名列韩先培为导师，与小红书研究员 Jie Lou 同篇。ACL 正式版改题并入同一作品。"
+      },
       {
         "title": "OmniSimulator: Aligning Small Language Models for Authentic Heterogeneous Behavior Modeling",
         "url": "https://arxiv.org/html/2610.29472",
@@ -14711,12 +14746,23 @@ const facultyPaperAudits = {
     "sources": [
       "https://people.ucas.ac.cn/~lesun",
       "https://lazyc81.github.io/",
+      "https://openreview.net/profile?id=~Zichao_Li4",
+      "https://openreview.net/profile?id=~Jie_Lou2",
+      "https://arxiv.org/html/2511.02805v1",
+      "https://aclanthology.org/2026.findings-acl.736/",
       "https://www.sciencedirect.com/science/article/pii/S2667325826000324",
       "https://proceedings.mlr.press/v267/li25cw.html",
       "https://wenxueru.github.io/",
       "https://people.ucas.ac.cn/~benhe"
     ],
     "papers": [
+      {
+        "year": 2025,
+        "title": "MemSearcher: Iterative Memory Integration for Search Agent via End-to-End Reinforcement Learning",
+        "url": "https://aclanthology.org/2026.findings-acl.736/",
+        "outcome": "confirmed",
+        "note": "首稿具名列李梓超在小红书实习期间完成本研究。李梓超自述孙乐和韩先培为硕士共同导师，同篇另有小红书研究员 Jie Lou。预印本和改题后的 ACL 版归并。"
+      },
       {
         "title": "The Devil Is in the Details: Tackling Unimodal Spurious Correlations for Generalizable Multimodal Reward Models",
         "url": "https://proceedings.mlr.press/v267/li25cw/li25cw.pdf",

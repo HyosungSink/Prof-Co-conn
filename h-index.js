@@ -3,6 +3,7 @@
 const facultyMetrics = {
   checked: "2026-11-13",
   profiles: [
+    ["游科友 · Keyou You", [43, "JYe-E_wAAAAJ", "https://scholar.google.com/citations?user=JYe-E_wAAAAJ&hl=en", "Google 学术总 H 指数，2026-12-30 核对"]],
     ["姚远 · Yuan Yao", [32, "vUvt8JYAAAAJ", "https://scholar.google.com/citations?user=vUvt8JYAAAAJ&hl=en", "Google 学术总 H 指数，2026-12-30 核对"]],
     ["张曼 · Man Zhang", [21, "yPvtwagAAAAJ", "https://scholar.google.com/citations?user=yPvtwagAAAAJ&hl=en", "Google 学术总 H 指数，2026-12-30 核对"]],
     ["An Zhang", [37, "BcX7GJcAAAAJ"]],
