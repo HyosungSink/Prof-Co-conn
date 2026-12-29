@@ -7777,16 +7777,16 @@ const facultyPaperAudits = {
       "https://openreview.net/profile?id=~Wenyu_Mao1",
       "https://openreview.net/profile?id=~Shuchang_Liu1",
       "https://openreview.net/forum?id=JlwYkFm91F",
-      "https://arxiv.org/html/2509.18736v6"
+      "https://arxiv.org/abs/2509.18736v1"
     ],
     "papers": [
       {
         "year": 2025,
         "title": "Denoising Neural Reranker for Recommender Systems",
-        "url": "https://arxiv.org/html/2509.18736v6",
+        "url": "https://openreview.net/pdf?id=JlwYkFm91F",
         "outcome": "confirmed",
         "relationIds": ["kuaishou-dnr-ustc-xiang-wang"],
-        "note": "2025 年首稿和 ICLR 2026 正式版归并。公开修订稿具名注明 Wenyu Mao 在快手实习期间完成本研究；该生认证档案列同期在中国科大攻读博士，博士导师王翔及快手研究员 Shuchang Liu 同篇署名。"
+        "note": "2025 年首稿和 ICLR 2026 正式版归并。正式论文首页具名注明 Wenyu Mao 在快手实习期间完成本研究；该生认证档案列同期在中国科大攻读博士，博士导师王翔及快手研究员 Shuchang Liu 同篇署名。"
       },
       {
         "title": "AlphaDPO: Adaptive Reward Margin for Direct Preference Optimization",

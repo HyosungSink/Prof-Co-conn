@@ -61,9 +61,9 @@ const survey = {
       date: '2025-09-23',
       venue: 'ICLR 2026',
       area: '推荐与检索',
-      paper: 'https://arxiv.org/html/2509.18736v6',
+      paper: 'https://openreview.net/pdf?id=JlwYkFm91F',
       extra: [ [ 'ICLR 正式题录', 'https://openreview.net/forum?id=JlwYkFm91F' ], [ '2025 年 9 月预印本题录', 'https://arxiv.org/abs/2509.18736v1' ], [ '第一作者项目仓库', 'https://github.com/maowenyu-11/DNR' ] ],
-      evidence: '2025 年 9 月首稿与 ICLR 正式版按同一成果登记。公开修订稿把在快手实习期间完成研究的脚注标给 Wenyu Mao，并列中国科大导师王翔和快手研究员 Shuchang Liu 为同篇通讯作者。',
+      evidence: '2025 年 9 月首稿与 ICLR 正式版按同一成果登记。正式论文首页把在快手实习期间完成研究的脚注标给 Wenyu Mao，并列中国科大导师王翔和快手研究员 Shuchang Liu 为同篇通讯作者。',
       advising: [ '博士导师', 'Wenyu Mao 的认证学术档案明确列王翔为博士导师；同期学籍为中国科学技术大学。', 'https://openreview.net/profile?id=~Wenyu_Mao1' ]
     },
     {
