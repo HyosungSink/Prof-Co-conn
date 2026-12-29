@@ -1,5 +1,117 @@
 // Indexed by verified Google Scholar ID so joint appointments share the same audit.
 const facultyPaperAudits = {
+  "C1uDgL8AAAAJ": {
+    "from": "2023-01-01",
+    "through": "2026-11-12",
+    "exhausted": false,
+    "sources": [
+      "https://saasweb.hku.hk/staff/jinhongd",
+      "https://jinhongdu-lab.github.io/publications/",
+      "https://scholar.google.com/citations?user=C1uDgL8AAAAJ&hl=en&view_op=list_works&sortby=pubdate&pagesize=100",
+      "https://openreview.net/forum?id=Fx8AtzGlTS"
+    ],
+    "papers": [
+      {
+        "year": 2026,
+        "title": "DIAL: Position-Debiased LLM Judges with Adaptive Human Preference Calibration",
+        "url": "https://arxiv.org/html/2609.31215",
+        "outcome": "no-evidence",
+        "note": "公开稿列香港大学及中山大学作者，项目由港大实验室公开。未见范围内企业作者。"
+      },
+      {
+        "year": 2026,
+        "title": "Beyond Importance: Interchange-Sobol Sensitivity Reveals Task-Specific Content Channels in Transformer Components",
+        "url": "https://arxiv.org/html/2606.20678",
+        "outcome": "no-evidence",
+        "note": "公开稿列 Jin-Hong Du 署香港大学，Yifeng Guo 和 Xiang Chen 署 St. Jude Children’s Research Hospital。未见范围内企业作者。"
+      },
+      {
+        "year": 2026,
+        "title": "Heterogeneous Judge-Aware Ranking with Sensitivity, Disagreement, and Confidence",
+        "url": "https://arxiv.org/html/2605.05073",
+        "outcome": "no-evidence",
+        "note": "作者目录列 NeurIPS 2026，公开预印本在窗口内。该稿五位作者均署香港大学。"
+      },
+      {
+        "year": 2025,
+        "title": "Disentangled Feature Importance",
+        "url": "https://arxiv.org/html/2507.00260",
+        "outcome": "no-evidence",
+        "note": "公开稿列 Jin-Hong Du 署香港大学，Kathryn Roeder 和 Larry Wasserman 署卡内基梅隆大学。已与作者另篇 ICLR 2026 Flow-Disentangled Feature Importance 按标题及作者区分。"
+      },
+      {
+        "year": 2024,
+        "title": "Revisiting Optimism and Model Complexity in the Wake of Overparameterized Machine Learning",
+        "url": "https://arxiv.org/html/2410.01259",
+        "outcome": "no-evidence",
+        "note": "首稿作者列加州大学伯克利分校与卡内基梅隆大学统计或机器学习单位。"
+      },
+      {
+        "year": 2026,
+        "title": "Precise Asymptotics of Bagging Regularized M-estimators",
+        "url": "https://doi.org/10.1214/25-AOS2590",
+        "outcome": "no-evidence",
+        "note": "期刊、补充材料与 arXiv:2409.15252 按同一篇。已核稿件署芝加哥大学、得州大学奥斯汀分校、香港大学、斯坦福大学和罗格斯大学。"
+      },
+      {
+        "year": 2024,
+        "title": "Implicit Regularization Paths of Weighted Neural Representations",
+        "url": "https://openreview.net/forum?id=tMggAuR40t",
+        "outcome": "no-evidence",
+        "note": "NeurIPS 2024 题录与 arXiv:2408.15784 为同一篇。两位作者署卡内基梅隆大学及加州大学伯克利分校。"
+      },
+      {
+        "year": 2024,
+        "title": "Optimal Ridge Regularization for Out-of-Distribution Prediction",
+        "url": "https://arxiv.org/html/2404.01233",
+        "outcome": "no-evidence",
+        "note": "作者目录列 ICML 2024，预印本列加州大学伯克利分校与卡内基梅隆大学作者。"
+      },
+      {
+        "year": 2023,
+        "title": "Generalized equivalences between subsampling and ridge regularization",
+        "url": "https://proceedings.neurips.cc/paper_files/paper/2023/file/f976982cd1c1b9e076c096787ef6652e-Paper-Conference.pdf",
+        "outcome": "no-evidence",
+        "note": "NeurIPS 正式稿与 arXiv:2305.18496 按同一篇。两位作者署加州大学伯克利分校及卡内基梅隆大学。"
+      },
+      {
+        "year": 2023,
+        "title": "Subsample Ridge Ensembles: Equivalences and Generalized Cross-Validation",
+        "url": "https://arxiv.org/html/2304.13016",
+        "outcome": "no-evidence",
+        "note": "作者目录列 ICML 2023。预印本三位作者列卡内基梅隆大学及加州大学伯克利分校；与同年题名相近的 NeurIPS 论文有独立会议题录和作者表。"
+      },
+      {
+        "year": 2024,
+        "title": "Extrapolated cross-validation for randomized ensembles",
+        "url": "https://doi.org/10.1080/10618600.2023.2288194",
+        "outcome": "no-evidence",
+        "note": "期刊卷期为 2024，预印本 arXiv:2302.13511 为 2023 年公开。作者署卡内基梅隆大学及加州大学伯克利分校。"
+      },
+      {
+        "year": 2025,
+        "title": "Simultaneous inference for generalized linear models with unmeasured confounders",
+        "url": "https://doi.org/10.1080/01621459.2025.2485379",
+        "outcome": "no-evidence",
+        "note": "期刊与 arXiv:2309.07261 为同一篇。已核预印本三位作者均署卡内基梅隆大学。"
+      },
+      {
+        "year": 2025,
+        "title": "Network-based Neighborhood Regression",
+        "url": "https://doi.org/10.1080/01621459.2025.2485342",
+        "outcome": "no-evidence",
+        "note": "期刊与 arXiv:2407.04104 为同一篇。预印本两位作者分别署多伦多大学及卡内基梅隆大学。"
+      },
+      {
+        "year": 2024,
+        "title": "Corrected generalized cross-validation for finite ensembles of penalized estimators",
+        "url": "https://doi.org/10.1093/jrsssb/qkae092",
+        "outcome": "no-evidence",
+        "note": "作者目录记录 2024 年在线出版，Google 学术按 2025 卷期列，同一 arXiv:2310.01374 去重。已核公开稿作者表与单位，未见范围内企业署名。"
+      }
+    ],
+    "note": "已对照本人论文目录、Google 学术与正式出版记录，分批核实作者署名。仍有目录条目的正式版本、作者机构和工作边界待复查。"
+  },
   "k-chMpIAAAAJ": {
     "from": "2023-01-01",
     "through": "2026-11-12",
