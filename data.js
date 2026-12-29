@@ -47,6 +47,26 @@ const survey = {
   ],
   records: [
     {
+      id: 'tencent-pram-xjtu-chen-li',
+      paperId: 'doi:10.18653/v1/2023.findings-acl.201',
+      company: '腾讯',
+      team: '互动娱乐事业群（IEG）',
+      school: '西安交通大学',
+      studentSchool: '西安交通大学',
+      faculty: [ '李辰 · Chen Li', '西安交通大学计算机科学与技术学院教授、博士生导师，同篇以西安交大署名并任通讯作者。', 'https://www.xjtu.edu.cn/jsnr.jsp?urltype=tree.TreeTempUrl&wbtreeid=1632&wbwbxjtuteacherid=1986' ],
+      employee: [ 'Jun Lang', 'ACL 正式论文署腾讯互动娱乐事业群，个人 Google 学术档案列腾讯任职并收录这篇论文。', 'https://scholar.google.com/citations?user=r-WYAo0AAAAJ&hl=en' ],
+      student: [ 'Yucheng Huang', '同期 IEEE 论文作者简介列为西安交通大学计算机科学硕士生，ACL 正式版具名注明本研究在腾讯实习期间完成。', 'https://www.sentic.net/few-shot-named-entity-recognition.pdf#page=14' ],
+      title: 'PRAM: An End-to-end Prototype-based Representation Alignment Model for Zero-resource Cross-lingual Named Entity Recognition',
+      short: 'PRAM',
+      date: '2023-07',
+      venue: 'Findings of ACL 2023',
+      area: '自然语言处理',
+      paper: 'https://aclanthology.org/2023.findings-acl.201.pdf',
+      extra: [ [ 'ACL 正式题录', 'https://aclanthology.org/2023.findings-acl.201/' ], [ '同期 IEEE 论文出版记录', 'https://pubmed.ncbi.nlm.nih.gov/37751350/' ], [ '李辰个人书目', 'https://chenli.group/people/Chen_Li/index.html' ] ],
+      evidence: 'ACL 正式版首页以星号注明西安交大作者 Yucheng Huang 在腾讯实习期间完成该研究。论文同时列其硕士导师李辰与腾讯互动娱乐事业群作者 Jun Lang。两篇同期论文中的 Yucheng Huang 均署西安交通大学并使用相同的学校邮箱。',
+      advising: [ '硕士导师', '同期 IEEE 论文末页的作者简介具名写明，Yucheng Huang 在西安交通大学攻读计算机科学硕士期间由 Chen Li 指导。', 'https://www.sentic.net/few-shot-named-entity-recognition.pdf#page=14' ]
+    },
+    {
       id: 'moonshot-dricl-ruc-rui-yan',
       paperId: 'doi:10.18653/v1/2025.acl-long.1475',
       company: '月之暗面（Kimi）',

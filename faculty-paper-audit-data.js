@@ -56080,8 +56080,9 @@ const facultyPaperAudits = {
         "title": "PRAM: An End-to-end Prototype-based Representation Alignment Model for Zero-resource Cross-lingual Named Entity Recognition",
         "year": 2023,
         "url": "https://aclanthology.org/2023.findings-acl.201.pdf",
-        "outcome": "lead",
-        "note": "正式 ACL 首页在西交硕士 Yucheng Huang 名下写明腾讯实习期间完成项目，并列腾讯互动娱乐 Wenqiang Liu 等。同期作者简历明列校内导师李辰；未核到龚铁梁与其具名指导。当前李辰不在三项齐全调查队列。"
+        "outcome": "existing",
+        "note": "正式 ACL 论文与同期 IEEE 作者简介共同确认，西安交大硕士生 Yucheng Huang 在腾讯实习期间完成本研究，同篇通讯作者李辰为其具名硕士导师。已按李辰收录。龚铁梁为同篇作者，仍未见其指导该生的具名依据。",
+        "relationIds": [ "tencent-pram-xjtu-chen-li" ]
       },
       {
         "title": "OneActor: Consistent Subject Generation via Cluster-Conditioned Guidance",
