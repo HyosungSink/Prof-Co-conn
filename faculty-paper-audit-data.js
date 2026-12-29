@@ -74312,6 +74312,62 @@ const facultyPaperAudits = {
       }
     ]
   },
+  "Tq2hoMQAAAAJ": {
+    "from": "2023-01-01",
+    "through": "2026-11-12",
+    "exhausted": false,
+    "sources": [
+      "https://www.cs.sjtu.edu.cn/jiaoshiml/liuxiaohong.html",
+      "https://doi.org/10.1007/s11263-026-02864-6",
+      "https://jhc.sjtu.edu.cn/~xiaohongliu/papers/2024T2I-Scorer.pdf"
+    ],
+    "papers": [
+      {
+        "title": "Parameter-Efficient Fine-Tuning for Pre-Trained Vision Models: A Survey and Benchmark",
+        "url": "https://doi.org/10.1007/s11263-026-02864-6",
+        "year": 2026,
+        "outcome": "no-evidence",
+        "note": "Springer 正式版于 2026-06-03 上线，刘笑宏署上海交通大学并为通讯作者。作者另署南京大学、上海创智学院、上海人工智能实验室和加州大学默塞德分校，致谢列国家自然科学基金。原文未见调查范围内企业具名参研。"
+      },
+      {
+        "title": "T2I-Scorer: Quantitative Evaluation on Text-to-Image Generation via Fine-Tuned Large Multi-Modal Models",
+        "url": "https://jhc.sjtu.edu.cn/~xiaohongliu/papers/2024T2I-Scorer.pdf",
+        "year": 2024,
+        "outcome": "no-evidence",
+        "note": "上交教师站保存的 ACM MM 正式版 DOI 10.1145/3664647.3680939，首页列刘笑宏署上海交通大学。八位作者仅署上海交通大学和南洋理工大学，首版作者栏未见范围内企业。"
+      }
+    ],
+    "note": "已从正式出版物核对两篇具名署名，完整书目正在梳理。"
+  },
+  "S7D5ygcAAAAJ": {
+    "from": "2023-01-01",
+    "through": "2026-11-12",
+    "exhausted": false,
+    "sources": [
+      "https://cse.hkust.edu.hk/admin/people/faculty/profile/hongbofu",
+      "https://arxiv.org/html/2405.06461v1",
+      "https://dl.acm.org/doi/10.1145/3757377.3763839",
+      "https://geometrylearning.com/HumanLift/index.html",
+      "https://github.com/IGLICT/HumanLift"
+    ],
+    "papers": [
+      {
+        "title": "SketchDream: Sketch-based Text-to-3D Generation and Editing",
+        "url": "https://arxiv.org/html/2405.06461v1",
+        "year": 2024,
+        "outcome": "no-evidence",
+        "note": "2024-05-10 首版列 Hongbo Fu 同时署香港城市大学和香港科技大学。合著者署中国科学院计算技术研究所、中国科学院大学及卡迪夫大学。原文致谢列国家和北京市科研基金，未见范围内企业具名参与。"
+      },
+      {
+        "title": "Single-Image 3D Human Reconstruction with 3D-Aware Diffusion Priors and Facial Enhancement",
+        "url": "https://dl.acm.org/doi/10.1145/3757377.3763839",
+        "year": 2025,
+        "outcome": "no-evidence",
+        "note": "HumanLift 项目页、作者仓库与 2025-12-14 的 ACM 正式版均列 Hongbo Fu 署名。原文将其单位列为香港科技大学。原文致谢列科研基金和计算平台，未见调查范围内企业员工或在读学生的同项企业职责。"
+      }
+    ],
+    "note": "已从两篇公开署名的合著论文开始梳理，完整书目正在核对。"
+  },
   "T7Wa3GQAAAAJ": {
     "from": "2023-01-01",
     "through": "2026-11-12",
