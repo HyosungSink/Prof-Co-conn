@@ -60703,9 +60703,52 @@ const facultyPaperAudits = {
       "https://www.csauthors.net/chenxu-wang/",
       "https://gs.xjtu.edu.cn/info/1187/11574.htm",
       "https://gr.xjtu.edu.cn/phwang/zh_CN/index.htm",
-      "https://cslxue.github.io/"
+      "https://cslxue.github.io/",
+      "https://scholar.google.com/citations?hl=en&user=JYaf_gcAAAAJ&view_op=list_works&sortby=pubdate",
+      "https://scholar.xjtu.edu.cn/zh/persons/chenxu-wang/",
+      "https://www.jsjkx.com/CN/10.11896/jsjkx.250900132",
+      "https://link.springer.com/chapter/10.1007/978-981-96-8170-9_19",
+      "https://www.ijcai.org/proceedings/2025/870",
+      "https://link.springer.com/chapter/10.1007/978-981-96-9958-2_23",
+      "https://www.frontiersin.org/journals/physiology/articles/10.3389/fphys.2023.1233341/full",
+      "https://ieee-dataport.org/documents/measuring-graph-embedding-stability-canonical-correlation-analysis"
     ],
     "papers": [
+      {
+        "year": 2026,
+        "title": "基于动量对比与生成对抗网络的图对比学习采样方法研究",
+        "url": "https://www.jsjkx.com/CN/10.11896/jsjkx.250900132",
+        "outcome": "no-evidence",
+        "note": "《计算机科学》期刊原页记 2026-09-10 上线、9 月 15 日出版，53(9):432–438，DOI 10.11896/jsjkx.250900132。王晨旭、王世豪、王张共、沈彦成、蒙盼盼署西安交大软件学院或该校教育部重点实验室，资助为国自然、陕西省基金和中央高校科研业务费。该篇是使用动态课程的 NL-AFANS，区别于 2024 年 ICIC 的 AFANS。已读期刊摘要、作者信息和基金列示，未见范围内企业参与证据。"
+      },
+      {
+        "year": 2025,
+        "title": "LRTHT: An Efficient Log Clustering Framework Based on Radix Tree and Hash Table",
+        "url": "https://link.springer.com/chapter/10.1007/978-981-96-8170-9_19",
+        "outcome": "no-evidence",
+        "note": "PAKDD 正式稿 2025-06-15 上线。王晨旭署西安交大教育部重点实验室，其他作者署西安交大或兰州地址。原文致谢列国家重点研发计划、国自然、陕西省和西咸新区项目，未见范围内企业参与证据。"
+      },
+      {
+        "year": 2025,
+        "title": "Attention-based Conditional Random Field for Financial Fraud Detection",
+        "url": "https://www.ijcai.org/proceedings/2025/870",
+        "outcome": "no-evidence",
+        "note": "IJCAI 2025 正式论文，DOI 10.24963/ijcai.2025/870，主会页 7822–7830。原始出版页逐一列七位作者的西安交大署名。该篇为 ACRF-RNN，有独立项目仓库，区别 2024 年多关系图表示的财务欺诈检测论文。已核出版页及作者单位，未见范围内企业参与证据。"
+      },
+      {
+        "year": 2025,
+        "title": "PD-ADPVFL: Performance-Driven Adaptive Differential Privacy Vertical Federated Learning",
+        "url": "https://link.springer.com/chapter/10.1007/978-981-96-9958-2_23",
+        "outcome": "no-evidence",
+        "note": "ICIC 正式章节于 2025-07-15 上线。Dongsen Cui 和王晨旭均署西安交大软件学院，王晨旭另署该校实验室并用校方邮箱通讯。已核书目及作者单位，未见范围内企业参与证据。"
+      },
+      {
+        "year": 2023,
+        "title": "Outlier detection using iterative adaptive mini-minimum spanning tree generation with applications on medical data",
+        "url": "https://www.frontiersin.org/journals/physiology/articles/10.3389/fphys.2023.1233341/full",
+        "outcome": "no-evidence",
+        "note": "Frontiers in Physiology 原页记载 2023-10-13 发表，DOI 10.3389/fphys.2023.1233341。王晨旭署西安交大并在贡献说明中列为监督者。正式全文的资助为大学开放获取计划、公立科研基金及省级项目。Scholar 上的附录和重复引用按同一 DOI 归并，区别 2024 年采用中心样本选择的 MS2OD。未见范围内企业参与证据。"
+      },
       {
         "year": 2026,
         "title": "Extracting Training Dialogue Data from Large Language Model based Task Bots",
@@ -61067,7 +61110,7 @@ const facultyPaperAudits = {
         "note": "IOP 原文明确 2024-02-12 发表，作者关联西交、西交二附院、莱顿大学、不来梅大学等，王晨旭身份另以出版 ORCID 核对；未见目标企业。"
       }
     ],
-    "note": "逐篇交叉西交校内书目、共同作者王平辉独立维护的书目、DBLP/ORCID 与原始出版。已排除原文证实的北邮、石河子和西电同名作品，以及 2023 年之前首次公开的作品。两条继续待补：校方列《计算机科学》53(9):432–438 的图对比采样，暂未取得原文；Measuring Graph Embedding Stability 两份校内目录所列署名及期刊不同，暂未找到同题独立出版记录。"
+    "note": "逐篇交叉西交校内书目、共同作者王平辉独立维护的书目、DBLP/ORCID 与原始出版。已排除原文证实的北邮、石河子和西电同名作品，以及 2023 年之前首次公开的作品。按年份核对 Scholar 增补四篇，另从期刊核实图对比采样论文。Measuring Graph Embedding Stability 的校内两条记录所列作者和期刊不一致；IEEE DataPort 于 2026-06-29 登记同名数据集 10.21227/5m2c-8f29，正文说明其为论文的复现材料。尚无可核实的论文原文或正式题录，暂未计作论文；校方完整成果书目尚待逐项比对。"
   },
   "cLUgV4YAAAAJ": {
     "from": "2023-01-01",
