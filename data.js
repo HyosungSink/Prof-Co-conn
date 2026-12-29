@@ -47,6 +47,26 @@ const survey = {
   ],
   records: [
     {
+      id: 'alibaba-swe-ci-sysu-chuan-chen',
+      paperId: 'arxiv:2603.03823',
+      company: '阿里巴巴',
+      team: 'Alibaba AIDATA',
+      school: '中山大学',
+      studentSchool: '中山大学',
+      faculty: [ '陈川 · Chuan Chen', '中山大学计算机学院副教授、博士生导师，同篇署中山大学。', 'https://cse.sysu.edu.cn/teacher/ChenChuan' ],
+      employee: [ 'Xander Xu', 'OpenReview 本人档案列自 2023 年起任阿里巴巴 AIDATA 研究员，机构已经验证。首稿同篇署阿里巴巴并使用该公司邮箱。', 'https://openreview.net/profile?id=~Xander_Xu1' ],
+      student: [ '陈家龙 · Jialong Chen', '本人档案列中山大学计算机学院博士生，博士阶段为 2023 至 2028 年。首稿脚注具名注明在阿里巴巴实习期间完成本研究。', 'https://openreview.net/profile?id=~Jialong_Chen1' ],
+      title: 'SWE-CI: Evaluating Agent Capabilities in Maintaining Codebases via Continuous Integration',
+      short: 'SWE-CI',
+      date: '2026-03-04',
+      venue: 'arXiv 预印本',
+      area: '语言模型与智能体',
+      paper: 'https://arxiv.org/html/2603.03823v1',
+      extra: [ [ '学生 ORCID', 'https://orcid.org/0009-0007-3019-0123' ], [ '首稿题录', 'https://arxiv.org/abs/2603.03823v1' ], [ '项目公开资料', 'https://github.com/SKYLENAGE-AI/SWE-CI' ] ],
+      evidence: '2026-03-04 首版给陈家龙姓名加注，说明本项研究在阿里巴巴实习期间完成。首版列他的博士导师陈川与他同署中山大学，Xander Xu 以阿里巴巴署名共同发表。陈家龙本人公开的博士起止时间覆盖该论文首发，Xander Xu 的公开职业记录覆盖该项合作。',
+      advising: [ '博士导师', '陈家龙在本人公开档案中具名列 Chuan Chen 为博士导师，指导区间为 2022 至 2028 年。该档案同时列中山大学计算机学院博士生阶段为 2023 至 2028 年。', 'https://openreview.net/profile?id=~Jialong_Chen1' ]
+    },
+    {
       id: 'tencent-chart-perception-hkust-junxian-he',
       paperId: 'arxiv:2503.18435',
       company: '腾讯',

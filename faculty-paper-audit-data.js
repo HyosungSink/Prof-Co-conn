@@ -4489,18 +4489,22 @@ const facultyPaperAudits = {
       "https://cse.sysu.edu.cn/teacher/ChenChuan",
       "https://dblp.org/pid/116/8489-1.html",
       "https://github.com/SKYLENAGE-AI/SWE-CI",
-      "https://arxiv.org/html/2603.03823v1"
+      "https://arxiv.org/html/2603.03823v1",
+      "https://openreview.net/profile?id=~Jialong_Chen1",
+      "https://openreview.net/profile?id=~Xander_Xu1",
+      "https://orcid.org/0009-0007-3019-0123"
     ],
     "papers": [
       {
         "title": "SWE-CI: Evaluating Agent Capabilities in Maintaining Codebases via Continuous Integration",
         "url": "https://arxiv.org/html/2603.03823v1",
-        "outcome": "lead",
-        "note": "2026-03-04 的首版脚注明确该论文在陈家龙（Jialong Chen）于阿里巴巴实习期间完成。论文列陈家龙、陈川署中山大学，Bing Zhao 署阿里巴巴并为通讯作者。中山大学官方师资页列陈川为该校副教授及博士生导师。学校署名和合著支持继续追查，仍待独立资料确认陈家龙研究期间的在读学籍和陈川对其具名指导。",
+        "outcome": "confirmed",
+        "relationIds": ["alibaba-swe-ci-sysu-chuan-chen"],
+        "note": "2026-03-04 的首版具名注明陈家龙在阿里巴巴实习期间完成研究。其本人 OpenReview 档案列 2023 至 2028 年在中山大学攻读博士，并具名列同篇作者陈川为博士导师。Xander Xu 同篇署阿里巴巴，其公开档案列自 2023 年起在阿里巴巴 AIDATA 任研究员，机构已经验证。",
         "year": 2026
       }
     ],
-    "note": "已核对 SWE-CI 首版署名和实习脚注，继续查陈川的其他论文及具名指导依据。"
+    "note": "已核实 SWE-CI 同篇校企关系及具名指导，完整书目仍在梳理。"
   },
   "nGDBb0kAAAAJ": {
     "from": "2023-01-01",
@@ -50299,6 +50303,9 @@ const facultyPaperAudits = {
     "sources": [
       "https://homepage.hit.edu.cn/gaocuiyun?lang=zh",
       "https://cuiyungao.github.io/#advising",
+      "https://orcid.org/0009-0008-7336-053X",
+      "https://doi.org/10.1145/3717061",
+      "https://arxiv.org/html/2602.20799v1",
       "https://kinesiatricssxilm14.github.io/",
       "https://chao-peng.github.io/cv-chaopeng-zh.pdf",
       "https://se-research.bytedance.com/",
@@ -50470,10 +50477,10 @@ const facultyPaperAudits = {
       {
         "year": 2026,
         "title": "Unseen-Codebases-Domain Data Synthesis and Training Based on Code Graphs",
-        "url": "https://arxiv.org/abs/2602.20799",
+        "url": "https://arxiv.org/html/2602.20799v1",
         "outcome": "lead",
         "relationIds": [],
-        "note": "原文明确陈思榕为腾讯实习作者，高翠芸与腾讯微信支付负责人具名同篇。已找到哈工大深圳 2023 级推免公示与《软件学报》硕士生简历；导师在个人页列她为在读硕士但页面名单没有更新日期，不能据通常学制推定 2026 年 2 月仍在籍；继续查毕业或同期在籍原件。"
+        "note": "首版列陈思榕为腾讯实习作者，高翠芸以香港中文大学署名。高翠芸本人学生名单列陈思榕为硕士生。陈思榕的 ORCID 有其在哈工大的自报机构记录，创建于 2025-02-11，且同档案列 2025 年与高翠芸合著的 TOSEM 论文。仍待核实 2026 年 2 月本项研究期间的在籍状态及该时段的指导归属。"
       },
       {
         "year": 2026,
