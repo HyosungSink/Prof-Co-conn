@@ -74,6 +74,34 @@ const facultyPaperAudits = {
         "note": "CHI 正式出版记录中两位作者分属奥尔堡大学的艺术与科技研究实验室及计算机科学系，无企业作者。"
       },
       {
+        "year": 2024,
+        "title": "AI for conceptual architecture: Reflections on designing with text-to-text, text-to-image, and image-to-image generators",
+        "url": "https://vbn.aau.dk/ws/portalfiles/portal/718559339/Open_Access_article.pdf#page=2",
+        "outcome": "no-evidence",
+        "note": "奥尔堡大学馆藏为正式期刊版本（DOI 10.1016/j.foar.2024.02.006）。正文首页列两位作者分别署奥尔堡大学艺术与科技研究实验室和该校照明设计实验室。"
+      },
+      {
+        "year": 2024,
+        "title": "Decisions We Should Put in the Algorithm: Mapping architects’ attitudes towards computational and AI-powered tools for practice",
+        "url": "https://www.diva-portal.org/smash/get/diva2:1886159/FULLTEXT01.pdf",
+        "outcome": "no-evidence",
+        "note": "核对 CAADRIA 正式版首页（DOI 10.52842/conf.caadria.2024.3.049）。Pouliou 和 Horvath 署奥尔堡大学，Palamas 署马尔默大学。"
+      },
+      {
+        "year": 2024,
+        "title": "Applying a Science and Technology Studies Lens to Contemporary Architecture with Digital Humanities",
+        "url": "https://vbn.aau.dk/en/publications/applying-a-science-and-technology-studies-lens-to-contemporary-ar/",
+        "outcome": "no-evidence",
+        "note": "奥尔堡大学提交至 ORCID 的经验证出版记录将其归为会议论文，收录于 Body Matters，仅列 Horvath 一位作者。"
+      },
+      {
+        "year": 2023,
+        "title": "Towards critical entanglements of machine learning aesthetics and architecture",
+        "url": "https://vbn.aau.dk/en/publications/towards-critical-entanglements-of-machine-learning-aesthetics-and/",
+        "outcome": "no-evidence",
+        "note": "奥尔堡大学提交至 ORCID 的经验证出版记录列为会议论文，收录于 Questions: Building Change in Architecture，仅列 Horvath 一位作者。"
+      },
+      {
         "year": 2023,
         "title": "STEAM Matters for Sustainability: 10 Years of Art and Technology Student Research on Sustainability Through Problem-based Learning",
         "url": "https://doi.org/10.54337/ojs.jpblhe.v11i2.7768",
@@ -88,7 +116,7 @@ const facultyPaperAudits = {
         "note": "正式出版记录列奥尔堡大学和丹麦皇家艺术学院建筑信息技术中心作者，资助来自奥尔堡大学。未见范围内企业作者。"
       }
     ],
-    "note": "已核对 11 篇论文的公开作者、机构和版本信息。Scholar 与 ORCID 还列有书籍、书章、书评和编辑文章，部分 2024 年作品仍待核对作者单位及出版形态。"
+    "note": "已核对 15 篇论文的公开作者、机构和版本信息。正在对照 Scholar 与 ORCID 的部分 2023 至 2024 年会议作品及书章，核实出版版本和作者单位。"
   },
   "0nquEkQAAAAJ": {
     "from": "2023-01-01",
