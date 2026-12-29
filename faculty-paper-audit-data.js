@@ -1,5 +1,46 @@
 // Indexed by verified Google Scholar ID so joint appointments share the same audit.
 const facultyPaperAudits = {
+  "RMSuNFwAAAAJ": {
+    "from": "2023-01-01",
+    "through": "2026-11-12",
+    "exhausted": false,
+    "sources": [
+      "https://openreview.net/profile?id=~Yi_Yang4",
+      "https://arxiv.org/html/2303.14747v1",
+      "https://openaccess.thecvf.com/content/CVPR2023/papers/Shen_Global-to-Local_Modeling_for_Video-Based_3D_Human_Pose_and_Shape_Estimation_CVPR_2023_paper.pdf",
+      "https://openreview.net/profile?id=~Xiaolong_Shen1",
+      "https://openreview.net/profile?id=~Jianxin_Ma1"
+    ],
+    "papers": [
+      {
+        "year": 2023,
+        "title": "Global-to-Local Modeling for Video-Based 3D Human Pose and Shape Estimation",
+        "url": "https://arxiv.org/html/2303.14747v1",
+        "outcome": "lead",
+        "note": "2023-03-26 首发。CVPR 正式稿将阿里实习脚注标在 Xiaolong Shen 名下，其公开档案列 2022 至 2026 年在浙大读博。杨易和阿里达摩院作者 Jianxin Ma 同篇，后者的认证档案列 2020 至 2024 年任阿里工程师。仍缺杨易等同篇高校作者对该学生的具名指导证据。"
+      }
+    ],
+    "note": "从首版、正式版和作者履历均可对照的论文开始，完整书目待逐篇核对。"
+  },
+  "aEacdCQAAAAJ": {
+    "from": "2023-01-01",
+    "through": "2026-11-12",
+    "exhausted": false,
+    "sources": [
+      "https://www.cs.sjtu.edu.cn/jiaoshiml/caojian.html",
+      "https://arxiv.org/html/2611.11857v1"
+    ],
+    "papers": [
+      {
+        "year": 2026,
+        "title": "OverlapAdvisor: Modeling and Adapting Computation-Communication Overlap for Distributed MoE Serving",
+        "url": "https://arxiv.org/html/2611.11857v1",
+        "outcome": "lead",
+        "note": "2026-11-09 首版列曹健、钱诗友、Chutong Ding 和 Kaixuan Zhang 署上海交大，四位同篇作者署阿里巴巴。曹健姓名、单位邮箱和上交官网一致。待补学生作者同期学籍、同篇教师的具名指导和学生在这项阿里研究中的职责。"
+      }
+    ],
+    "note": "从已验证校企作者单位的论文开始，完整书目待逐篇核对。"
+  },
   "m6QY7-wAAAAJ": {
     "from": "2023-01-01",
     "through": "2026-11-12",
@@ -5559,7 +5600,9 @@ const facultyPaperAudits = {
       "https://lll6gg.github.io/",
       "https://yanyc428.github.io/",
       "https://zjureal.com/people.html",
-      "https://ojs.aaai.org/index.php/AAAI/article/view/38017"
+      "https://ojs.aaai.org/index.php/AAAI/article/view/38017",
+      "https://arxiv.org/html/2611.09597v1",
+      "https://github.com/ZJU-REAL/RuACT"
     ],
     "papers": [
       {
@@ -5592,6 +5635,13 @@ const facultyPaperAudits = {
         "year": 2026,
         "outcome": "existing",
         "note": "ACL 正式论文首页将第一作者卢政希单独加注为在阿里通义实习期间完成本工作。卢政希的个人主页具名列沈永亮为浙大博士导师，列出 2025 年 6–11 月在阿里通义实习及企业导师 Haiyang Xu；沈永亮和 Haiyang Xu 均为同篇通讯作者。"
+      },
+      {
+        "year": 2026,
+        "title": "RuACT: Recovering Inactive Rubrics as Adaptive Critics and Teachers",
+        "url": "https://arxiv.org/html/2611.09597v1",
+        "outcome": "lead",
+        "note": "2026-11-06 首版列华为和浙大合著。实验室名录列卢政希为 2024 年入学的博士生、Yijun Li 为 2025 年入学的硕士生。卢政希与沈永亮的具名指导已有前期个人主页依据；这项研究仍缺学生在华为的具名职责及相关企业作者任职来源。"
       }
     ],
     "note": "逐篇核对公开题录、个人履历、论文及任职证据，未穷尽全期论文。"
