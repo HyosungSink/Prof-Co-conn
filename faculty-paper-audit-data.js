@@ -39393,7 +39393,11 @@ const facultyPaperAudits = {
       "https://journals.sagepub.com/doi/10.3233/JIFS-230144",
       "https://www.inderscience.com/info/inarticle.php?artid=136585",
       "https://chenc10.github.io/publications/",
-      "https://2027.sigmodconf.hosting.acm.org/sigmod_papers.shtml"
+      "https://2027.sigmodconf.hosting.acm.org/sigmod_papers.shtml",
+      "https://arxiv.org/abs/2604.07173v1",
+      "https://arxiv.org/html/2604.07173v2",
+      "https://api.crossref.org/works/10.1145/3816891.3834848",
+      "https://api.crossref.org/works/10.1145/3828523.3857067"
     ],
     "papers": [
       {
@@ -39408,7 +39412,7 @@ const facultyPaperAudits = {
         "title": "InfiniLoRA: Disaggregated Multi-LoRA Serving for Large Language Models",
         "url": "https://arxiv.org/abs/2604.07173",
         "outcome": "lead",
-        "note": "首稿 2026-04 在范围内，与 ACM DOI 10.1145/3828523.3857067 同文；陈宏宇本人具名孙世轩为博士导师；Zilin Xu 署字节。并未见此项目为陈宏宇的字节研发。Letian Ruan 将这一阶段实习列为 MiniMax，字节起始时间另列 2027。"
+        "note": "首个公开版本为2026-04-08。Crossref 的 ICPP 工作坊（9月27日）与 ACM SIGOPS ATC（11月14日）题录和11月3日第二版题名及十位作者一致，保留一篇线索；后者正式发表日期晚于截止日，预印本已在此前公开。孙世轩的课题组页将 Hongyu Chen 列在2024年起的博士生名单，第二版列两人署上海交通大学且孙世轩为通讯作者。Zilin Xu 同篇署字节跳动。仍需核对具名学生在这项字节研究中的具体职责。另一个曾被用于追查的 hcahoi.github.io 是组内校友 Chiyu Hao 的个人主页，Hongyu Chen 的学生身份以孙世轩名录为依据。"
       },
       {
         "year": 2026,
