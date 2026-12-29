@@ -73759,7 +73759,12 @@ const facultyPaperAudits = {
       "https://arxiv.org/html/2601.11151v1",
       "https://arxiv.org/abs/2601.11151",
       "https://arxiv.org/html/2609.34604v1",
-      "https://arxiv.org/abs/2609.34604"
+      "https://arxiv.org/abs/2609.34604",
+      "https://scholar.google.com/citations?hl=en&user=6zJlUNEAAAAJ&view_op=list_works&sortby=pubdate",
+      "https://arxiv.org/abs/2409.10571",
+      "https://arxiv.org/html/2409.10571v1",
+      "https://ieeexplore.ieee.org/document/11739341",
+      "https://doi.org/10.1109/TASLPRO.2026.3744646"
     ],
     "papers": [
       {
@@ -73817,9 +73822,23 @@ const facultyPaperAudits = {
         "year": 2026,
         "outcome": "no-evidence",
         "note": "预印本首版2026-09-28公开。戴骥本人书目以Relational Supervision for Context Learning in World Models列出相同arXiv编号，按一篇记录。核对归档作者与相关披露，方全列为共同作者，原稿署名机构包括北邮、中科院自动化所、深圳大学和清华大学。已读披露未见范围内企业作者或企业研究职责。"
+      },
+      {
+        "title": "ASFT: Aligned Supervised Fine-Tuning through Absolute Likelihood",
+        "url": "https://arxiv.org/html/2409.10571v1",
+        "year": 2024,
+        "outcome": "no-evidence",
+        "note": "arXiv首版于2024-09-14公开。本人Google学术书目与原文同题同作者；原稿四名作者的署名机构为北京邮电大学和福州大学。核对作者区及研究披露，未见范围内企业作者、实习或具名企业研究职责。"
+      },
+      {
+        "title": "MoKA: Enhancing Large Language Model Fine-Tuning With a Mixture of Knowledgeable Adaptations",
+        "url": "https://ieeexplore.ieee.org/document/11739341",
+        "year": 2026,
+        "outcome": "no-evidence",
+        "note": "IEEE正式记录于2026-10-16发表，四名作者均署北京邮电大学人工智能学院。作者简介确认三名合著者攻读硕士，资助栏有CIPS-SMP智谱大模型基金及其他科研项目。已核作者及资助披露，未见范围内企业作者或具名企业研究职责。"
       }
     ],
-    "note": "已核北邮方全的官方任职及本人书目，并以戴骥的书目对照合著题名和版本。已有关系按同篇去重。代表作MGDCF在2022-04-05已有方全署名的同题预印本。Beyond Late Fusion的已核arXiv首版为2026-12-03，晚于调查截止日。其余完整书目仍在梳理。"
+    "note": "已交叉核对北邮方全本人网站和Google学术按年份展开的书目至2023边界，二者收录范围有差异。逐一对照原文与已有关系，同作不同版本归并。MGDCF已有2022年首版，Beyond Late Fusion的已核首版晚于2026-11-12。其余候选原文仍在梳理。"
   },
   "5UpFdKsAAAAJ": {
     "from": "2023-01-01",
