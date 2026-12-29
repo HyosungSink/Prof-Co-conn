@@ -8452,9 +8452,19 @@ const facultyPaperAudits = {
       "https://pujunfu.github.io/",
       "https://aclanthology.org/2026.emnlp-main.332.pdf",
       "https://aclanthology.org/2026.findings-emnlp.955/",
-      "https://aclanthology.org/2026.findings-emnlp.955.pdf"
+      "https://aclanthology.org/2026.findings-emnlp.955.pdf",
+      "https://yzhangee.github.io/publications",
+      "https://arxiv.org/pdf/2604.11056v1",
+      "https://arxiv.org/html/2604.11056v2"
     ],
     "papers": [
+      {
+        "title": "Where Hindsight Credit Can Reside: A Signed-Capacity View of Token Updates in RLVR",
+        "url": "https://arxiv.org/html/2604.11056v2",
+        "year": 2026,
+        "outcome": "lead",
+        "note": "2026-04-13 首版原题 Rethinking Token-Level Credit Assignment in RLVR: A Polarity-Entropy Analysis，PDF 首页已列华为作者 Zhuo Zheng、Qihong Lin，Yongqi Zhang 为港科大（广州）通讯作者。5 月 26 日改题修订仍属同一论文。Yongqi Zhang 的课题组名录列第一作者 Yuhang He 为 2025 年 9 月起的博士生，Haodong Wu 为 2026 年 2 月起的博士生。两人均署该校，原稿仍缺任一学生在本项华为研究中承担具体职责的具名披露。"
+      },
       {
         "title": "EviRank: Structured Relevance Evidence for Multimodal Image Re-ranking",
         "url": "https://aclanthology.org/2026.emnlp-main.332/",
@@ -48554,6 +48564,7 @@ const facultyPaperAudits = {
       "https://dblp.uni-trier.de/pid/228/6822.html",
       "https://orcid.org/0000-0002-9810-7599",
       "https://arxiv.org/html/2604.11056v1",
+      "https://arxiv.org/pdf/2604.11056v1",
       "https://arxiv.org/html/2604.11056v2",
       "https://arxiv.org/html/2511.09171",
       "https://arxiv.org/html/2510.07888",
@@ -48574,7 +48585,7 @@ const facultyPaperAudits = {
         "title": "Where Hindsight Credit Can Reside: A Signed-Capacity View of Token Updates in RLVR",
         "url": "https://arxiv.org/abs/2604.11056",
         "outcome": "lead",
-        "note": "2026-04-13 的 arXiv 首稿题为 Rethinking Token-Level Credit Assignment in RLVR。2026-05-26 的同编号修订版明确列出华为 Zhuo Zheng、Qihong Lin，修订日期在调查截止前。首作者 Yuhang He 与 Haodong Wu 等是同篇 Yongqi Zhang 的港科广组员，仍待核实学生在该项华为研究中的具名职责及钟梓昕的具名指导关系。"
+        "note": "2026-04-13 的 arXiv 首稿 PDF 首页已列华为 Zhuo Zheng、Qihong Lin，原题为 Rethinking Token-Level Credit Assignment in RLVR: A Polarity-Entropy Analysis。2026-05-26 同编号修订仍列二人。第一作者 Yuhang He 与 Haodong Wu 在同篇通讯作者 Yongqi Zhang 的港科大（广州）课题组名录中列为博士生，仍待核实学生在该项华为研究中的具名职责及钟梓昕的具名指导关系。"
       },
       {
         "year": 2026,
@@ -70639,9 +70650,26 @@ const facultyPaperAudits = {
       "https://arxiv.org/abs/2610.13088",
       "https://arxiv.org/html/2610.13088v1",
       "https://openreview.net/forum?id=VN4dhrI42d",
-      "https://openreview.net/forum?id=UHAOP8Gc7N"
+      "https://openreview.net/forum?id=UHAOP8Gc7N",
+      "https://www.jcad.cn/en/article/doi/10.3724/SP.J.1089.2025-00214",
+      "https://www.sciengine.com/doi/10.3724/SP.J.1089.2025-00214",
+      "https://arxiv.org/html/2307.06298v1"
     ],
     "papers": [
+      {
+        "title": "Mesh Segmentation with Enhanced Shape Perception for CAD Models",
+        "url": "https://www.jcad.cn/en/article/doi/10.3724/SP.J.1089.2025-00214",
+        "year": 2025,
+        "outcome": "no-evidence",
+        "note": "《计算机辅助设计与图形学学报》2025 年第 37 卷第 11 期，1898–1908，DOI 10.3724/SP.J.1089.2025-00214。沈泽宇、王文成、侯飞、权维泽分别署中科院软件所、自动化所或国科大，王文成为通讯作者。论文以种子面扩张并同步拟合 CAD 基元进行网格分割，与 Mesh2Brep 的边界表示重建及 FR-CSG 的布尔树重建分列。已读原始题录、署名和摘要，未见范围内企业参与证据。"
+      },
+      {
+        "title": "Improved Real-time Image Smoothing with Weak Structures Preserved and High-contrast Details Removed",
+        "url": "https://arxiv.org/html/2307.06298v1",
+        "year": 2023,
+        "outcome": "no-evidence",
+        "note": "2023-07-12 公开首稿，三位作者 Shengchun Wang、王文成、侯飞均署中科院软件所和国科大。方法从迭代最小二乘平滑改进，区别 2024 年以邻域补丁外观对比为核心的 CGF 纹理过滤论文；未见版本互指或范围内企业署名。"
+      },
       {
         "year": 2023,
         "title": "Dynamic Ocean Inverse Modeling Based on Differentiable Rendering",
@@ -70958,9 +70986,27 @@ const facultyPaperAudits = {
       "https://proceedings.mlr.press/v306/chen26cn.html",
       "https://openreview.net/forum?id=VN4dhrI42d",
       "https://openreview.net/forum?id=UHAOP8Gc7N",
-      "https://www.tandfonline.com/doi/full/10.1080/13658816.2023.2284908"
+      "https://www.tandfonline.com/doi/full/10.1080/13658816.2023.2284908",
+      "https://scholar.google.com/citations?hl=en&user=Tc65_YEAAAAJ&view_op=list_works&sortby=pubdate",
+      "https://www.jcad.cn/en/article/doi/10.3724/SP.J.1089.2025-00214",
+      "https://www.sciengine.com/doi/10.3724/SP.J.1089.2025-00214",
+      "https://arxiv.org/html/2307.06298v1"
     ],
     "papers": [
+      {
+        "title": "Mesh Segmentation with Enhanced Shape Perception for CAD Models",
+        "url": "https://www.jcad.cn/en/article/doi/10.3724/SP.J.1089.2025-00214",
+        "year": 2025,
+        "outcome": "no-evidence",
+        "note": "《计算机辅助设计与图形学学报》2025 年第 37 卷第 11 期，1898–1908，DOI 10.3724/SP.J.1089.2025-00214。沈泽宇、王文成、侯飞、权维泽分别署中科院软件所、自动化所或国科大，王文成为通讯作者。论文以种子面扩张并同步拟合 CAD 基元进行网格分割，与 Mesh2Brep 的边界表示重建及 FR-CSG 的布尔树重建分列。已读原始题录、署名和摘要，未见范围内企业参与证据。"
+      },
+      {
+        "title": "Improved Real-time Image Smoothing with Weak Structures Preserved and High-contrast Details Removed",
+        "url": "https://arxiv.org/html/2307.06298v1",
+        "year": 2023,
+        "outcome": "no-evidence",
+        "note": "2023-07-12 公开首稿，三位作者 Shengchun Wang、王文成、侯飞均署中科院软件所和国科大。方法从迭代最小二乘平滑改进，区别 2024 年以邻域补丁外观对比为核心的 CGF 纹理过滤论文；未见版本互指或范围内企业署名。"
+      },
       {
         "title": "Adaptive Use of LBO Bases by Shape Feature Scales for High-Quality and Efficient Shape Correspondence",
         "url": "https://doi.org/10.1111/cgf.70294",
