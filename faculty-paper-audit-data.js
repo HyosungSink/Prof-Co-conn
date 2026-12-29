@@ -73477,7 +73477,17 @@ const facultyPaperAudits = {
       "https://arxiv.org/html/2604.20705v1",
       "https://arxiv.org/abs/2604.20696",
       "https://arxiv.org/html/2604.20696v1",
-      "https://arxiv.org/abs/2206.07706"
+      "https://arxiv.org/abs/2206.07706",
+      "https://dblp.org/pid/217/4325-2.html",
+      "https://arxiv.org/abs/2611.34881",
+      "https://arxiv.org/abs/2602.20079",
+      "https://arxiv.org/html/2602.20079v1",
+      "https://arxiv.org/abs/2507.17651",
+      "https://arxiv.org/html/2507.17651v2",
+      "https://arxiv.org/abs/2603.26486",
+      "https://arxiv.org/html/2603.26486v1",
+      "https://arxiv.org/abs/2608.14015",
+      "https://arxiv.org/html/2608.14015v1"
     ],
     "papers": [
       {
@@ -73542,9 +73552,37 @@ const facultyPaperAudits = {
         "year": 2026,
         "outcome": "lead",
         "note": "首版2026-06-26。原文署名与作者项目首页对应。项目页列Hohin Kwan、Xianghao Kong、Anyi Rao为港科大，Ray Zhang为港中文，Hongyu Li、Jiahao Xie、Si Liu为北航Colab。Hongyu Li标为项目负责人，Jiahao Xie标为通讯作者；Manyuan Zhang列名且未标单位。其本人履历列同题论文及2025年至今在美团M17任研究员，字节跳动系2018年实习。仍须核实本项目中Manyuan Zhang所代表单位及美团的具体研究参与，以及具名学生研究期间的学籍、指导关系与参与对应企业研究的职责。项目榜单上的Seed、Qwen和Kimi为模型评测对象。"
+      },
+      {
+        "title": "SemanticNVS: Improving Semantic Scene Understanding in Generative Novel View Synthesis",
+        "year": 2026,
+        "note": "首版于2026-02-23公开。核对原文署名和致谢，五位作者均署马克斯·普朗克信息学研究所。致谢列Saarland与Intel联合项目部分资助、德国研究基金会资助。Intel不在本库14家企业范围内，已读披露中未见范围内关系证据。",
+        "url": "https://arxiv.org/html/2602.20079v1",
+        "outcome": "no-evidence"
+      },
+      {
+        "title": "CNS-Bench: Benchmarking Image Classifier Robustness Under Continuous Nuisance Shifts",
+        "year": 2025,
+        "note": "首版2025-07-23，第二版2025-09-25。核对原文署名、致谢和数据声明，机构为马克斯·普朗克信息学研究所、弗赖堡大学、萨尔布吕肯视觉计算研究中心及牛津大学。原文列德国研究基金会资助和作者研究组支持；阿里巴巴easyrobust出现在引用中。已读披露中未见范围内企业人员或其研究职责。",
+        "url": "https://arxiv.org/html/2507.17651v2",
+        "outcome": "no-evidence"
+      },
+      {
+        "title": "ClipTTT: CLIP-Guided Test-Time Training Helps LVLMs See Better",
+        "year": 2026,
+        "note": "首版2026-03-27公开，按首版计入调查期。作者主页标为EACL 2027。核对原文作者区及企业、资助相关文本，四名作者共同列马克斯·普朗克信息学研究所，解佳豪为通讯作者。已读披露中未见范围内企业参与本项研究。",
+        "url": "https://arxiv.org/html/2603.26486v1",
+        "outcome": "no-evidence"
+      },
+      {
+        "title": "MedClaw: Heuristic Agent Harness for Long-Horizon Surgical Video Reasoning",
+        "year": 2026,
+        "note": "首版2026-08-14公开。核对署名脚注与资金披露，解佳豪在本稿署UniPat.ai，其他作者列北京交通大学、马里兰大学、不列颠哥伦比亚大学、中科大苏州高等研究院和北京天坛医院等。原文署名栏及脚注对一名合作者分别写Jiangtang Wang及Jiangtao Wang，未从其余论文推配身份。原文所列UniPat.ai不在网站14家企业名单，DeepSeek在所读段落中用于对照。已读披露尚无范围内校企关系证据。",
+        "url": "https://arxiv.org/html/2608.14015v1",
+        "outcome": "no-evidence"
       }
     ],
-    "note": "已按北航官方任职与本人书目继续核对六篇；Video-MME-Logical 记录为美团待核线索。Masked Frequency Modeling for Self-Supervised Visual Pre-Training 首版于2022-06-15公开，2023-04-25为第二版，早于统计期，未计入调查期梳理。其余公开书目待核。"
+    "note": "已核对本人书目、南洋理工阶段的DBLP题录与四篇原文。Video-MME-Logical仍为美团待核线索。Masked Frequency Modeling首版2022-06-15，早于调查期。Stranger Things 的arXiv首版为2026-11-25，尚待核对会议是否更早公开全文。完整书目仍在梳理。"
   },
   "Uw8zvfIAAAAJ": {
     "from": "2023-01-01",
