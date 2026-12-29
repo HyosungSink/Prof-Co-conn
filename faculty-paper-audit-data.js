@@ -1,5 +1,61 @@
 // Indexed by verified Google Scholar ID so joint appointments share the same audit.
 const facultyPaperAudits = {
+  "os5vAPsAAAAJ": {
+    "from": "2023-01-01",
+    "through": "2026-11-12",
+    "exhausted": false,
+    "sources": [
+      "https://www.ie.cuhk.edu.hk/faculty/chen-hongkai/",
+      "https://hongkaichen.cuhkaiot.com/publications/",
+      "https://dblp.org/pid/36/8493-1",
+      "https://scholar.google.com/citations?user=os5vAPsAAAAJ"
+    ],
+    "papers": [
+      {
+        "year": 2026,
+        "title": "A Large-Scale Multimodal Dataset and Benchmarks for Human Activity Scene Understanding and Reasoning",
+        "url": "https://doi.org/10.1145/3745756.3809209",
+        "outcome": "no-evidence",
+        "note": "MobiSys 正式版与 arXiv:2512.07136 为同一研究。出版方作者单位记录列香港中文大学、伊利诺伊大学厄巴纳-香槟分校、哥伦比亚大学及匹兹堡大学。未见范围内企业作者。"
+      },
+      {
+        "year": 2025,
+        "title": "Cumulative-Time Signal Temporal Logic",
+        "url": "https://doi.org/10.1145/3763237",
+        "outcome": "no-evidence",
+        "note": "ACM 正式论文与 arXiv:2504.10325 归并。正式题录列香港中文大学、石溪大学、伊利诺伊理工学院及维也纳工业大学作者。"
+      },
+      {
+        "year": 2025,
+        "title": "SocialMind: LLM-based Proactive AR Social Assistive System with Human-like Perception for In-situ Live Interactions",
+        "url": "https://doi.org/10.1145/3712286",
+        "outcome": "no-evidence",
+        "note": "ACM 出版记录列香港中文大学与哥伦比亚大学研究人员，资助来源为公开科研基金。未见范围内企业作者。"
+      },
+      {
+        "year": 2025,
+        "title": "Myo-Trainer: A Vision-based Muscle-Aware Motion Feedback System for In-Home Resistance Training",
+        "url": "https://doi.org/10.1145/3680207.3765243",
+        "outcome": "no-evidence",
+        "note": "ACM 正式记录的作者署香港中文大学或香港大学。所列资助来自科研基金，未见范围内企业作者。"
+      },
+      {
+        "year": 2025,
+        "title": "SHADE-AD: An LLM-Based Framework for Synthesizing Activity Data of Alzheimer’s Patients",
+        "url": "https://doi.org/10.1145/3715014.3722062",
+        "outcome": "no-evidence",
+        "note": "ACM 正式题录列香港中文大学与石溪大学作者，未见调查范围内企业作者。"
+      },
+      {
+        "year": 2024,
+        "title": "Improving On-Device LLMs' Sensory Understanding with Embedding Interpolations",
+        "url": "https://doi.org/10.1145/3636534.3697456",
+        "outcome": "no-evidence",
+        "note": "ACM 正式题录列香港中文大学和哥伦比亚大学作者，未见调查范围内企业署名。"
+      }
+    ],
+    "note": "已按校方档案确认身份，并核对六项正式出版记录。其中两项与 DBLP 所列预印本归并。该教师其余调查期书目仍在梳理。"
+  },
   "mObXnNIAAAAJ": {
     "from": "2023-01-01",
     "through": "2026-11-12",
@@ -259,11 +315,13 @@ const facultyPaperAudits = {
   "zDP7MBUAAAAJ": {
     "from": "2023-01-01",
     "through": "2026-11-12",
-    "exhausted": false,
+    "exhausted": true,
     "sources": [
       "https://cma.hkust-gz.edu.cn/faculty-regular/anca-simona-horvath/",
       "https://orcid.org/0000-0001-5371-5657",
-      "https://scholar.google.com/citations?user=zDP7MBUAAAAJ&hl=en&view_op=list_works&sortby=pubdate&pagesize=100"
+      "https://scholar.google.com/citations?user=zDP7MBUAAAAJ&hl=en&view_op=list_works&sortby=pubdate&pagesize=100",
+      "https://doi.org/10.21606/drs.2026.280",
+      "https://doi.org/10.54337/ojs.jpblhe.v11i2.7981"
     ],
     "papers": [
       {
@@ -351,6 +409,20 @@ const facultyPaperAudits = {
         "note": "奥尔堡大学提交至 ORCID 的经验证出版记录将其归为会议论文，收录于 Body Matters，仅列 Horvath 一位作者。"
       },
       {
+        "year": 2024,
+        "title": "Fungi Matters: A comparison of contemporary fungi imagery between art, design, and architecture",
+        "url": "https://door.donau-uni.ac.at/api/object/o:6140/get",
+        "outcome": "no-evidence",
+        "note": "克雷姆斯继续教育大学留存的会议正式版（DOI 10.14236/ewic.POM24.4）列两位作者分别署克雷姆斯继续教育大学和奥尔堡大学，无调查范围内的企业作者。"
+      },
+      {
+        "year": 2023,
+        "title": "Visualising Sound Waves: Complex Media Art and Chladni Patterns",
+        "url": "https://vbn.aau.dk/en/publications/visualising-sound-waves-complex-media-art-and-chladni-patterns/",
+        "outcome": "no-evidence",
+        "note": "会议在 2022 年举行，奥尔堡大学留存的正式会议集版本于 2023 年出版，载于 Motion: Migrations 第 533 至 550 页。正式版与 ORCID 均列 Viola Rühse 和 Anca-Simona Horvath，两位的公开作者档案未给出范围内企业参与本研究的证据。"
+      },
+      {
         "year": 2023,
         "title": "Towards critical entanglements of machine learning aesthetics and architecture",
         "url": "https://vbn.aau.dk/en/publications/towards-critical-entanglements-of-machine-learning-aesthetics-and/",
@@ -372,7 +444,7 @@ const facultyPaperAudits = {
         "note": "正式出版记录列奥尔堡大学和丹麦皇家艺术学院建筑信息技术中心作者，资助来自奥尔堡大学。未见范围内企业作者。"
       }
     ],
-    "note": "已核对 15 篇论文的公开作者、机构和版本信息。正在对照 Scholar 与 ORCID 的部分 2023 至 2024 年会议作品及书章，核实出版版本和作者单位。"
+    "note": "对照按年 Google 学术、奥尔堡大学科研档案与 ORCID，核对调查期内 17 篇独立论文。按正式会议集的 2023 年出版年收录 Visualising Sound Waves。Bio-Crafting Architecture 与 Toward Site-Aware MR Art Exhibitions 各合并正式版及预印本。书籍、手册书章、书评和编辑导言按论文收录口径排除。"
   },
   "0nquEkQAAAAJ": {
     "from": "2023-01-01",
