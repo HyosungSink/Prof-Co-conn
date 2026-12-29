@@ -74496,7 +74496,7 @@ const facultyPaperAudits = {
   "Ja8dgh8AAAAJ": {
     "from": "2023-01-01",
     "through": "2026-11-12",
-    "exhausted": false,
+    "exhausted": true,
     "sources": [
       "https://facultyprofiles.hkust-gz.edu.cn/faculty-personal-page?id=735",
       "https://fangqiangding.com/publications/",
@@ -74513,7 +74513,12 @@ const facultyPaperAudits = {
       "https://api.crossref.org/works/10.1145/3658617.3697655",
       "https://ieeexplore.ieee.org/stamp/stamp.jsp?arnumber=11686857",
       "https://ieeexplore.ieee.org/stamp/stamp.jsp?arnumber=11657452",
-      "https://jingliangli.com/affordance-survey/"
+      "https://jingliangli.com/affordance-survey/",
+      "https://scholar.google.com/citations?hl=en&user=Ja8dgh8AAAAJ&view_op=list_works&sortby=pubdate",
+      "https://arxiv.org/search/?query=Fangqiang+Ding&searchtype=author",
+      "https://ira.lib.polyu.edu.hk/handle/10397/108026",
+      "https://api.crossref.org/works/10.1016/j.compag.2025.110843",
+      "https://api.openalex.org/works/https://doi.org/10.1016/j.compag.2025.110843"
     ],
     "papers": [
       {
@@ -74662,9 +74667,23 @@ const facultyPaperAudits = {
         "year": 2026,
         "outcome": "no-evidence",
         "note": "预印本于 2026-10-07 公开。原稿机构页列丁方强和通讯作者熊辉署港科广，许华哲署清华大学，其他署名为高校。未见调查范围内企业具名参与。"
+      },
+      {
+        "title": "SCORE-DETR: An efficient Transformer-based network for small and occluded citrus detection",
+        "url": "https://doi.org/10.1016/j.compag.2025.110843",
+        "year": 2025,
+        "outcome": "no-evidence",
+        "note": "Crossref 正式题录列六位作者及 2025 年 11 月卷期。OpenAlex 收录本篇的逐人原始机构，列 2025-08-19 公开，丁方强署爱丁堡大学，其余为天津大学、西南大学、国家超级计算天津中心及北京工业大学。所见作者机构中未见范围内企业。"
+      },
+      {
+        "title": "Forecasting Backdraft with Multimodal Method: Fusion of Fire Image and Sensor Data",
+        "url": "https://ira.lib.polyu.edu.hk/handle/10397/108026",
+        "year": 2024,
+        "outcome": "no-evidence",
+        "note": "香港理工大学机构库列 2024 年 6 月卷期及 DOI 10.1016/j.engappai.2024.107939，保存的作者稿首页列丁方强署爱丁堡大学。同篇机构为爱丁堡大学和香港理工大学，作者栏未见范围内企业。"
       }
     ],
-    "note": "已核 21 篇论文。All-Day Object Tracking 虽编入 2023 年卷期，首稿于 2021-01-21 公开。RSS Pioneers 的 Robust Spatial Perception 是三页既有成果和研究计划介绍。SCORE-DETR 与 Forecasting Backdraft 已核题录，仍待核作者机构及参与披露。"
+    "note": "本人完整书目及按年展开的 Google 学术目录均为 37 项，结合 arXiv 精确署名及出版社题录逐项对照，调查期内的 23 篇独立论文均已核查。12 项原列 2020 至 2022 年。All-Day Object Tracking 虽编入 2023 年卷期，首稿于 2021-01-21 公开。RSS Pioneers 的 Robust Spatial Perception 是三页既有成果和研究计划介绍。"
   },
   "tU0CwGwAAAAJ": {
     "from": "2023-01-01",
