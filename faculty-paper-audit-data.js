@@ -54018,7 +54018,9 @@ const facultyPaperAudits = {
       "https://github.com/Namco0816/ProxyQA/commit/0554f05630bc",
       "https://namco0816.github.io/",
       "https://scholars.cityu.edu.hk/en/persons/hanlzhang8/",
-      "https://asi.cs.cityu.edu.hk/papers/systradebench-an-iterative-build-test-patch-benchmark-for-strategy-to-code-tradi/"
+      "https://asi.cs.cityu.edu.hk/papers/systradebench-an-iterative-build-test-patch-benchmark-for-strategy-to-code-tradi/",
+      "https://arxiv.org/abs/2604.01702",
+      "https://arxiv.org/html/2604.01702v2"
     ],
     "papers": [
       {
@@ -54109,7 +54111,7 @@ const facultyPaperAudits = {
         "title": "On the Role of Reasoning Patterns in the Generalization Discrepancy of Long Chain-of-Thought Supervised Fine-Tuning",
         "url": "https://proceedings.colm.cc/paper_files/paper/2026/file/5c7024041be305c94d7311cfcc53d93e-Paper-Conference.pdf",
         "outcome": "lead",
-        "note": "预印本和 COLM 正式版均在作者页标明 Zhaoyi Li 三署为美团 LongCat、港城大及中科大，当时在 LongCat 的研究实习及联合导师已证实；原文没有实习脚注，仍在补可明确将该篇具体工作归于该企业团队的具名项目资料。",
+        "note": "同题同署名的预印本首版于2026-04-02公开，COLM正式题录 DOI 10.52202/087202-0304。预印本第二版列Zhaoyi Li共同一作并署中国科学技术大学、香港城市大学和美团LongCat，Zhengyu Chen与Wei Wang署美团LongCat。Zhaoyi Li本人列其为中科大与港城大的联合培养博士生，并具名列连德富、魏颖、宋林琦为共同导师。其美团LongCat实习为2025年12月至2026年5月，覆盖首版公开时间。现有署名和履历仍缺具名材料说明Zhaoyi Li在该篇承担的具体美团研究职责。",
         "year": 2026
       },
       {
@@ -73373,7 +73375,12 @@ const facultyPaperAudits = {
       "https://arxiv.org/html/2502.13465v2",
       "https://neurips.cc/virtual/2025/poster/121613",
       "https://github.com/USTC-StarTeam/P-Law",
-      "https://ustc-starteam.github.io/P-Law/"
+      "https://ustc-starteam.github.io/P-Law/",
+      "https://proceedings.colm.cc/paper_files/paper/2026/file/5c7024041be305c94d7311cfcc53d93e-Paper-Conference.pdf",
+      "https://proceedings.colm.cc/paper_files/paper/2026/hash/5c7024041be305c94d7311cfcc53d93e-Abstract-Conference.html",
+      "https://arxiv.org/abs/2604.01702",
+      "https://arxiv.org/html/2604.01702v2",
+      "https://zhaoyi-li21.github.io/"
     ],
     "papers": [
       {
@@ -73452,6 +73459,13 @@ const facultyPaperAudits = {
         "year": 2025,
         "outcome": "no-evidence",
         "note": "首公开2025-02-19，v2于2025-09-24更新；NeurIPS2025 Spotlight Poster页面同题、6名作者与摘要对应，按同一工作计1项。已核v2完整逐人单位、脚注、完整致谢（NSFC62502049）及正文评测/标注披露：Hongjin Qian署北京大学及BAAI，Zheng Liu署BAAI并为通讯作者，Chao Gao署香港科技大学，Yankai Wang与Defu Lian署中科大，Zhicheng Dou署人大高瓴。作者单位未见本库14家企业。GPT-4与DeepSeek-V3用于辅助数据标注，不能据模型使用推出合作关系；文中3名博士标注员未具名，不能据此建立具名学生、导师或企业角色证据。全部实验与正式PDF未逐段通读，当前未见范围内关系证据。"
+      },
+      {
+        "title": "On the Role of Reasoning Patterns in the Generalization Discrepancy of Long Chain-of-Thought Supervised Fine-Tuning",
+        "url": "https://proceedings.colm.cc/paper_files/paper/2026/file/5c7024041be305c94d7311cfcc53d93e-Paper-Conference.pdf",
+        "outcome": "lead",
+        "year": 2026,
+        "note": "同题同署名的预印本首版于2026-04-02公开，COLM正式题录 DOI 10.52202/087202-0304。预印本第二版列Zhaoyi Li共同一作并署中国科学技术大学、香港城市大学和美团LongCat，Zhengyu Chen与Wei Wang署美团LongCat。Zhaoyi Li本人列其为中科大与港城大的联合培养博士生，并具名列连德富、魏颖、宋林琦为共同导师。其美团LongCat实习为2025年12月至2026年5月，覆盖首版公开时间。现有署名和履历仍缺具名材料说明Zhaoyi Li在该篇承担的具体美团研究职责。"
       }
     ],
     "note": "已核ReasonEmbed、Retro*和HawkBench的公开稿及作者披露，未见范围内企业署名。P-Law项目页补充了第一作者与通讯作者信息，仍待核具名学生的导师关系及同项企业研究职责。全书目继续梳理。"
@@ -73754,5 +73768,27 @@ const facultyPaperAudits = {
       }
     ],
     "note": "已核北京邮电大学方全的官方任职与本人书目。先核四篇并区分两项站内已有关系，完整书目仍在梳理。"
+  },
+  "5UpFdKsAAAAJ": {
+    "from": "2023-01-01",
+    "through": "2026-11-12",
+    "exhausted": false,
+    "sources": [
+      "https://proceedings.colm.cc/paper_files/paper/2026/file/5c7024041be305c94d7311cfcc53d93e-Paper-Conference.pdf",
+      "https://proceedings.colm.cc/paper_files/paper/2026/hash/5c7024041be305c94d7311cfcc53d93e-Abstract-Conference.html",
+      "https://arxiv.org/abs/2604.01702",
+      "https://arxiv.org/html/2604.01702v2",
+      "https://zhaoyi-li21.github.io/"
+    ],
+    "papers": [
+      {
+        "title": "On the Role of Reasoning Patterns in the Generalization Discrepancy of Long Chain-of-Thought Supervised Fine-Tuning",
+        "url": "https://proceedings.colm.cc/paper_files/paper/2026/file/5c7024041be305c94d7311cfcc53d93e-Paper-Conference.pdf",
+        "outcome": "lead",
+        "year": 2026,
+        "note": "同题同署名的预印本首版于2026-04-02公开，COLM正式题录 DOI 10.52202/087202-0304。预印本第二版列Zhaoyi Li共同一作并署中国科学技术大学、香港城市大学和美团LongCat，Zhengyu Chen与Wei Wang署美团LongCat。Zhaoyi Li本人列其为中科大与港城大的联合培养博士生，并具名列连德富、魏颖、宋林琦为共同导师。其美团LongCat实习为2025年12月至2026年5月，覆盖首版公开时间。现有署名和履历仍缺具名材料说明Zhaoyi Li在该篇承担的具体美团研究职责。"
+      }
+    ],
+    "note": "首次登记本人署名的COLM合著线索，保留论文、首发题录和学生本人所载联合培养证据。完整书目仍在梳理。"
   }
 };
