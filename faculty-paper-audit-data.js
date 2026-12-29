@@ -74470,6 +74470,51 @@ const facultyPaperAudits = {
     ],
     "note": "已核首篇同篇合著与公开任职，完整书目待梳理。"
   },
+  "Ja8dgh8AAAAJ": {
+    "from": "2023-01-01",
+    "through": "2026-11-12",
+    "exhausted": false,
+    "sources": [
+      "https://facultyprofiles.hkust-gz.edu.cn/faculty-personal-page?id=735",
+      "https://fangqiangding.com/publications/",
+      "https://openaccess.thecvf.com/content/CVPR2026/html/Fan_M4Human_A_Large-Scale_Multimodal_mmWave_Radar_Benchmark_for_Human_Mesh_CVPR_2026_paper.html",
+      "https://arxiv.org/abs/2512.12378v1",
+      "https://arxiv.org/abs/2601.07060v1",
+      "https://arxiv.org/abs/2512.17897v1",
+      "https://arxiv.org/abs/2303.00462v1"
+    ],
+    "papers": [
+      {
+        "title": "M4Human: A Large-Scale Multimodal mmWave Radar Benchmark for Human Mesh Reconstruction",
+        "url": "https://arxiv.org/html/2512.12378",
+        "year": 2025,
+        "outcome": "no-evidence",
+        "note": "2025-12-13 首稿与 CVPR 2026 正式题录的题名和九名作者一致。原文列丁方强署爱丁堡大学和麻省理工学院，其他作者署南洋理工大学、爱丁堡大学、宾夕法尼亚大学及伦敦大学学院等高校。致谢列英国科研机构、新加坡教育部及高校经费，未见调查范围内企业具名参与。"
+      },
+      {
+        "title": "PALM: Progress-Aware Policy Learning via Affordance Reasoning for Long-Horizon Robotic Manipulation",
+        "url": "https://arxiv.org/html/2601.07060",
+        "year": 2026,
+        "outcome": "no-evidence",
+        "note": "2026-01-11 首稿列丁方强，个人书目列为 CVPR 2026。公开原文的作者单位是宾夕法尼亚大学、伊利诺伊大学厄巴纳香槟分校、南洋理工大学、牛津大学及麻省理工学院。原文作者栏未见调查范围内企业具名参与。"
+      },
+      {
+        "title": "RadarGen: Automotive Radar Point Cloud Generation from Cameras",
+        "url": "https://arxiv.org/html/2512.17897v2",
+        "year": 2025,
+        "outcome": "no-evidence",
+        "note": "2025-12-19 首稿与本人列为 ECCV 2026 的作品同题。公开第二版列丁方强署以色列理工学院和麻省理工学院，合著者另署 NVIDIA、多伦多大学和 Vector Institute。NVIDIA 超出本调查企业范围，原文未见范围内企业具名参与。"
+      },
+      {
+        "title": "Hidden Gems: 4D Radar Scene Flow Learning Using Cross-Modal Supervision",
+        "url": "https://arxiv.org/html/2303.00462v3",
+        "year": 2023,
+        "outcome": "no-evidence",
+        "note": "2023-03-01 首稿与本人书目所列 CVPR 2023 作品对应。丁方强及另一位作者署爱丁堡大学，另两位署代尔夫特理工大学。致谢列英国 EPSRC 经费与 Google 云研究额度，未见调查范围内企业的具名参与。"
+      }
+    ],
+    "note": "已从本人公开书目及原稿核对四篇论文和首次公开日期，完整书目待梳理。"
+  },
   "T7Wa3GQAAAAJ": {
     "from": "2023-01-01",
     "through": "2026-11-12",
