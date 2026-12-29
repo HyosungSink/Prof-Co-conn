@@ -3068,7 +3068,12 @@ const facultyPaperAudits = {
     "exhausted": false,
     "sources": [
       "https://tengjiayan20.github.io/",
-      "https://criliasmiller.github.io/Kaleido_Project/"
+      "https://criliasmiller.github.io/Kaleido_Project/",
+      "https://arxiv.org/abs/2605.08774v1",
+      "https://arxiv.org/html/2605.08774v1",
+      "https://arxiv.org/html/2605.08774v2",
+      "https://xiaojingzi.github.io/#students",
+      "https://www.cs.tsinghua.edu.cn/info/1111/3486.htm"
     ],
     "papers": [
       {
@@ -3082,6 +3087,13 @@ const facultyPaperAudits = {
         "url": "https://arxiv.org/abs/2609.39692",
         "outcome": "lead",
         "note": "学生与导师可对应，尚未找到可归属这一篇的企业实研材料。"
+      },
+      {
+        "title": "ProcVLM: Learning Procedure-Grounded Progress Rewards for Robotic Manipulation",
+        "url": "https://arxiv.org/html/2605.08774v1",
+        "year": 2026,
+        "outcome": "lead",
+        "note": "2026-05-09 首版及 2026-09-26 修订版均具名注明人大作者 Youhe Feng 在智谱实习时完成本研究。同篇 Xiaohan Zhang 署智谱，Jing Zhang 署人大并列通讯，Jie Tang 署清华。张静的公开学生表将 Youhe Feng 列为 2026 年秋起的硕士生，晚于 5 月首版。仍待证实本科阶段或本项实习研究期间的在读及具名指导；后来的入学记录不能提供此前的指导证据。"
       }
     ],
     "note": "仅核对滕佳言部分合作论文；完整题录待继续。"
@@ -13489,7 +13501,11 @@ const facultyPaperAudits = {
     "through": "2026-11-12",
     "exhausted": false,
     "sources": [
-      "https://sites.google.com/view/intelligent-computing-lab/people"
+      "https://sites.google.com/view/intelligent-computing-lab/people",
+      "https://doi.org/10.1145/3770855.3818423",
+      "https://arxiv.org/html/2608.04421v1",
+      "https://faculty.uestc.edu.cn/zhoufan/zh_CN/xsxx/169317/list/index.htm",
+      "http://faculty.uestc.edu.cn/zhoufan/zh_CN/index.htm"
     ],
     "papers": [
       {
@@ -13497,7 +13513,7 @@ const facultyPaperAudits = {
         "url": "https://arxiv.org/html/2608.04421v1",
         "year": 2026,
         "outcome": "lead",
-        "note": "论文具名确认电子科大硕士陈格格参与快手实习项目；电子科大实验室名录列学生和同篇教授周帆，但团队含多位教师，仍查具名指导关系。"
+        "note": "KDD 同题论文的 2026-08-05 作者公开稿首页明确陈格格以电子科技大学署名并在快手实习完成本研究；同篇企业作者署快手，电子科大周帆、Wenxin Tai 署该校。实验室公开名录列陈格格自 2023 年起为软件工程硕士生，但导师栏列多位教师。周帆校方主页确认其教授及导师身份，校方学生栏目未显示具名记录。仍缺与研究时段对应的陈格格个人指导或联培材料。"
       },
       {
         "title": "Reward Balancing Revisited: Enhancing Offline Reinforcement Learning for Recommender Systems",
@@ -73961,5 +73977,48 @@ const facultyPaperAudits = {
       }
     ],
     "note": "已通过南京大学王志本人书目与同题原文交叉核对首篇，继续逐篇梳理完整书目。"
+  },
+  "1n2OPtwAAAAJ": {
+    "from": "2023-01-01",
+    "through": "2026-11-12",
+    "exhausted": false,
+    "sources": [
+      "https://arxiv.org/abs/2609.01560v1",
+      "https://arxiv.org/html/2609.01560v1",
+      "https://danzer1xxxxchan.github.io/H3-World",
+      "https://www.polyu.edu.hk/dsai/people/academic-staff/yang-xingyi/",
+      "https://scholar.google.com/citations?user=SfW5o5IAAAAJ&hl=en"
+    ],
+    "papers": [
+      {
+        "title": "H3-World: Turning Language Understanding into World Control",
+        "url": "https://arxiv.org/html/2609.01560v1",
+        "year": 2026,
+        "outcome": "lead",
+        "note": "2026-09-01 首版及作者项目页显示：港理工署名作者为 Ziyue Lin、通讯作者 Xingyi Yang；Danze Chen 与 Zeqing Wang 同时署新加坡国立大学和腾讯，论文项目页仅在两人名下标明腾讯实习。项目负责人 Yeying Jin 也双署新加坡国立大学和腾讯。当前实习证据对应的学校在本调查高校范围外；港理工作者分支仍需核实是否存在同期在读、具名指导及同项企业实研。"
+      }
+    ]
+  },
+  "T7Wa3GQAAAAJ": {
+    "from": "2023-01-01",
+    "through": "2026-11-12",
+    "exhausted": false,
+    "sources": [
+      "https://arxiv.org/abs/2605.08774v1",
+      "https://arxiv.org/html/2605.08774v1",
+      "https://arxiv.org/html/2605.08774v2",
+      "https://xiaojingzi.github.io/#students",
+      "https://www.cs.tsinghua.edu.cn/info/1111/3486.htm",
+      "https://info.ruc.edu.cn/jsky/szdw/ajxjgcx/jsjkxyjsx1/js2/d64b0daaa5534267ad7e57c0c8af9112.htm"
+    ],
+    "papers": [
+      {
+        "title": "ProcVLM: Learning Procedure-Grounded Progress Rewards for Robotic Manipulation",
+        "url": "https://arxiv.org/html/2605.08774v1",
+        "year": 2026,
+        "outcome": "lead",
+        "note": "2026-05-09 首版及 2026-09-26 修订版均具名注明人大作者 Youhe Feng 在智谱实习时完成本研究。同篇 Xiaohan Zhang 署智谱，Jing Zhang 署人大并列通讯，Jie Tang 署清华。张静的公开学生表将 Youhe Feng 列为 2026 年秋起的硕士生，晚于 5 月首版。仍待证实本科阶段或本项实习研究期间的在读及具名指导；后来的入学记录不能提供此前的指导证据。"
+      }
+    ]
   }
 };
