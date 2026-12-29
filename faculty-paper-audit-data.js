@@ -4322,14 +4322,16 @@ const facultyPaperAudits = {
     "sources": [
       "https://cse.sysu.edu.cn/teacher/ChenChuan",
       "https://dblp.org/pid/116/8489-1.html",
-      "https://github.com/SKYLENAGE-AI/SWE-CI"
+      "https://github.com/SKYLENAGE-AI/SWE-CI",
+      "https://arxiv.org/html/2603.03823v1"
     ],
     "papers": [
       {
         "title": "SWE-CI: Evaluating Agent Capabilities in Maintaining Codebases via Continuous Integration",
         "url": "https://arxiv.org/html/2603.03823v1",
         "outcome": "lead",
-        "note": "首版明确列陈家龙在阿里巴巴实习完成本项工作，陈川同篇署名。需补陈川对此学生的具名指导依据。"
+        "note": "2026-03-04 的首版脚注明确该论文在陈家龙（Jialong Chen）于阿里巴巴实习期间完成。论文列陈家龙、陈川署中山大学，Bing Zhao 署阿里巴巴并为通讯作者。中山大学官方师资页列陈川为该校副教授及博士生导师。学校署名和合著支持继续追查，仍待独立资料确认陈家龙研究期间的在读学籍和陈川对其具名指导。",
+        "year": 2026
       }
     ],
     "note": "已核对 SWE-CI 首版署名和实习脚注，继续查陈川的其他论文及具名指导依据。"
@@ -4341,14 +4343,20 @@ const facultyPaperAudits = {
     "sources": [
       "http://faculty.uestc.edu.cn/caishimin/zh_CN/index.htm",
       "https://faculty.swjtu.edu.cn/huzheng12/zh_CN/index.htm",
-      "https://kdd2026.kdd.org/papers/"
+      "https://kdd2026.kdd.org/papers/",
+      "https://arxiv.org/abs/2603.00632",
+      "https://arxiv.org/html/2603.00632v1",
+      "https://arxiv.org/pdf/2603.00632v1",
+      "https://faculty.uestc.edu.cn/caishimin/zh_CN/index.htm",
+      "https://faculty.uestc.edu.cn/caishimin/zh_CN/xsxx/155950/list/index.htm"
     ],
     "papers": [
       {
         "title": "Stop Treating Collisions Equally: Qualification-Aware Semantic ID Learning for Recommendation at Industrial Scale",
         "url": "https://arxiv.org/pdf/2603.00632v1",
         "outcome": "lead",
-        "note": "可确认胡铮在电子科大就读及在快手完成本项工作；蔡世民在同期另一篇论文指导过该生，但本篇对应指导仍待核实。"
+        "note": "2026-02-28 的预印本首页用同一脚注分别标注 Zheng Hu 和 Yongsen Pan 在快手实习期间完成本项工作，两人均署电子科技大学。蔡世民同篇署电子科技大学，快手署名的 Yuxin Chen 为通讯作者。此前核验已取得胡铮在电子科大就读及蔡世民在同期另一篇研究中指导过他的证据。此次核对的校方公开学生页未列具名条目，仍待核实与本项工作的研究时间相符的校内指导关系。",
+        "year": 2026
       }
     ],
     "note": "优先梳理胡铮与蔡世民共同署名的推荐系统研究。"
