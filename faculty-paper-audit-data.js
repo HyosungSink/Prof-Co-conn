@@ -69,6 +69,17 @@ const facultyPaperAudits = {
     "papers": [
       {
         "year": 2026,
+        "title": "Mining or Synthesis? Rethinking Exploration Efficiency in Iterative Alignment of Mathematical Reasoning",
+        "url": "https://aclanthology.org/2026.findings-emnlp.1097.pdf",
+        "outcome": "confirmed",
+        "note": "与 arXiv:2602.05370（原题 PACE: Defying the Scaling Hypothesis of Exploration in Iterative Alignment for Mathematical Reasoning）归并。饶隽履历将 EMNLP 2026 数学推理研究列入 2025 年华为诺亚实习项目。华为实习导师 Xiaojun Meng 与两位哈尔滨工业大学（深圳）博士共同导师均为同篇作者。",
+        "relationIds": [
+          "huawei-pace-hit-min-zhang",
+          "huawei-pace-hit-xuebo-liu"
+        ]
+      },
+      {
+        "year": 2026,
         "title": "MathAgent: Adversarial Evolution of Constraint Graphs for Mathematical Reasoning Data Synthesis",
         "url": "https://aclanthology.org/2026.findings-acl.1410.pdf",
         "outcome": "confirmed",
@@ -136,7 +147,7 @@ const facultyPaperAudits = {
         "note": "2023 年在线发布，2024 年刊发。饶隽的实习履历列京东探索研究院 2021 年 11 月至 2022 年 4 月项目并注明企业导师丁亮。张民的名录列饶隽自 2023 年 3 月起为其指导的博士生，仍需该段实习期间的校内硕士指导证据。"
       }
     ],
-    "note": "先核对与饶隽的 7 篇共同论文，核实两段华为实习成果并区分更早的京东实习。张民的完整论文书目仍在梳理。"
+    "note": "先核对与饶隽的 8 篇共同论文，核实两段华为实习成果并区分更早的京东实习。张民的完整论文书目仍在梳理。"
   },
   "5Q3pYrsAAAAJ": {
     "from": "2023-01-01",
