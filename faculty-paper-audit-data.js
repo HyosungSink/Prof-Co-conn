@@ -1,5 +1,25 @@
 // Indexed by verified Google Scholar ID so joint appointments share the same audit.
 const facultyPaperAudits = {
+  "qb9STggAAAAJ": {
+    "from": "2023-01-01",
+    "through": "2026-11-12",
+    "exhausted": false,
+    "sources": [
+      "https://facultyprofiles.hkust-gz.edu.cn/faculty-personal-page/SHU-Yao/yaoshu",
+      "https://kithib.github.io/",
+      "https://openreview.net/profile?id=~Chenxing_Wei1"
+    ],
+    "papers": [
+      {
+        "year": 2026,
+        "title": "Efficient Token-Level Policy Optimization for Masked Diffusion Models via Velocity Alignment",
+        "url": "https://aclanthology.org/2026.emnlp-main.1910v2.pdf",
+        "outcome": "no-evidence",
+        "note": "魏晨星在字节跳动实习期间完成本篇，当时在深圳大学攻读硕士，由 Fei Richard Yu 指导、Yao Shu 共同指导。其香港大学博士学籍始于 2026 年 9 月，迟于本项研究，港大导师也未署本篇。未见范围内高校在读作者的同篇具名指导链。"
+      }
+    ],
+    "note": "已复核一篇，其他论文仍待核查。"
+  },
   "7o4wtKEAAAAJ": {
     "from": "2023-01-01",
     "through": "2026-11-12",
@@ -9776,7 +9796,9 @@ const facultyPaperAudits = {
     "sources": [
       "https://cs.fudan.edu.cn/5b/f8/c30604a482296/page.htm",
       "https://refrain-wbh.github.io/",
-      "https://hwcoder.top/about/"
+      "https://hwcoder.top/about/",
+      "https://jiazhengzhang.github.io/",
+      "https://arxiv.org/html/2507.04952v2"
     ],
     "papers": [
       {
@@ -9790,6 +9812,13 @@ const facultyPaperAudits = {
         "url": "https://aclanthology.org/2025.findings-emnlp.172.pdf",
         "outcome": "confirmed",
         "note": "何为同期在复旦读硕士，2024 年 8 月至 2025 年 2 月在腾讯微信数据中心实习，并在本人履历中将 ReachQA 明确归为这段实习的成果。正式版在首页脚注专门确认了何为的腾讯实习。"
+      },
+      {
+        "year": 2026,
+        "title": "Scaling Verifiable Environments for Long-horizon Work Agents",
+        "url": "https://arxiv.org/html/2610.04906v5",
+        "outcome": "confirmed",
+        "note": "第 5 版原文与 Jiazheng Zhang 个人主页确认复旦博士的同篇具名指导及腾讯混元实习期间的 WorkForge 研发工作，企业同篇作者周长智的腾讯混元任职由公开署名佐证。"
       }
     ],
     "note": "逐篇核对公开题录、个人履历、论文及任职证据，未穷尽全期论文。"
@@ -9801,7 +9830,9 @@ const facultyPaperAudits = {
     "sources": [
       "https://cs.fudan.edu.cn/c3/e8/c30604a443368/page.htm",
       "https://refrain-wbh.github.io/",
-      "https://lululuyi.github.io/"
+      "https://lululuyi.github.io/",
+      "https://jiazhengzhang.github.io/",
+      "https://arxiv.org/html/2507.04952v2"
     ],
     "papers": [
       {
@@ -9821,6 +9852,13 @@ const facultyPaperAudits = {
         "url": "https://arxiv.org/abs/2602.09555",
         "outcome": "existing",
         "note": "第一作者 Yi Lu 在复旦读研、在美团实习，正式作者信息列黄萱菁。此篇已在基线收录。"
+      },
+      {
+        "year": 2026,
+        "title": "Scaling Verifiable Environments for Long-horizon Work Agents",
+        "url": "https://arxiv.org/html/2610.04906v5",
+        "outcome": "confirmed",
+        "note": "第 5 版原文与 Jiazheng Zhang 个人主页确认复旦博士的同篇具名指导及腾讯混元实习期间的 WorkForge 研发工作，企业同篇作者周长智的腾讯混元任职由公开署名佐证。"
       }
     ],
     "note": "逐篇核对公开题录、个人履历、论文及任职证据，未穷尽全期论文。"

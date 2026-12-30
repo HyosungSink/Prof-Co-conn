@@ -2267,6 +2267,138 @@ const survey = {
       advising: [ '校内导师', '洪文毅 的教育经历明确列 唐杰 为当时的校内导师。', 'https://wenyihong.github.io/' ]
     },
     {
+      "id": "workforge-jiazheng-huang",
+      "company": "腾讯",
+      "team": "腾讯混元",
+      "school": "复旦大学",
+      "studentSchool": "复旦大学",
+      "faculty": [
+        "黄萱菁 · Xuanjing Huang",
+        "复旦大学教授、同篇合著者和 Jiazheng Zhang 的博士导师。",
+        "https://cs.fudan.edu.cn/c3/e8/c30604a443368/page.htm"
+      ],
+      "employee": [
+        "周长智 · Changzhi Zhou",
+        "腾讯混元研究人员，本篇署腾讯大语言模型部门。",
+        "https://arxiv.org/html/2507.04952v2"
+      ],
+      "student": [
+        "Jiazheng Zhang",
+        "2024 年 9 月起在复旦读博，2026 年 2 月起在腾讯混元实习并负责开发本篇 WorkForge。论文首位作者，双署复旦和腾讯。",
+        "https://jiazhengzhang.github.io/"
+      ],
+      "title": "Scaling Verifiable Environments for Long-horizon Work Agents",
+      "short": "WorkForge",
+      "date": "2026-10",
+      "venue": "arXiv 预印本",
+      "area": "语言模型与智能体",
+      "paper": "https://arxiv.org/html/2610.04906v5",
+      "extra": [
+        [
+          "首稿作者表",
+          "https://arxiv.org/html/2610.04906v1"
+        ],
+        [
+          "学生披露的项目分工",
+          "https://jiazhengzhang.github.io/"
+        ]
+      ],
+      "evidence": "论文第 5 版首页列 Jiazheng Zhang 双署复旦大学及腾讯大语言模型部门，周长智同篇署腾讯。本人主页把 WorkForge 列为腾讯混元实习期间研发项目，并具名列出同篇合著者黄萱菁、张奇和桂韬为复旦博士导师。",
+      "advising": [
+        "校内导师",
+        "Jiazheng Zhang 个人主页的复旦博士学籍段落列 黄萱菁 为具名导师。",
+        "https://jiazhengzhang.github.io/"
+      ]
+    },
+    {
+      "id": "workforge-jiazheng-zhang",
+      "company": "腾讯",
+      "team": "腾讯混元",
+      "school": "复旦大学",
+      "studentSchool": "复旦大学",
+      "faculty": [
+        "张奇 · Qi Zhang",
+        "复旦大学教授、同篇通讯作者和 Jiazheng Zhang 的博士导师。",
+        "https://cs.fudan.edu.cn/5b/f8/c30604a482296/page.htm"
+      ],
+      "employee": [
+        "周长智 · Changzhi Zhou",
+        "腾讯混元研究人员，本篇署腾讯大语言模型部门。",
+        "https://arxiv.org/html/2507.04952v2"
+      ],
+      "student": [
+        "Jiazheng Zhang",
+        "2024 年 9 月起在复旦读博，2026 年 2 月起在腾讯混元实习并负责开发本篇 WorkForge。论文首位作者，双署复旦和腾讯。",
+        "https://jiazhengzhang.github.io/"
+      ],
+      "title": "Scaling Verifiable Environments for Long-horizon Work Agents",
+      "short": "WorkForge",
+      "date": "2026-10",
+      "venue": "arXiv 预印本",
+      "area": "语言模型与智能体",
+      "paper": "https://arxiv.org/html/2610.04906v5",
+      "extra": [
+        [
+          "首稿作者表",
+          "https://arxiv.org/html/2610.04906v1"
+        ],
+        [
+          "学生披露的项目分工",
+          "https://jiazhengzhang.github.io/"
+        ]
+      ],
+      "evidence": "论文第 5 版首页列 Jiazheng Zhang 双署复旦大学及腾讯大语言模型部门，周长智同篇署腾讯。本人主页把 WorkForge 列为腾讯混元实习期间研发项目，并具名列出同篇合著者黄萱菁、张奇和桂韬为复旦博士导师。",
+      "advising": [
+        "校内导师",
+        "Jiazheng Zhang 个人主页的复旦博士学籍段落列 张奇 为具名导师。",
+        "https://jiazhengzhang.github.io/"
+      ]
+    },
+    {
+      "id": "workforge-jiazheng-gui",
+      "company": "腾讯",
+      "team": "腾讯混元",
+      "school": "复旦大学",
+      "studentSchool": "复旦大学",
+      "faculty": [
+        "桂韬 · Tao Gui",
+        "复旦大学教师、同篇通讯作者和 Jiazheng Zhang 的博士导师。",
+        "https://guitaowufeng.github.io/"
+      ],
+      "employee": [
+        "周长智 · Changzhi Zhou",
+        "腾讯混元研究人员，本篇署腾讯大语言模型部门。",
+        "https://arxiv.org/html/2507.04952v2"
+      ],
+      "student": [
+        "Jiazheng Zhang",
+        "2024 年 9 月起在复旦读博，2026 年 2 月起在腾讯混元实习并负责开发本篇 WorkForge。论文首位作者，双署复旦和腾讯。",
+        "https://jiazhengzhang.github.io/"
+      ],
+      "title": "Scaling Verifiable Environments for Long-horizon Work Agents",
+      "short": "WorkForge",
+      "date": "2026-10",
+      "venue": "arXiv 预印本",
+      "area": "语言模型与智能体",
+      "paper": "https://arxiv.org/html/2610.04906v5",
+      "extra": [
+        [
+          "首稿作者表",
+          "https://arxiv.org/html/2610.04906v1"
+        ],
+        [
+          "学生披露的项目分工",
+          "https://jiazhengzhang.github.io/"
+        ]
+      ],
+      "evidence": "论文第 5 版首页列 Jiazheng Zhang 双署复旦大学及腾讯大语言模型部门，周长智同篇署腾讯。本人主页把 WorkForge 列为腾讯混元实习期间研发项目，并具名列出同篇合著者黄萱菁、张奇和桂韬为复旦博士导师。",
+      "advising": [
+        "校内导师",
+        "Jiazheng Zhang 个人主页的复旦博士学籍段落列 桂韬 为具名导师。",
+        "https://jiazhengzhang.github.io/"
+      ]
+    },
+    {
       id: 'moonshot-tcsexam-yuan',
       company: '月之暗面（Kimi）',
       team: 'Moonshot AI',
