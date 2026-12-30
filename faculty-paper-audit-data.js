@@ -1,5 +1,49 @@
 // Indexed by verified Google Scholar ID so joint appointments share the same audit.
 const facultyPaperAudits = {
+  "Qzss0GEAAAAJ": {
+    "from": "2023-01-01",
+    "through": "2026-11-12",
+    "exhausted": false,
+    "sources": [
+      "https://www.cs.sjtu.edu.cn/jiaoshiml/zhangweinan.html",
+      "https://zkangning.github.io/",
+      "https://arxiv.org/html/2611.04277v1",
+      "https://wxjiao.github.io/",
+      "https://github.com/DeepExperience/Harness-S/commit/604b93fa22b9cb20bed60160be02c666046b63e1"
+    ],
+    "papers": [
+      {
+        "year": 2026,
+        "title": "Harness-S: Learning from Sibling Harnesses for Generalizable Agent Training",
+        "url": "https://arxiv.org/html/2611.04277v1",
+        "outcome": "confirmed",
+        "note": "Kangning Zhang 自 2024 年起在上海交大读博，列同篇通讯作者张伟楠为博士导师。其主页列 2025 年起在小红书 DeepExperience 实习；他在团队的同项仓库具名发布训练实现，同篇小红书通讯作者焦文祥的企业任职有公开履历。"
+      }
+    ],
+    "note": "已核一篇公开论文。完整书目仍待逐篇梳理。"
+  },
+  "C7UzRGgAAAAJ": {
+    "from": "2023-01-01",
+    "through": "2026-11-12",
+    "exhausted": false,
+    "sources": [
+      "https://www.cs.sjtu.edu.cn/jiaoshiml/liuweiwen.html",
+      "https://zkangning.github.io/",
+      "https://arxiv.org/html/2611.04277v1",
+      "https://wxjiao.github.io/",
+      "https://github.com/DeepExperience/Harness-S/commit/604b93fa22b9cb20bed60160be02c666046b63e1"
+    ],
+    "papers": [
+      {
+        "year": 2026,
+        "title": "Harness-S: Learning from Sibling Harnesses for Generalizable Agent Training",
+        "url": "https://arxiv.org/html/2611.04277v1",
+        "outcome": "confirmed",
+        "note": "Kangning Zhang 自 2024 年起在上海交大读博，列同篇通讯作者刘卫文为博士导师。其主页列 2025 年起在小红书 DeepExperience 实习；他在团队的同项仓库具名发布训练实现，同篇小红书通讯作者焦文祥的企业任职有公开履历。"
+      }
+    ],
+    "note": "已核一篇公开论文。完整书目仍待逐篇梳理。"
+  },
   "7oLbhAwAAAAJ": {
     "from": "2023-01-01",
     "through": "2026-11-12",

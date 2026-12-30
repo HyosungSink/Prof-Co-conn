@@ -47,6 +47,96 @@ const survey = {
   ],
   records: [
     {
+      "id": "xhs-harness-s-sjtu-zhang-weinan",
+      "paperId": "arxiv:2611.04277",
+      "company": "小红书",
+      "team": "DeepExperience",
+      "school": "上海交通大学",
+      "studentSchool": "上海交通大学",
+      "faculty": [
+        "张伟楠 · Weinan Zhang",
+        "上海交通大学计算机学院教师，同篇署上海交通大学并列为共同通讯作者。",
+        "https://www.cs.sjtu.edu.cn/jiaoshiml/zhangweinan.html"
+      ],
+      "employee": [
+        "焦文祥 · Wenxiang Jiao",
+        "本人公开履历列为小红书大模型算法专家，公开研究档案列任 DeepExperience 研究员，同篇署小红书并为共同通讯作者。",
+        "https://wxjiao.github.io/"
+      ],
+      "student": [
+        "Kangning Zhang",
+        "本人履历列 2024 年起在上海交通大学攻读博士，自 2025 年起在小红书 DeepExperience 科研实习，为本篇第一作者。",
+        "https://zkangning.github.io/"
+      ],
+      "title": "Harness-S: Learning from Sibling Harnesses for Generalizable Agent Training",
+      "short": "Harness-S",
+      "date": "2026-11-03",
+      "venue": "arXiv 预印本",
+      "area": "语言模型与智能体",
+      "paper": "https://arxiv.org/html/2611.04277v1",
+      "extra": [
+        [
+          "DeepExperience 团队发布的本项研究",
+          "https://github.com/DeepExperience/Harness-S"
+        ],
+        [
+          "第一作者在团队仓库的具名实现提交",
+          "https://github.com/DeepExperience/Harness-S/commit/604b93fa22b9cb20bed60160be02c666046b63e1"
+        ]
+      ],
+      "evidence": "Kangning Zhang 的本人主页同时列出在读学籍、两位同篇博士导师、小红书 DeepExperience 科研实习及本篇论文。DeepExperience 团队的同项仓库显示，他于 2026 年 11 月 2 日具名发布项目训练实现，论文首版将其列为第一作者。小红书研究员焦文祥与两名上海交大导师同为本篇通讯作者。",
+      "advising": [
+        "校内共同导师",
+        "Kangning Zhang 本人主页具名列 张伟楠 为其上海交通大学博士导师。",
+        "https://zkangning.github.io/"
+      ]
+    },
+    {
+      "id": "xhs-harness-s-sjtu-liu-weiwen",
+      "paperId": "arxiv:2611.04277",
+      "company": "小红书",
+      "team": "DeepExperience",
+      "school": "上海交通大学",
+      "studentSchool": "上海交通大学",
+      "faculty": [
+        "刘卫文 · Weiwen Liu",
+        "上海交通大学计算机学院教师，同篇署上海交通大学并列为共同通讯作者。",
+        "https://www.cs.sjtu.edu.cn/jiaoshiml/liuweiwen.html"
+      ],
+      "employee": [
+        "焦文祥 · Wenxiang Jiao",
+        "本人公开履历列为小红书大模型算法专家，公开研究档案列任 DeepExperience 研究员，同篇署小红书并为共同通讯作者。",
+        "https://wxjiao.github.io/"
+      ],
+      "student": [
+        "Kangning Zhang",
+        "本人履历列 2024 年起在上海交通大学攻读博士，自 2025 年起在小红书 DeepExperience 科研实习，为本篇第一作者。",
+        "https://zkangning.github.io/"
+      ],
+      "title": "Harness-S: Learning from Sibling Harnesses for Generalizable Agent Training",
+      "short": "Harness-S",
+      "date": "2026-11-03",
+      "venue": "arXiv 预印本",
+      "area": "语言模型与智能体",
+      "paper": "https://arxiv.org/html/2611.04277v1",
+      "extra": [
+        [
+          "DeepExperience 团队发布的本项研究",
+          "https://github.com/DeepExperience/Harness-S"
+        ],
+        [
+          "第一作者在团队仓库的具名实现提交",
+          "https://github.com/DeepExperience/Harness-S/commit/604b93fa22b9cb20bed60160be02c666046b63e1"
+        ]
+      ],
+      "evidence": "Kangning Zhang 的本人主页同时列出在读学籍、两位同篇博士导师、小红书 DeepExperience 科研实习及本篇论文。DeepExperience 团队的同项仓库显示，他于 2026 年 11 月 2 日具名发布项目训练实现，论文首版将其列为第一作者。小红书研究员焦文祥与两名上海交大导师同为本篇通讯作者。",
+      "advising": [
+        "校内共同导师",
+        "Kangning Zhang 本人主页具名列 刘卫文 为其上海交通大学博士导师。",
+        "https://zkangning.github.io/"
+      ]
+    },
+    {
       id: "ant-resflow-ucas-weiming-hu",
       paperId: "arxiv:2506.16961",
       company: "蚂蚁集团",
@@ -3138,7 +3228,7 @@ const survey = {
       team: 'DeepExperience',
       school: '上海交通大学',
       studentSchool: '上海交通大学',
-      faculty: [ '刘维文 · Weiwen Liu', '上海交通大学计算机学院准聘副教授，论文共同通讯作者。', 'https://cs.sjtu.edu.cn/en/jiaoshiml/liuweiwen.html' ],
+      faculty: [ '刘卫文 · Weiwen Liu', '上海交通大学计算机学院准聘副教授，论文共同通讯作者。', 'https://cs.sjtu.edu.cn/en/jiaoshiml/liuweiwen.html' ],
       employee: [ '焦文祥 · Wenxiang Jiao', '小红书 DeepExperience 大模型算法专家，同篇署小红书并列为通讯作者。', 'https://wxjiao.github.io/' ],
       student: [ 'Kangning Zhang', '上海交通大学计算机方向在读博士生，个人主页记录 2025 年起在小红书 DeepExperience 进行科研实习。', 'https://zkangning.github.io/' ],
       title: 'VAD: Attributing Visual Evidence for Target Reconstruction in Multimodal On-Policy Distillation',
@@ -3152,7 +3242,7 @@ const survey = {
         [ 'DeepExperience 团队项目仓库', 'https://github.com/DeepExperience/VAD_Multimodal_OPD' ]
       ],
       evidence: 'PDF 首页在上海交通大学与小红书双署名的 Kangning Zhang 名下标注科研实习。其主页确认入组与在读，DeepExperience 官方仓库、企业算法专家和同篇高校教师信息一致。',
-      advising: [ '校内共同导师', 'Kangning Zhang 的教育经历明确列 刘维文 为当时的校内共同导师。', 'https://zkangning.github.io/' ]
+      advising: [ '校内共同导师', 'Kangning Zhang 的教育经历明确列 刘卫文 为当时的校内共同导师。', 'https://zkangning.github.io/' ]
     },
     {
       id: 'xhs-vad-zhang',

@@ -31,7 +31,7 @@ const facultyMetrics = {
     ["刘学博 · Xuebo Liu", [29, "XkDl9aoAAAAJ"]],
     ["刘文予 · Wenyu Liu", [98, "D7jDk7gAAAAJ"]],
     ["刘洋 · Yang Liu", [66, "lVhoKNcAAAAJ"]],
-    ["刘维文 · Weiwen Liu", [43, "C7UzRGgAAAAJ"]],
+    ["刘卫文 · Weiwen Liu", [43, "C7UzRGgAAAAJ"]],
     ["刘菊华 · Juhua Liu", [26, "wN-rIgIAAAAJ"]],
     ["刘譞哲 · Xuanzhe Liu", [63, "eOhSVi8AAAAJ"]],
     ["刘鹏飞 · Pengfei Liu", [62, "oIz_CYEAAAAJ"]],
