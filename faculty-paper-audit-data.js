@@ -189,7 +189,9 @@ const facultyPaperAudits = {
     "sources": [
       "https://www.ai.hku.hk/index.php/people/academic-staff/lkkong",
       "https://lingkai-kong.com/publications/",
-      "https://scholar.google.com/citations?user=k8IUG9cAAAAJ&hl=en&view_op=list_works&sortby=pubdate&pagesize=100"
+      "https://scholar.google.com/citations?user=k8IUG9cAAAAJ&hl=en&view_op=list_works&sortby=pubdate&pagesize=100",
+      "https://proceedings.mlr.press/v286/",
+      "https://proceedings.mlr.press/v238/kong24a.html"
     ],
     "papers": [
       {
@@ -268,9 +270,149 @@ const facultyPaperAudits = {
         "url": "https://proceedings.mlr.press/v235/liu24ae.html",
         "note": "ICML 2024 正式题名及 arXiv:2406.09130 对应同一工作。公开预印本六位作者均署佐治亚理工学院。",
         "outcome": "no-evidence"
+      },
+      {
+        "year": 2025,
+        "title": "Guided Transfer Learning for Discrete Diffusion Models",
+        "url": "https://arxiv.org/html/2512.10877",
+        "note": "2025 年首发稿的更新列哈佛大学与苏黎世联邦理工学院作者，没有范围内企业署名。",
+        "outcome": "no-evidence"
+      },
+      {
+        "year": 2025,
+        "title": "Precise Attribute Intensity Control in Large Language Models via Targeted Representation Editing",
+        "url": "https://arxiv.org/html/2510.12121",
+        "note": "公开稿列佐治亚理工学院、哈佛大学及 Adobe Research。孔令愷署哈佛大学，Adobe 不在调查企业范围。",
+        "outcome": "no-evidence"
+      },
+      {
+        "year": 2025,
+        "title": "Navigating the Social Welfare Frontier: Portfolios for Multi-objective Reinforcement Learning",
+        "url": "https://arxiv.org/html/2502.09724",
+        "note": "作者目录列 ICML 2025，公开稿列哈佛、佐治亚理工、麻省理工及 Google DeepMind，没有范围内企业署名。",
+        "outcome": "no-evidence"
+      },
+      {
+        "year": 2024,
+        "title": "Aligning Large Language Models with Representation Editing: A Control Perspective",
+        "url": "https://arxiv.org/html/2406.05954",
+        "note": "对应 NeurIPS 2024。更新稿作者署佐治亚理工、康奈尔、伯克利及特伦托大学，孔令愷署佐治亚理工。",
+        "outcome": "no-evidence"
+      },
+      {
+        "year": 2024,
+        "title": "Learning Graph Structures and Uncertainty for Accurate and Calibrated Time-series Forecasting",
+        "url": "https://arxiv.org/html/2407.02641v1",
+        "note": "2024 年公开稿的五名作者均署佐治亚理工学院。",
+        "outcome": "no-evidence"
+      },
+      {
+        "year": 2024,
+        "title": "TPD: Enhancing Student Language Model Reasoning via Principle Discovery and Guidance",
+        "url": "https://arxiv.org/html/2401.13849v1",
+        "note": "本人目录列 COLM 2024。首稿单位为佐治亚理工学院及加州大学洛杉矶分校，没有范围内企业署名。",
+        "outcome": "no-evidence"
+      },
+      {
+        "year": 2024,
+        "title": "MUBen: Benchmarking the Uncertainty of Molecular Representation Models",
+        "url": "https://arxiv.org/html/2306.10060v4",
+        "note": "目录中的 Molecular Property Prediction 题名与更新稿共用 arXiv:2306.10060，按一篇计。作者署佐治亚理工学院和康奈尔大学。",
+        "outcome": "no-evidence"
+      },
+      {
+        "year": 2023,
+        "title": "AdaPlanner: Adaptive Planning from Feedback with Language Models",
+        "url": "https://arxiv.org/html/2305.16653v1",
+        "note": "本人目录列 NeurIPS 2023，预印本的五名作者均署佐治亚理工学院。",
+        "outcome": "no-evidence"
+      },
+      {
+        "year": 2023,
+        "title": "When Rigidity Hurts: Soft Consistency Regularization for Probabilistic Hierarchical Time Series Forecasting",
+        "url": "https://arxiv.org/html/2206.07940v4",
+        "note": "KDD 2023 与 2022 年首发后更新的预印本为同一篇。所核更新稿作者均署佐治亚理工学院，无范围内企业。",
+        "outcome": "no-evidence"
+      },
+      {
+        "year": 2023,
+        "title": "DyGen: Learning from Noisy Labels via Dynamics-Enhanced Generative Modeling",
+        "url": "https://arxiv.org/html/2305.19395v2",
+        "note": "KDD 2023 论文与目录原题 Fine-Tuning Language Models with Noisy Labels 共用同一作品入口。公开稿列佐治亚理工学院和 Adobe Research。",
+        "outcome": "no-evidence"
+      },
+      {
+        "year": 2023,
+        "title": "Autoregressive Diffusion Model for Graph Generation",
+        "url": "https://arxiv.org/html/2307.08849v1",
+        "note": "目录列 ICML 2023，首稿的六名作者均署佐治亚理工学院。",
+        "outcome": "no-evidence"
+      },
+      {
+        "year": 2026,
+        "title": "Policy-Embedded Graph Expansion: Networked HIV Testing with Diffusion-Driven Network Samples",
+        "url": "https://arxiv.org/html/2601.16233v2",
+        "note": "目录列 IJCAI 2026。与会刊对应的公开作者栏列哈佛大学、金山大学及其健康研究机构、世界卫生组织，无范围内企业署名。",
+        "outcome": "no-evidence"
+      },
+      {
+        "year": 2025,
+        "title": "LLM-based Agent Simulation for Maternal Health Interventions: Uncertainty Estimation and Decision-focused Evaluation",
+        "url": "https://arxiv.org/html/2503.22719v1",
+        "note": "首稿列哈佛大学和 Google Research India 作者，没有范围内企业署名。",
+        "outcome": "no-evidence"
+      },
+      {
+        "year": 2025,
+        "title": "DF²: Distribution-Free Decision-Focused Learning",
+        "url": "https://proceedings.mlr.press/v286/kong25a.html",
+        "note": "UAI 2025 正式题录和 arXiv:2308.05889 按同一篇计。更新稿首页作者署哈佛大学、佐治亚理工学院及弗吉尼亚理工学院。",
+        "outcome": "no-evidence"
+      },
+      {
+        "year": 2025,
+        "title": "What is the Right Notion of Distance between Predict-then-Optimize Tasks?",
+        "url": "https://proceedings.mlr.press/v286/rodriguez-diaz25a.html",
+        "note": "UAI 2025 与 arXiv:2409.06997 为同一篇。更新稿列哈佛大学、佐治亚理工学院、Kempner Institute 及 Microsoft Research，没有范围内企业。",
+        "outcome": "no-evidence"
+      },
+      {
+        "year": 2025,
+        "title": "Robust Optimization with Diffusion Models for Green Security",
+        "url": "https://proceedings.mlr.press/v286/kong25c.html",
+        "note": "UAI 2025 的正式作者表与 arXiv:2503.05730 相符。已核更新稿首页单位为哈佛大学和芝加哥大学。",
+        "outcome": "no-evidence"
+      },
+      {
+        "year": 2026,
+        "title": "Generative Artificial Intelligence for Social Impact",
+        "url": "https://doi.org/10.1109/MIS.2026.3652763",
+        "note": "IEEE Intelligent Systems 的出版元数据列四名作者均署哈佛大学。",
+        "outcome": "no-evidence"
+      },
+      {
+        "year": 2024,
+        "title": "Two Birds with One Stone: Enhancing Uncertainty Quantification and Interpretability with Graph Functional Neural Process",
+        "url": "https://proceedings.mlr.press/v238/kong24a.html",
+        "note": "AISTATS 正式稿及会刊第 238 卷明确为 2024 年，六位作者均署佐治亚理工学院。",
+        "outcome": "no-evidence"
+      },
+      {
+        "year": 2025,
+        "title": "LLM-Augmented Chemical Synthesis and Design Decision Programs",
+        "url": "https://arxiv.org/html/2505.07027",
+        "note": "作者目录列 ICML 2025。所核公开版本的单位为佐治亚理工学院、洛桑联邦理工学院及 NCCR Catalysis、哈佛大学和康奈尔大学。",
+        "outcome": "no-evidence"
+      },
+      {
+        "year": 2025,
+        "title": "Efficient Evolutionary Search Over Chemical Space with Large Language Models",
+        "url": "https://arxiv.org/html/2406.16976",
+        "note": "正式发表记录为 ICLR 2025，预印本首发及更新归并。所核作者机构含佐治亚理工学院、麻省理工学院等及 Deep Principle Inc.，未见范围内企业署名。",
+        "outcome": "no-evidence"
       }
     ],
-    "note": "已核对首批 11 篇。Datum: A Simple yet Surprisingly Strong Baseline for Native Robot-Use Agents 的 arXiv:2612.35146 在截止日后公开，未计入。其余公开条目和题名版本仍待逐篇复查。"
+    "note": "已对照个人目录、Google 学术和正式出版记录，逐篇核对 31 项。Datum 的 arXiv:2612.35146 在截止日后；学位论文及 2022 年已正式发表的工作未计。已核 AAMAS 2025 的 On Diffusion Models for Multi-Agent Partial Observability 作者名单，该篇没有孔令愷署名。仍有部分公开条目的版本和作者单位待核。"
   },
   "-84M1m0AAAAJ": {
     "from": "2023-01-01",
