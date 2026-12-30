@@ -1,5 +1,95 @@
 // Indexed by verified Google Scholar ID so joint appointments share the same audit.
 const facultyPaperAudits = {
+  "k8IUG9cAAAAJ": {
+    "from": "2023-01-01",
+    "through": "2026-11-12",
+    "exhausted": false,
+    "sources": [
+      "https://www.ai.hku.hk/index.php/people/academic-staff/lkkong",
+      "https://lingkai-kong.com/publications/",
+      "https://scholar.google.com/citations?user=k8IUG9cAAAAJ&hl=en&view_op=list_works&sortby=pubdate&pagesize=100"
+    ],
+    "papers": [
+      {
+        "year": 2026,
+        "title": "DiffNash: Finding Nash Equilibrium in High-Dimensional Continuous Action Spaces with Diffusion Policies",
+        "url": "https://arxiv.org/html/2610.15932v1",
+        "note": "2026 年 10 月首稿作者署哈佛大学、麻省理工学院和佐治亚理工学院。Lingkai Kong 同篇署哈佛大学。",
+        "outcome": "no-evidence"
+      },
+      {
+        "year": 2026,
+        "title": "Drift, Then Spread: Learning One-Step Generative Policies for Online Reinforcement Learning",
+        "url": "https://arxiv.org/html/2610.15662v1",
+        "note": "2026 年 10 月首稿在窗口内。作者目录另列 ICLR 2027。首稿单位列香港大学、北京航空航天大学、哈尔滨工业大学（深圳）、清华大学及独立研究者，未见范围内企业署名。",
+        "outcome": "no-evidence"
+      },
+      {
+        "year": 2026,
+        "title": "A Mechanistic Study of Language Model Introspection",
+        "url": "https://arxiv.org/html/2609.35108v1",
+        "note": "首稿列山东大学、清华大学、东北大学及香港大学，Lingkai Kong 同篇署香港大学。未见范围内企业署名。",
+        "outcome": "no-evidence"
+      },
+      {
+        "year": 2026,
+        "title": "How LLMs Are Persuaded: A Few Attention Heads, Rerouted",
+        "url": "https://arxiv.org/html/2605.09314v2",
+        "note": "第二版明确列 Lingkai Kong 署香港大学，另列东北大学、清华大学和 Skywork AI。Skywork AI 不在本调查企业范围。",
+        "outcome": "no-evidence"
+      },
+      {
+        "year": 2026,
+        "title": "LLM Advertisement based on Neuron Auctions",
+        "url": "https://arxiv.org/html/2605.08326v1",
+        "note": "首稿列清华大学、卡内基梅隆大学和哈佛大学，Lingkai Kong 同篇署哈佛大学。未见范围内企业。",
+        "outcome": "no-evidence"
+      },
+      {
+        "year": 2026,
+        "title": "Latent Spherical Flow Policy for Reinforcement Learning with Combinatorial Actions",
+        "url": "https://arxiv.org/html/2601.22211v2",
+        "note": "本人目录列 ICML 2026 论文。预印本列哈佛大学和哥伦比亚大学作者，另有 Amazon 署名作者，脚注说明该作者的研究在其 Amazon 职务之外开展。未见范围内企业。",
+        "outcome": "no-evidence"
+      },
+      {
+        "year": 2026,
+        "title": "Reward Shaping for Inference-Time Alignment: A Stackelberg Game Perspective",
+        "url": "https://arxiv.org/html/2602.02572v2",
+        "note": "本人目录列 ICML 2026，预印本将 Inference-Time 放在括号内，为同一工作。作者署哈佛大学、波士顿大学和 Microsoft Research，未见范围内企业。",
+        "outcome": "no-evidence"
+      },
+      {
+        "year": 2026,
+        "title": "Diffusion-DFL: Decision-focused Diffusion Models for Stochastic Optimization",
+        "url": "https://arxiv.org/html/2510.11590v1",
+        "note": "作者目录列 ICLR 2026；2025 年首发稿列佐治亚理工学院、加州理工学院和哈佛大学，Lingkai Kong 署哈佛大学。",
+        "outcome": "no-evidence"
+      },
+      {
+        "year": 2025,
+        "title": "Composite Flow Matching for Reinforcement Learning with Shifted-Dynamics Data",
+        "url": "https://doi.org/10.52202/085713-3095",
+        "note": "NeurIPS 2025 论文与 arXiv:2505.23062 的 2026 年更新为同一工作。已核预印本署名，Lingkai Kong 及其他作者列哈佛大学。",
+        "outcome": "no-evidence"
+      },
+      {
+        "year": 2024,
+        "title": "Time-MMD: A New Multi-Domain Multimodal Dataset for Time Series Analysis",
+        "url": "https://arxiv.org/html/2406.08627v4",
+        "note": "本人目录列 NeurIPS 2024；预印本更新省略标题中的 A New，同一编号归并。作者署佐治亚理工学院及 Squirrel AI Learning，后者不在本调查企业范围。",
+        "outcome": "no-evidence"
+      },
+      {
+        "year": 2024,
+        "title": "Time-Series Forecasting for Out-of-Distribution Generalization Using Invariant Learning",
+        "url": "https://proceedings.mlr.press/v235/liu24ae.html",
+        "note": "ICML 2024 正式题名及 arXiv:2406.09130 对应同一工作。公开预印本六位作者均署佐治亚理工学院。",
+        "outcome": "no-evidence"
+      }
+    ],
+    "note": "已核对首批 11 篇。Datum: A Simple yet Surprisingly Strong Baseline for Native Robot-Use Agents 的 arXiv:2612.35146 在截止日后公开，未计入。其余公开条目和题名版本仍待逐篇复查。"
+  },
   "-84M1m0AAAAJ": {
     "from": "2023-01-01",
     "through": "2026-11-12",
