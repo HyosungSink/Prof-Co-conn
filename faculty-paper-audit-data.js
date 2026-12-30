@@ -1,5 +1,45 @@
 // Indexed by verified Google Scholar ID so joint appointments share the same audit.
 const facultyPaperAudits = {
+  "VJtmTREAAAAJ": {
+    "from": "2023-01-01",
+    "through": "2026-11-12",
+    "exhausted": false,
+    "sources": [
+      "https://homepage.hit.edu.cn/liuming1981",
+      "https://arxiv.org/html/2610.38573v1"
+    ],
+    "papers": [
+      {
+        "year": 2026,
+        "title": "CALM: Conflict-Aware Lifecycle Memory Governance for Long-Horizon Language Agents",
+        "url": "https://arxiv.org/html/2610.38573v1",
+        "outcome": "lead",
+        "note": "首稿第一作者 Chang Li 及通讯作者 Ming Liu 署哈尔滨工业大学，Xiaohan Wang、Jiajun Chai、Guojun Yin 署美团。已核作者署名，仍待核实在读作者的同篇具名指导及其在本项美团研究中的具体职责。"
+      }
+    ],
+    "note": "已核一篇公开论文。完整书目仍待逐篇梳理。"
+  },
+  "mlA_3r0AAAAJ": {
+    "from": "2023-01-01",
+    "through": "2026-11-12",
+    "exhausted": false,
+    "sources": [
+      "https://sds.cuhk.edu.cn/en/teacher/2109",
+      "https://hu-tianyang.github.io/",
+      "https://pkulwj1994.github.io/",
+      "https://arxiv.org/html/2610.40847v1"
+    ],
+    "papers": [
+      {
+        "year": 2026,
+        "title": "The Generative Gap Between Speculative Drafter and Continuous Diffusion Language Model",
+        "url": "https://arxiv.org/html/2610.40847v1",
+        "outcome": "lead",
+        "note": "首稿列北大 Yujian Chen、港中大（深圳）Hao Jiang 及胡天阳；小红书 Dots 的 Weijian Luo 为通讯作者和项目负责人。企业作者公开列 Hao Jiang 由本人和同篇胡天阳共同指导，同时列 Yujian Chen 为北大本科生、由未署本篇的 Wenzheng Chen 参与指导。仍缺 Hao Jiang 在该项目期间的学籍及学生在小红书一侧的具体职责。"
+      }
+    ],
+    "note": "已核一篇公开论文。完整书目仍待逐篇梳理。"
+  },
   "l34KxTYAAAAJ": {
     "from": "2023-01-01",
     "through": "2026-11-12",
@@ -8,7 +48,12 @@ const facultyPaperAudits = {
       "https://people.ucas.ac.cn/~xyj",
       "https://arxiv.org/html/2611.00941v1",
       "https://github.com/blisky-li",
-      "https://github.com/blisky-li/MarkovTS"
+      "https://github.com/blisky-li/MarkovTS",
+      "https://people.ucas.ac.cn/~wangfeiict",
+      "https://zhoujingbo.github.io/",
+      "https://dl.acm.org/doi/abs/10.14778/3849423.3849427",
+      "https://arxiv.org/html/2609.20156v1",
+      "https://jc2.org.cn/article/doi/10.20278/j.jc2.2096-0204.2024.0146"
     ],
     "papers": [
       {
@@ -16,10 +61,24 @@ const facultyPaperAudits = {
         "title": "MarkovTS: Pretrained State-Transition Representations for Zero-Shot Time Series Generation",
         "url": "https://arxiv.org/html/2611.00941v1",
         "outcome": "lead",
-        "note": "首稿列第一作者 Yujie Li 与通讯作者王飞署国科大和中科院计算所，Jingbo Zhou 署百度前沿研究部门。第一作者的同项项目账号公开列计算所博士在读及百度文心研究经历。仍需核实其具名导师以及百度经历与本项 MarkovTS 的具体对应关系。"
+        "note": "首稿列国科大第一作者李雨杰，同篇通讯作者为王飞。王飞的国科大导师页在学生名单中列李雨杰，既有中英文题录也与两人署名相符。论文的百度前沿研究署名为周景博。李雨杰公开资料列百度文心研究经历，仍缺把他与本项百度研究职责直接相连的材料。"
+      },
+      {
+        "year": 2026,
+        "title": "QUALS: Corpus Equilibrium for Universal Forecasting via Pattern Quantization and Learnability Synchronization",
+        "url": "https://arxiv.org/html/2609.20156v1",
+        "outcome": "no-evidence",
+        "note": "2026 年 9 月 17 日首稿与 PVLDB 题录 10.14778/3849423.3849427 对应。李雨杰、王飞、徐勇军署国科大和中科院计算所，另有华东师范大学作者。首稿没有范围内企业作者，不能借用同组另篇 MarkovTS 的百度署名。"
+      },
+      {
+        "year": 2025,
+        "title": "决策智能中的时间序列预测大模型",
+        "url": "https://jc2.org.cn/article/doi/10.20278/j.jc2.2096-0204.2024.0146",
+        "outcome": "no-evidence",
+        "note": "《指挥与控制学报》2025 年卷期列邵泽志、余澄庆、李雨杰、王飞和徐勇军。正式作者资料对应中科院计算所与国科大，未见范围内企业署名。"
       }
     ],
-    "note": "已核一篇公开论文。完整书目仍待逐篇梳理。"
+    "note": "已核 MarkovTS 及同组两篇独立论文。完整书目仍待逐篇梳理。"
   },
   "MuEc_JEAAAAJ": {
     "from": "2023-01-01",
@@ -29,7 +88,11 @@ const facultyPaperAudits = {
       "https://people.ucas.ac.cn/~wangfeiict",
       "https://arxiv.org/html/2611.00941v1",
       "https://github.com/blisky-li",
-      "https://github.com/blisky-li/MarkovTS"
+      "https://github.com/blisky-li/MarkovTS",
+      "https://zhoujingbo.github.io/",
+      "https://dl.acm.org/doi/abs/10.14778/3849423.3849427",
+      "https://arxiv.org/html/2609.20156v1",
+      "https://jc2.org.cn/article/doi/10.20278/j.jc2.2096-0204.2024.0146"
     ],
     "papers": [
       {
@@ -37,10 +100,24 @@ const facultyPaperAudits = {
         "title": "MarkovTS: Pretrained State-Transition Representations for Zero-Shot Time Series Generation",
         "url": "https://arxiv.org/html/2611.00941v1",
         "outcome": "lead",
-        "note": "首稿列第一作者 Yujie Li 与通讯作者王飞署国科大和中科院计算所，Jingbo Zhou 署百度前沿研究部门。第一作者的同项项目账号公开列计算所博士在读及百度文心研究经历。仍需核实其具名导师以及百度经历与本项 MarkovTS 的具体对应关系。"
+        "note": "首稿列国科大第一作者李雨杰，同篇通讯作者为王飞。王飞的国科大导师页在学生名单中列李雨杰，既有中英文题录也与两人署名相符。论文的百度前沿研究署名为周景博。李雨杰公开资料列百度文心研究经历，仍缺把他与本项百度研究职责直接相连的材料。"
+      },
+      {
+        "year": 2026,
+        "title": "QUALS: Corpus Equilibrium for Universal Forecasting via Pattern Quantization and Learnability Synchronization",
+        "url": "https://arxiv.org/html/2609.20156v1",
+        "outcome": "no-evidence",
+        "note": "2026 年 9 月 17 日首稿与 PVLDB 题录 10.14778/3849423.3849427 对应。李雨杰、王飞、徐勇军署国科大和中科院计算所，另有华东师范大学作者。首稿没有范围内企业作者，不能借用同组另篇 MarkovTS 的百度署名。"
+      },
+      {
+        "year": 2025,
+        "title": "决策智能中的时间序列预测大模型",
+        "url": "https://jc2.org.cn/article/doi/10.20278/j.jc2.2096-0204.2024.0146",
+        "outcome": "no-evidence",
+        "note": "《指挥与控制学报》2025 年卷期列邵泽志、余澄庆、李雨杰、王飞和徐勇军。正式作者资料对应中科院计算所与国科大，未见范围内企业署名。"
       }
     ],
-    "note": "已核一篇公开论文。完整书目仍待逐篇梳理。"
+    "note": "已核 MarkovTS 及同组两篇独立论文。完整书目仍待逐篇梳理。"
   },
   "wxs4n20AAAAJ": {
     "from": "2023-01-01",
