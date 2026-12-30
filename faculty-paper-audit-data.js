@@ -1,5 +1,25 @@
 // Indexed by verified Google Scholar ID so joint appointments share the same audit.
 const facultyPaperAudits = {
+  "aJs9eskAAAAJ": {
+    "from": "2023-01-01",
+    "through": "2026-11-12",
+    "exhausted": false,
+    "sources": [
+      "https://chenwq95.github.io/",
+      "https://arxiv.org/html/2611.03868v1",
+      "https://github.com/BigggFatttRabittt/EvoGroup"
+    ],
+    "papers": [
+      {
+        "title": "EvoGroup: A Self-Evolving Harness for Group Agents in Shared Contexts",
+        "year": 2026,
+        "url": "https://arxiv.org/html/2611.03868v1",
+        "outcome": "lead",
+        "note": "首版列 Xinyi Xu、Xiaoyang Li、Yucheng Feng、通讯作者陈文清及郑子彬署中山大学，Youliang Yuan、Wei Shi、Rongxiang Weng 署美团 LongCat。已核原文与项目仓库，仍缺在读作者的具名导师及他们在本项美团研究中承担的职责。"
+      }
+    ],
+    "note": "已核一篇公开论文。完整书目仍待逐篇梳理。"
+  },
   "k8IUG9cAAAAJ": {
     "from": "2023-01-01",
     "through": "2026-11-12",
@@ -9509,7 +9529,8 @@ const facultyPaperAudits = {
       "https://aclanthology.org/2026.acl-long.612.pdf",
       "https://ojs.aaai.org/index.php/AAAI/article/download/40664/44625",
       "https://aclanthology.org/2023.findings-emnlp.1057.pdf",
-      "https://arxiv.org/html/2505.11995v1"
+      "https://arxiv.org/html/2505.11995v1",
+      "https://arxiv.org/pdf/2611.04867v1"
     ],
     "papers": [
       {
@@ -9559,6 +9580,13 @@ const facultyPaperAudits = {
         "url": "https://arxiv.org/html/2505.11995v1",
         "outcome": "confirmed",
         "note": "正式会议版只给王禹淏标百度实习，校内同一教师的成员名录具名对应。"
+      },
+      {
+        "title": "One Assistant, Many Memories: Benchmarking Real-World Group Assistance When Recall Is Not Enough",
+        "year": 2026,
+        "url": "https://arxiv.org/pdf/2611.04867v1",
+        "outcome": "lead",
+        "note": "首版将 Zhanghao Hu 署为腾讯元宝团队与伦敦国王学院。Qian Zhao、Qi Zhu、Yuan Hua、Di Liang 亦署腾讯元宝团队，中国人民大学署名为赵鑫。现有公开署名未见同篇范围内在读学生与本项腾讯研究的具名贡献。"
       }
     ],
     "note": "已围绕任瑞阳分期核对部分公开成果，尚未遍历教师全部论文。"
@@ -20789,7 +20817,9 @@ const facultyPaperAudits = {
     "sources": [
       "https://sse.sysu.edu.cn/teacher/100",
       "https://edisonleeeee.github.io/",
-      "https://www.antgroup.com/technology/new-tech-Technology-dynamics-detail/1713974400000"
+      "https://www.antgroup.com/technology/new-tech-Technology-dynamics-detail/1713974400000",
+      "https://arxiv.org/html/2611.03868v1",
+      "https://github.com/BigggFatttRabittt/EvoGroup"
     ],
     "papers": [
       {
@@ -20805,6 +20835,13 @@ const facultyPaperAudits = {
         "year": 2023,
         "outcome": "confirmed",
         "note": "2022 年 4 月首版将李金膛同时署于中大和蚂蚁，时间落在其公开披露的蚂蚁科研实习内。中大两位学位导师陈亮、郑子彬和蚂蚁员工王维强同篇署名；正式出版于 CIKM 2023。"
+      },
+      {
+        "title": "EvoGroup: A Self-Evolving Harness for Group Agents in Shared Contexts",
+        "year": 2026,
+        "url": "https://arxiv.org/html/2611.03868v1",
+        "outcome": "lead",
+        "note": "首版列 Xinyi Xu、Xiaoyang Li、Yucheng Feng、通讯作者陈文清及郑子彬署中山大学，Youliang Yuan、Wei Shi、Rongxiang Weng 署美团 LongCat。已核原文与项目仓库，仍缺在读作者的具名导师及他们在本项美团研究中承担的职责。"
       }
     ]
   },
