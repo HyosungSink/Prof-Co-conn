@@ -67,7 +67,8 @@ const facultyPaperAudits = {
       "https://sds.cuhk.edu.cn/en/teacher/2109",
       "https://hu-tianyang.github.io/",
       "https://pkulwj1994.github.io/",
-      "https://arxiv.org/html/2610.40847v1"
+      "https://arxiv.org/html/2610.40847v1",
+      "https://arxiv.org/html/2610.22330v1"
     ],
     "papers": [
       {
@@ -76,9 +77,16 @@ const facultyPaperAudits = {
         "url": "https://arxiv.org/html/2610.40847v1",
         "outcome": "lead",
         "note": "首稿列北大 Yujian Chen、港中大（深圳）Hao Jiang 及胡天阳；小红书 Dots 的 Weijian Luo 为通讯作者和项目负责人。企业作者公开列 Hao Jiang 由本人和同篇胡天阳共同指导，同时列 Yujian Chen 为北大本科生、由未署本篇的 Wenzheng Chen 参与指导。仍缺 Hao Jiang 在该项目期间的学籍及学生在小红书一侧的具体职责。"
+      },
+      {
+        "year": 2026,
+        "title": "Designing Transformers for Continuous Diffusion Language Models",
+        "url": "https://arxiv.org/html/2610.22330v1",
+        "outcome": "lead",
+        "note": "首稿列小红书 Dots 项目负责人 Weijian Luo、北大 Yujian Chen、港中大（深圳）Hao Jiang 与同校通讯作者胡天阳。Weijian Luo 具名列 Hao Jiang 由其与胡天阳共同指导。仍需核实在读时间，以及 Hao Jiang 或 Yujian Chen 在该项小红书研究中的具名职责。"
       }
     ],
-    "note": "已核一篇公开论文。完整书目仍待逐篇梳理。"
+    "note": "已核两篇公开论文，完整书目仍待逐篇梳理。"
   },
   "l34KxTYAAAAJ": {
     "from": "2023-01-01",
