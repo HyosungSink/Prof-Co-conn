@@ -1,5 +1,24 @@
 // Indexed by verified Google Scholar ID so joint appointments share the same audit.
 const facultyPaperAudits = {
+  "SgNB-ioAAAAJ": {
+    "from": "2023-01-01",
+    "through": "2026-11-12",
+    "exhausted": false,
+    "sources": [
+      "https://www.cs.tsinghua.edu.cn/info/1111/3487.htm",
+      "https://arxiv.org/html/2610.31372v1"
+    ],
+    "papers": [
+      {
+        "year": 2026,
+        "title": "RIDAR: Safeguarding Research Integrity in Autonomous Research Agents via Automated Detection and Runtime Intervention",
+        "url": "https://arxiv.org/html/2610.31372v1",
+        "outcome": "lead",
+        "note": "首稿列 Jiening Siow、Amy Xin 双署清华与智谱并使用清华学生邮箱，侯磊、唐杰和李涓子同篇署清华。Zijun Yao 署智谱。仍需核实在读时间、同篇教师的具名指导及在本项智谱研究中的职责。"
+      }
+    ],
+    "note": "已逐篇核对 1 篇公开论文，完整书目仍待梳理。"
+  },
   "qb9STggAAAAJ": {
     "from": "2023-01-01",
     "through": "2026-11-12",
@@ -5514,7 +5533,9 @@ const facultyPaperAudits = {
       "https://arxiv.org/pdf/2609.39692v1",
       "https://github.com/CriliasMiller/GFD-OPD",
       "https://openreview.net/forum?id=rkcUMqhFai",
-      "https://openreview.net/profile?id=~wenxu_wu1"
+      "https://openreview.net/profile?id=~wenxu_wu1",
+      "https://arxiv.org/html/2610.31372v1",
+      "https://arxiv.org/html/2610.23104v1"
     ],
     "papers": [
       {
@@ -5540,9 +5561,23 @@ const facultyPaperAudits = {
         "year": 2026,
         "outcome": "lead",
         "note": "2026-05-09 首版及 2026-09-26 修订版均具名注明人大作者 Youhe Feng 在智谱实习时完成本研究。同篇 Xiaohan Zhang 署智谱，Jing Zhang 署人大并列通讯，Jie Tang 署清华。张静的公开学生表将 Youhe Feng 列为 2026 年秋起的硕士生，晚于 5 月首版。仍待证实本科阶段或本项实习研究期间的在读及具名指导；后来的入学记录不能提供此前的指导证据。"
+      },
+      {
+        "year": 2026,
+        "title": "RIDAR: Safeguarding Research Integrity in Autonomous Research Agents via Automated Detection and Runtime Intervention",
+        "url": "https://arxiv.org/html/2610.31372v1",
+        "outcome": "lead",
+        "note": "首稿列 Jiening Siow、Amy Xin 双署清华与智谱并使用清华学生邮箱，侯磊、唐杰和李涓子同篇署清华。Zijun Yao 署智谱。仍需核实在读时间、同篇教师的具名指导及在本项智谱研究中的职责。"
+      },
+      {
+        "year": 2026,
+        "title": "WebCoder: Scaling General Frontend Development with Artifact-Grounded Agentic Reinforcement Learning",
+        "url": "https://arxiv.org/html/2610.23104v1",
+        "outcome": "lead",
+        "note": "首稿列 Zijun Dou、Zhen Yang 与唐杰署清华，Xijun Liu 列智谱和北航，Aohan Zeng 同篇署清华与智谱。已见第一作者的公开学籍线索，仍需核实同篇教师的具名指导和该学生在本项智谱研究中的职责。"
       }
     ],
-    "note": "仅核对滕佳言部分合作论文；完整题录待继续。"
+    "note": "已逐篇核对 5 篇公开论文，完整书目仍待梳理。"
   },
   "tnRV5QYAAAAJ": {
     "from": "2023-01-01",
