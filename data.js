@@ -47,6 +47,456 @@ const survey = {
   ],
   records: [
     {
+      "id": "xhs-harness-r1-sjtu-zhang-weinan",
+      "paperId": "arxiv:2608.02276",
+      "company": "小红书",
+      "team": "DeepExperience",
+      "school": "上海交通大学",
+      "studentSchool": "上海交通大学",
+      "faculty": [
+        "张伟楠 · Weinan Zhang",
+        "上海交通大学计算机学院教师，在论文与该学生同篇署名。",
+        "https://www.cs.sjtu.edu.cn/jiaoshiml/zhangweinan.html"
+      ],
+      "employee": [
+        "焦文祥 · Wenxiang Jiao",
+        "公开履历列为小红书大模型算法专家及 DeepExperience 研究员，同篇署小红书。",
+        "https://wxjiao.github.io/"
+      ],
+      "student": [
+        "Kangning Zhang",
+        "上海交通大学在读博士，个人主页列 2024 年起在该校读博、2025 年起在小红书 DeepExperience 科研实习。本篇列为共同第一作者。",
+        "https://zkangning.github.io/"
+      ],
+      "title": "Harness-R1: Learning to Edit Executable Runtime Harnesses from Agent Failure Trajectories",
+      "short": "Harness-R1",
+      "date": "2026-08-03",
+      "venue": "arXiv 预印本",
+      "area": "语言模型与智能体",
+      "paper": "https://arxiv.org/html/2608.02276v1",
+      "extra": [
+        [
+          "DeepExperience 团队项目仓库",
+          "https://github.com/DeepExperience/Harness-R1"
+        ]
+      ],
+      "evidence": "DeepExperience 项目作者表将实习标记和共同贡献标记同时署给 Kangning Zhang，并说明本篇工作在小红书实习期间完成。首稿列出两位具名上交博士导师及小红书研究员焦文祥，均为同篇通讯作者。",
+      "advising": [
+        "校内共同导师",
+        "Kangning Zhang 本人的公开介绍具名列张伟楠为其上海交通大学博士导师。",
+        "https://zkangning.github.io/"
+      ]
+    },
+    {
+      "id": "xhs-harness-r1-sjtu-liu-weiwen",
+      "paperId": "arxiv:2608.02276",
+      "company": "小红书",
+      "team": "DeepExperience",
+      "school": "上海交通大学",
+      "studentSchool": "上海交通大学",
+      "faculty": [
+        "刘卫文 · Weiwen Liu",
+        "上海交通大学计算机学院教师，在论文与该学生同篇署名。",
+        "https://www.cs.sjtu.edu.cn/jiaoshiml/liuweiwen.html"
+      ],
+      "employee": [
+        "焦文祥 · Wenxiang Jiao",
+        "公开履历列为小红书大模型算法专家及 DeepExperience 研究员，同篇署小红书。",
+        "https://wxjiao.github.io/"
+      ],
+      "student": [
+        "Kangning Zhang",
+        "上海交通大学在读博士，个人主页列 2024 年起在该校读博、2025 年起在小红书 DeepExperience 科研实习。本篇列为共同第一作者。",
+        "https://zkangning.github.io/"
+      ],
+      "title": "Harness-R1: Learning to Edit Executable Runtime Harnesses from Agent Failure Trajectories",
+      "short": "Harness-R1",
+      "date": "2026-08-03",
+      "venue": "arXiv 预印本",
+      "area": "语言模型与智能体",
+      "paper": "https://arxiv.org/html/2608.02276v1",
+      "extra": [
+        [
+          "DeepExperience 团队项目仓库",
+          "https://github.com/DeepExperience/Harness-R1"
+        ]
+      ],
+      "evidence": "DeepExperience 项目作者表将实习标记和共同贡献标记同时署给 Kangning Zhang，并说明本篇工作在小红书实习期间完成。首稿列出两位具名上交博士导师及小红书研究员焦文祥，均为同篇通讯作者。",
+      "advising": [
+        "校内共同导师",
+        "Kangning Zhang 本人的公开介绍具名列刘卫文为其上海交通大学博士导师。",
+        "https://zkangning.github.io/"
+      ]
+    },
+    {
+      "id": "xhs-looptool-sjtu-zhang-weinan",
+      "paperId": "arxiv:2511.09148",
+      "company": "小红书",
+      "team": "DeepExperience",
+      "school": "上海交通大学",
+      "studentSchool": "上海交通大学",
+      "faculty": [
+        "张伟楠 · Weinan Zhang",
+        "上海交通大学计算机学院教师，在论文与该学生同篇署名。",
+        "https://www.cs.sjtu.edu.cn/jiaoshiml/zhangweinan.html"
+      ],
+      "employee": [
+        "焦文祥 · Wenxiang Jiao",
+        "公开履历列为小红书大模型算法专家及 DeepExperience 研究员，同篇署小红书。",
+        "https://wxjiao.github.io/"
+      ],
+      "student": [
+        "Kangning Zhang",
+        "上海交通大学在读博士，个人主页列 2024 年起在该校读博、2025 年起在小红书 DeepExperience 科研实习。首稿第一作者。",
+        "https://zkangning.github.io/"
+      ],
+      "title": "LoopTool: Closing the Data–Training Loop for Robust LLM Tool Calls",
+      "short": "LoopTool",
+      "date": "2025-11-12",
+      "venue": "arXiv 预印本",
+      "area": "语言模型与智能体",
+      "paper": "https://arxiv.org/html/2511.09148v1",
+      "extra": [
+        [
+          "DeepExperience 团队项目仓库",
+          "https://github.com/Rednote-DeepExperience/LoopTool"
+        ]
+      ],
+      "evidence": "论文首稿以具名脚注明确指出 Kangning Zhang 在小红书实习期间完成本篇工作，并列他的上海交大和小红书双署名。其本人具名列出的三位上海交大博士导师均同篇署名，小红书研究员焦文祥同篇署小红书。",
+      "advising": [
+        "校内共同导师",
+        "Kangning Zhang 本人的公开介绍具名列张伟楠为其上海交通大学博士导师。",
+        "https://zkangning.github.io/"
+      ]
+    },
+    {
+      "id": "xhs-looptool-sjtu-liu-weiwen",
+      "paperId": "arxiv:2511.09148",
+      "company": "小红书",
+      "team": "DeepExperience",
+      "school": "上海交通大学",
+      "studentSchool": "上海交通大学",
+      "faculty": [
+        "刘卫文 · Weiwen Liu",
+        "上海交通大学计算机学院教师，在论文与该学生同篇署名。",
+        "https://www.cs.sjtu.edu.cn/jiaoshiml/liuweiwen.html"
+      ],
+      "employee": [
+        "焦文祥 · Wenxiang Jiao",
+        "公开履历列为小红书大模型算法专家及 DeepExperience 研究员，同篇署小红书。",
+        "https://wxjiao.github.io/"
+      ],
+      "student": [
+        "Kangning Zhang",
+        "上海交通大学在读博士，个人主页列 2024 年起在该校读博、2025 年起在小红书 DeepExperience 科研实习。首稿第一作者。",
+        "https://zkangning.github.io/"
+      ],
+      "title": "LoopTool: Closing the Data–Training Loop for Robust LLM Tool Calls",
+      "short": "LoopTool",
+      "date": "2025-11-12",
+      "venue": "arXiv 预印本",
+      "area": "语言模型与智能体",
+      "paper": "https://arxiv.org/html/2511.09148v1",
+      "extra": [
+        [
+          "DeepExperience 团队项目仓库",
+          "https://github.com/Rednote-DeepExperience/LoopTool"
+        ]
+      ],
+      "evidence": "论文首稿以具名脚注明确指出 Kangning Zhang 在小红书实习期间完成本篇工作，并列他的上海交大和小红书双署名。其本人具名列出的三位上海交大博士导师均同篇署名，小红书研究员焦文祥同篇署小红书。",
+      "advising": [
+        "校内共同导师",
+        "Kangning Zhang 本人的公开介绍具名列刘卫文为其上海交通大学博士导师。",
+        "https://zkangning.github.io/"
+      ]
+    },
+    {
+      "id": "xhs-looptool-sjtu-yu-yong",
+      "paperId": "arxiv:2511.09148",
+      "company": "小红书",
+      "team": "DeepExperience",
+      "school": "上海交通大学",
+      "studentSchool": "上海交通大学",
+      "faculty": [
+        "俞勇 · Yong Yu",
+        "上海交通大学计算机学院教师，在论文与该学生同篇署名。",
+        "https://en.zhiyuan.sjtu.edu.cn/en/faculty/153/detail?type=Academic+Council"
+      ],
+      "employee": [
+        "焦文祥 · Wenxiang Jiao",
+        "公开履历列为小红书大模型算法专家及 DeepExperience 研究员，同篇署小红书。",
+        "https://wxjiao.github.io/"
+      ],
+      "student": [
+        "Kangning Zhang",
+        "上海交通大学在读博士，个人主页列 2024 年起在该校读博、2025 年起在小红书 DeepExperience 科研实习。首稿第一作者。",
+        "https://zkangning.github.io/"
+      ],
+      "title": "LoopTool: Closing the Data–Training Loop for Robust LLM Tool Calls",
+      "short": "LoopTool",
+      "date": "2025-11-12",
+      "venue": "arXiv 预印本",
+      "area": "语言模型与智能体",
+      "paper": "https://arxiv.org/html/2511.09148v1",
+      "extra": [
+        [
+          "DeepExperience 团队项目仓库",
+          "https://github.com/Rednote-DeepExperience/LoopTool"
+        ]
+      ],
+      "evidence": "论文首稿以具名脚注明确指出 Kangning Zhang 在小红书实习期间完成本篇工作，并列他的上海交大和小红书双署名。其本人具名列出的三位上海交大博士导师均同篇署名，小红书研究员焦文祥同篇署小红书。",
+      "advising": [
+        "校内共同导师",
+        "Kangning Zhang 本人的公开介绍具名列俞勇为其上海交通大学博士导师。",
+        "https://zkangning.github.io/"
+      ]
+    },
+    {
+      "id": "xhs-mmskills-sjtu-zhang-weinan",
+      "paperId": "arxiv:2605.13527",
+      "company": "小红书",
+      "team": "DeepExperience",
+      "school": "上海交通大学",
+      "studentSchool": "上海交通大学",
+      "faculty": [
+        "张伟楠 · Weinan Zhang",
+        "上海交通大学计算机学院教师，在论文与该学生同篇署名。",
+        "https://www.cs.sjtu.edu.cn/jiaoshiml/zhangweinan.html"
+      ],
+      "employee": [
+        "焦文祥 · Wenxiang Jiao",
+        "公开履历列为小红书大模型算法专家及 DeepExperience 研究员，同篇署小红书。",
+        "https://wxjiao.github.io/"
+      ],
+      "student": [
+        "Kangning Zhang",
+        "上海交通大学在读博士，个人主页列 2024 年起在该校读博、2025 年起在小红书 DeepExperience 科研实习。本篇共同第一作者。",
+        "https://zkangning.github.io/"
+      ],
+      "title": "MMSkills: Towards Multimodal Skills for General Visual Agents",
+      "short": "MMSkills",
+      "date": "2026-05-13",
+      "venue": "arXiv 预印本",
+      "area": "视觉与多模态",
+      "paper": "https://arxiv.org/html/2605.13527v1",
+      "extra": [
+        [
+          "DeepExperience 团队项目仓库",
+          "https://github.com/DeepExperience/MMSkills"
+        ],
+        [
+          "具名实习标记与作者单位",
+          "https://zkangning.github.io/MMSkills_for_Visual_Agents/"
+        ],
+        [
+          "企业团队仓库的具名提交",
+          "https://github.com/DeepExperience/MMSkills/commit/327b32fed922422d2e56ac25620b4b2298533b88"
+        ]
+      ],
+      "evidence": "本篇项目页将小红书实习完成标记具名放在共同第一作者 Kangning Zhang 名下，DeepExperience 仓库另保留他的具名提交。论文的三位上海交大通讯作者也是他公开列明的博士导师；小红书算法专家焦文祥同篇为通讯作者。",
+      "advising": [
+        "校内共同导师",
+        "Kangning Zhang 本人的公开介绍具名列张伟楠为其上海交通大学博士导师。",
+        "https://zkangning.github.io/"
+      ]
+    },
+    {
+      "id": "xhs-mmskills-sjtu-liu-weiwen",
+      "paperId": "arxiv:2605.13527",
+      "company": "小红书",
+      "team": "DeepExperience",
+      "school": "上海交通大学",
+      "studentSchool": "上海交通大学",
+      "faculty": [
+        "刘卫文 · Weiwen Liu",
+        "上海交通大学计算机学院教师，在论文与该学生同篇署名。",
+        "https://www.cs.sjtu.edu.cn/jiaoshiml/liuweiwen.html"
+      ],
+      "employee": [
+        "焦文祥 · Wenxiang Jiao",
+        "公开履历列为小红书大模型算法专家及 DeepExperience 研究员，同篇署小红书。",
+        "https://wxjiao.github.io/"
+      ],
+      "student": [
+        "Kangning Zhang",
+        "上海交通大学在读博士，个人主页列 2024 年起在该校读博、2025 年起在小红书 DeepExperience 科研实习。本篇共同第一作者。",
+        "https://zkangning.github.io/"
+      ],
+      "title": "MMSkills: Towards Multimodal Skills for General Visual Agents",
+      "short": "MMSkills",
+      "date": "2026-05-13",
+      "venue": "arXiv 预印本",
+      "area": "视觉与多模态",
+      "paper": "https://arxiv.org/html/2605.13527v1",
+      "extra": [
+        [
+          "DeepExperience 团队项目仓库",
+          "https://github.com/DeepExperience/MMSkills"
+        ],
+        [
+          "具名实习标记与作者单位",
+          "https://zkangning.github.io/MMSkills_for_Visual_Agents/"
+        ],
+        [
+          "企业团队仓库的具名提交",
+          "https://github.com/DeepExperience/MMSkills/commit/327b32fed922422d2e56ac25620b4b2298533b88"
+        ]
+      ],
+      "evidence": "本篇项目页将小红书实习完成标记具名放在共同第一作者 Kangning Zhang 名下，DeepExperience 仓库另保留他的具名提交。论文的三位上海交大通讯作者也是他公开列明的博士导师；小红书算法专家焦文祥同篇为通讯作者。",
+      "advising": [
+        "校内共同导师",
+        "Kangning Zhang 本人的公开介绍具名列刘卫文为其上海交通大学博士导师。",
+        "https://zkangning.github.io/"
+      ]
+    },
+    {
+      "id": "xhs-mmskills-sjtu-yu-yong",
+      "paperId": "arxiv:2605.13527",
+      "company": "小红书",
+      "team": "DeepExperience",
+      "school": "上海交通大学",
+      "studentSchool": "上海交通大学",
+      "faculty": [
+        "俞勇 · Yong Yu",
+        "上海交通大学计算机学院教师，在论文与该学生同篇署名。",
+        "https://en.zhiyuan.sjtu.edu.cn/en/faculty/153/detail?type=Academic+Council"
+      ],
+      "employee": [
+        "焦文祥 · Wenxiang Jiao",
+        "公开履历列为小红书大模型算法专家及 DeepExperience 研究员，同篇署小红书。",
+        "https://wxjiao.github.io/"
+      ],
+      "student": [
+        "Kangning Zhang",
+        "上海交通大学在读博士，个人主页列 2024 年起在该校读博、2025 年起在小红书 DeepExperience 科研实习。本篇共同第一作者。",
+        "https://zkangning.github.io/"
+      ],
+      "title": "MMSkills: Towards Multimodal Skills for General Visual Agents",
+      "short": "MMSkills",
+      "date": "2026-05-13",
+      "venue": "arXiv 预印本",
+      "area": "视觉与多模态",
+      "paper": "https://arxiv.org/html/2605.13527v1",
+      "extra": [
+        [
+          "DeepExperience 团队项目仓库",
+          "https://github.com/DeepExperience/MMSkills"
+        ],
+        [
+          "具名实习标记与作者单位",
+          "https://zkangning.github.io/MMSkills_for_Visual_Agents/"
+        ],
+        [
+          "企业团队仓库的具名提交",
+          "https://github.com/DeepExperience/MMSkills/commit/327b32fed922422d2e56ac25620b4b2298533b88"
+        ]
+      ],
+      "evidence": "本篇项目页将小红书实习完成标记具名放在共同第一作者 Kangning Zhang 名下，DeepExperience 仓库另保留他的具名提交。论文的三位上海交大通讯作者也是他公开列明的博士导师；小红书算法专家焦文祥同篇为通讯作者。",
+      "advising": [
+        "校内共同导师",
+        "Kangning Zhang 本人的公开介绍具名列俞勇为其上海交通大学博士导师。",
+        "https://zkangning.github.io/"
+      ]
+    },
+    {
+      "id": "xhs-skillgate-sjtu-zhang-weinan",
+      "paperId": "arxiv:2608.18852",
+      "company": "小红书",
+      "team": "DeepExperience",
+      "school": "上海交通大学",
+      "studentSchool": "上海交通大学",
+      "faculty": [
+        "张伟楠 · Weinan Zhang",
+        "上海交通大学计算机学院教师，在论文与该学生同篇署名。",
+        "https://www.cs.sjtu.edu.cn/jiaoshiml/zhangweinan.html"
+      ],
+      "employee": [
+        "焦文祥 · Wenxiang Jiao",
+        "公开履历列为小红书大模型算法专家及 DeepExperience 研究员，同篇署小红书。",
+        "https://wxjiao.github.io/"
+      ],
+      "student": [
+        "Qingyao Li",
+        "上海交通大学计算机博士在读，公开履历注明 2026 年 3 月加入小红书做科研实习。首稿第一作者。",
+        "https://simonlqy.github.io/"
+      ],
+      "title": "SkillGate: Training In-Policy Skill Selection in Long-Horizon Agents",
+      "short": "SkillGate",
+      "date": "2026-08-19",
+      "venue": "arXiv 预印本",
+      "area": "语言模型与智能体",
+      "paper": "https://arxiv.org/html/2608.18852v1",
+      "extra": [
+        [
+          "DeepExperience 团队项目仓库",
+          "https://github.com/DeepExperience/SkillGate"
+        ],
+        [
+          "第一作者在企业仓库发布的本项实现",
+          "https://github.com/DeepExperience/SkillGate/commit/de14610c5c8a78e733939993f63d89f4d1fcf379"
+        ],
+        [
+          "项目提交账号的具名档案",
+          "https://github.com/SIMONLQY"
+        ]
+      ],
+      "evidence": "Qingyao Li 本人列明其博士学籍、两位同篇通讯作者为导师，并将 SkillGate 和小红书实习研究列入公开履历。由本人具名账号在小红书 DeepExperience 仓库提交该项研究的实现，可核于 2026 年 7 月。同篇通讯作者焦文祥署小红书并在个人主页公开列为该企业大模型算法专家。",
+      "advising": [
+        "校内共同导师",
+        "Qingyao Li 本人的公开介绍具名列张伟楠为其上海交通大学博士导师。",
+        "https://simonlqy.github.io/"
+      ]
+    },
+    {
+      "id": "xhs-skillgate-sjtu-yu-yong",
+      "paperId": "arxiv:2608.18852",
+      "company": "小红书",
+      "team": "DeepExperience",
+      "school": "上海交通大学",
+      "studentSchool": "上海交通大学",
+      "faculty": [
+        "俞勇 · Yong Yu",
+        "上海交通大学计算机学院教师，在论文与该学生同篇署名。",
+        "https://en.zhiyuan.sjtu.edu.cn/en/faculty/153/detail?type=Academic+Council"
+      ],
+      "employee": [
+        "焦文祥 · Wenxiang Jiao",
+        "公开履历列为小红书大模型算法专家及 DeepExperience 研究员，同篇署小红书。",
+        "https://wxjiao.github.io/"
+      ],
+      "student": [
+        "Qingyao Li",
+        "上海交通大学计算机博士在读，公开履历注明 2026 年 3 月加入小红书做科研实习。首稿第一作者。",
+        "https://simonlqy.github.io/"
+      ],
+      "title": "SkillGate: Training In-Policy Skill Selection in Long-Horizon Agents",
+      "short": "SkillGate",
+      "date": "2026-08-19",
+      "venue": "arXiv 预印本",
+      "area": "语言模型与智能体",
+      "paper": "https://arxiv.org/html/2608.18852v1",
+      "extra": [
+        [
+          "DeepExperience 团队项目仓库",
+          "https://github.com/DeepExperience/SkillGate"
+        ],
+        [
+          "第一作者在企业仓库发布的本项实现",
+          "https://github.com/DeepExperience/SkillGate/commit/de14610c5c8a78e733939993f63d89f4d1fcf379"
+        ],
+        [
+          "项目提交账号的具名档案",
+          "https://github.com/SIMONLQY"
+        ]
+      ],
+      "evidence": "Qingyao Li 本人列明其博士学籍、两位同篇通讯作者为导师，并将 SkillGate 和小红书实习研究列入公开履历。由本人具名账号在小红书 DeepExperience 仓库提交该项研究的实现，可核于 2026 年 7 月。同篇通讯作者焦文祥署小红书并在个人主页公开列为该企业大模型算法专家。",
+      "advising": [
+        "校内共同导师",
+        "Qingyao Li 本人的公开介绍具名列俞勇为其上海交通大学博士导师。",
+        "https://simonlqy.github.io/"
+      ]
+    },
+    {
       "id": "xhs-harness-s-sjtu-zhang-weinan",
       "paperId": "arxiv:2611.04277",
       "company": "小红书",

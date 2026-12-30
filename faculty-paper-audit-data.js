@@ -1,5 +1,50 @@
 // Indexed by verified Google Scholar ID so joint appointments share the same audit.
 const facultyPaperAudits = {
+  "-84M1m0AAAAJ": {
+    "from": "2023-01-01",
+    "through": "2026-11-12",
+    "exhausted": false,
+    "sources": [
+      "https://en.zhiyuan.sjtu.edu.cn/en/faculty/153/detail?type=Academic+Council",
+      "https://wxjiao.github.io/",
+      "https://zkangning.github.io/",
+      "https://arxiv.org/html/2511.09148v1",
+      "https://github.com/Rednote-DeepExperience/LoopTool",
+      "https://arxiv.org/html/2605.13527v1",
+      "https://github.com/DeepExperience/MMSkills",
+      "https://zkangning.github.io/MMSkills_for_Visual_Agents/",
+      "https://github.com/DeepExperience/MMSkills/commit/327b32fed922422d2e56ac25620b4b2298533b88",
+      "https://simonlqy.github.io/",
+      "https://arxiv.org/html/2608.18852v1",
+      "https://github.com/DeepExperience/SkillGate",
+      "https://github.com/DeepExperience/SkillGate/commit/de14610c5c8a78e733939993f63d89f4d1fcf379",
+      "https://github.com/SIMONLQY"
+    ],
+    "papers": [
+      {
+        "year": 2025,
+        "title": "LoopTool: Closing the Data–Training Loop for Robust LLM Tool Calls",
+        "url": "https://arxiv.org/html/2511.09148v1",
+        "outcome": "confirmed",
+        "note": "论文首稿以具名脚注明确指出 Kangning Zhang 在小红书实习期间完成本篇工作，并列他的上海交大和小红书双署名。其本人具名列出的三位上海交大博士导师均同篇署名，小红书研究员焦文祥同篇署小红书。"
+      },
+      {
+        "year": 2026,
+        "title": "MMSkills: Towards Multimodal Skills for General Visual Agents",
+        "url": "https://arxiv.org/html/2605.13527v1",
+        "outcome": "confirmed",
+        "note": "本篇项目页将小红书实习完成标记具名放在共同第一作者 Kangning Zhang 名下，DeepExperience 仓库另保留他的具名提交。论文的三位上海交大通讯作者也是他公开列明的博士导师；小红书算法专家焦文祥同篇为通讯作者。"
+      },
+      {
+        "year": 2026,
+        "title": "SkillGate: Training In-Policy Skill Selection in Long-Horizon Agents",
+        "url": "https://arxiv.org/html/2608.18852v1",
+        "outcome": "confirmed",
+        "note": "Qingyao Li 本人列明其博士学籍、两位同篇通讯作者为导师，并将 SkillGate 和小红书实习研究列入公开履历。由本人具名账号在小红书 DeepExperience 仓库提交该项研究的实现，可核于 2026 年 7 月。同篇通讯作者焦文祥署小红书并在个人主页公开列为该企业大模型算法专家。"
+      }
+    ],
+    "note": "已核对上述小红书合著，完整书目仍待逐篇梳理。"
+  },
   "Qzss0GEAAAAJ": {
     "from": "2023-01-01",
     "through": "2026-11-12",
@@ -9,7 +54,20 @@ const facultyPaperAudits = {
       "https://zkangning.github.io/",
       "https://arxiv.org/html/2611.04277v1",
       "https://wxjiao.github.io/",
-      "https://github.com/DeepExperience/Harness-S/commit/604b93fa22b9cb20bed60160be02c666046b63e1"
+      "https://github.com/DeepExperience/Harness-S/commit/604b93fa22b9cb20bed60160be02c666046b63e1",
+      "https://arxiv.org/html/2608.02276v1",
+      "https://github.com/DeepExperience/Harness-R1",
+      "https://arxiv.org/html/2511.09148v1",
+      "https://github.com/Rednote-DeepExperience/LoopTool",
+      "https://arxiv.org/html/2605.13527v1",
+      "https://github.com/DeepExperience/MMSkills",
+      "https://zkangning.github.io/MMSkills_for_Visual_Agents/",
+      "https://github.com/DeepExperience/MMSkills/commit/327b32fed922422d2e56ac25620b4b2298533b88",
+      "https://simonlqy.github.io/",
+      "https://arxiv.org/html/2608.18852v1",
+      "https://github.com/DeepExperience/SkillGate",
+      "https://github.com/DeepExperience/SkillGate/commit/de14610c5c8a78e733939993f63d89f4d1fcf379",
+      "https://github.com/SIMONLQY"
     ],
     "papers": [
       {
@@ -18,9 +76,37 @@ const facultyPaperAudits = {
         "url": "https://arxiv.org/html/2611.04277v1",
         "outcome": "confirmed",
         "note": "Kangning Zhang 自 2024 年起在上海交大读博，列同篇通讯作者张伟楠为博士导师。其主页列 2025 年起在小红书 DeepExperience 实习；他在团队的同项仓库具名发布训练实现，同篇小红书通讯作者焦文祥的企业任职有公开履历。"
+      },
+      {
+        "year": 2026,
+        "title": "Harness-R1: Learning to Edit Executable Runtime Harnesses from Agent Failure Trajectories",
+        "url": "https://arxiv.org/html/2608.02276v1",
+        "outcome": "confirmed",
+        "note": "DeepExperience 项目作者表将实习标记和共同贡献标记同时署给 Kangning Zhang，并说明本篇工作在小红书实习期间完成。首稿列出两位具名上交博士导师及小红书研究员焦文祥，均为同篇通讯作者。"
+      },
+      {
+        "year": 2025,
+        "title": "LoopTool: Closing the Data–Training Loop for Robust LLM Tool Calls",
+        "url": "https://arxiv.org/html/2511.09148v1",
+        "outcome": "confirmed",
+        "note": "论文首稿以具名脚注明确指出 Kangning Zhang 在小红书实习期间完成本篇工作，并列他的上海交大和小红书双署名。其本人具名列出的三位上海交大博士导师均同篇署名，小红书研究员焦文祥同篇署小红书。"
+      },
+      {
+        "year": 2026,
+        "title": "MMSkills: Towards Multimodal Skills for General Visual Agents",
+        "url": "https://arxiv.org/html/2605.13527v1",
+        "outcome": "confirmed",
+        "note": "本篇项目页将小红书实习完成标记具名放在共同第一作者 Kangning Zhang 名下，DeepExperience 仓库另保留他的具名提交。论文的三位上海交大通讯作者也是他公开列明的博士导师；小红书算法专家焦文祥同篇为通讯作者。"
+      },
+      {
+        "year": 2026,
+        "title": "SkillGate: Training In-Policy Skill Selection in Long-Horizon Agents",
+        "url": "https://arxiv.org/html/2608.18852v1",
+        "outcome": "confirmed",
+        "note": "Qingyao Li 本人列明其博士学籍、两位同篇通讯作者为导师，并将 SkillGate 和小红书实习研究列入公开履历。由本人具名账号在小红书 DeepExperience 仓库提交该项研究的实现，可核于 2026 年 7 月。同篇通讯作者焦文祥署小红书并在个人主页公开列为该企业大模型算法专家。"
       }
     ],
-    "note": "已核一篇公开论文。完整书目仍待逐篇梳理。"
+    "note": "已核对上述小红书合著，完整书目仍待逐篇梳理。"
   },
   "C7UzRGgAAAAJ": {
     "from": "2023-01-01",
@@ -31,7 +117,15 @@ const facultyPaperAudits = {
       "https://zkangning.github.io/",
       "https://arxiv.org/html/2611.04277v1",
       "https://wxjiao.github.io/",
-      "https://github.com/DeepExperience/Harness-S/commit/604b93fa22b9cb20bed60160be02c666046b63e1"
+      "https://github.com/DeepExperience/Harness-S/commit/604b93fa22b9cb20bed60160be02c666046b63e1",
+      "https://arxiv.org/html/2608.02276v1",
+      "https://github.com/DeepExperience/Harness-R1",
+      "https://arxiv.org/html/2511.09148v1",
+      "https://github.com/Rednote-DeepExperience/LoopTool",
+      "https://arxiv.org/html/2605.13527v1",
+      "https://github.com/DeepExperience/MMSkills",
+      "https://zkangning.github.io/MMSkills_for_Visual_Agents/",
+      "https://github.com/DeepExperience/MMSkills/commit/327b32fed922422d2e56ac25620b4b2298533b88"
     ],
     "papers": [
       {
@@ -40,9 +134,30 @@ const facultyPaperAudits = {
         "url": "https://arxiv.org/html/2611.04277v1",
         "outcome": "confirmed",
         "note": "Kangning Zhang 自 2024 年起在上海交大读博，列同篇通讯作者刘卫文为博士导师。其主页列 2025 年起在小红书 DeepExperience 实习；他在团队的同项仓库具名发布训练实现，同篇小红书通讯作者焦文祥的企业任职有公开履历。"
+      },
+      {
+        "year": 2026,
+        "title": "Harness-R1: Learning to Edit Executable Runtime Harnesses from Agent Failure Trajectories",
+        "url": "https://arxiv.org/html/2608.02276v1",
+        "outcome": "confirmed",
+        "note": "DeepExperience 项目作者表将实习标记和共同贡献标记同时署给 Kangning Zhang，并说明本篇工作在小红书实习期间完成。首稿列出两位具名上交博士导师及小红书研究员焦文祥，均为同篇通讯作者。"
+      },
+      {
+        "year": 2025,
+        "title": "LoopTool: Closing the Data–Training Loop for Robust LLM Tool Calls",
+        "url": "https://arxiv.org/html/2511.09148v1",
+        "outcome": "confirmed",
+        "note": "论文首稿以具名脚注明确指出 Kangning Zhang 在小红书实习期间完成本篇工作，并列他的上海交大和小红书双署名。其本人具名列出的三位上海交大博士导师均同篇署名，小红书研究员焦文祥同篇署小红书。"
+      },
+      {
+        "year": 2026,
+        "title": "MMSkills: Towards Multimodal Skills for General Visual Agents",
+        "url": "https://arxiv.org/html/2605.13527v1",
+        "outcome": "confirmed",
+        "note": "本篇项目页将小红书实习完成标记具名放在共同第一作者 Kangning Zhang 名下，DeepExperience 仓库另保留他的具名提交。论文的三位上海交大通讯作者也是他公开列明的博士导师；小红书算法专家焦文祥同篇为通讯作者。"
       }
     ],
-    "note": "已核一篇公开论文。完整书目仍待逐篇梳理。"
+    "note": "已核对上述小红书合著，完整书目仍待逐篇梳理。"
   },
   "7oLbhAwAAAAJ": {
     "from": "2023-01-01",
