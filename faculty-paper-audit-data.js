@@ -1,5 +1,48 @@
 // Indexed by verified Google Scholar ID so joint appointments share the same audit.
 const facultyPaperAudits = {
+  "wxs4n20AAAAJ": {
+    "from": "2023-01-01",
+    "through": "2026-11-12",
+    "exhausted": false,
+    "sources": [
+      "https://www.icst.pku.edu.cn/xztd/xztd_01/1222626.htm",
+      "https://arxiv.org/pdf/2611.03087v1",
+      "https://openreview.net/forum?id=JWHtqzKFdU",
+      "https://openreview.net/profile?id=~Zhihan_Yin2",
+      "https://openreview.net/profile?id=~Yifeng_Yao1"
+    ],
+    "papers": [
+      {
+        "title": "MIRA: Reinforcing Multimodal Reasoning via Deceptive Contextual Augmentation",
+        "year": 2026,
+        "url": "https://arxiv.org/pdf/2611.03087v1",
+        "outcome": "lead",
+        "note": "首稿列第一作者 Zhihan Yin 双署北大与字节跳动，Bingyue Peng、Chunguang Qie 署字节跳动。第一作者档案列 2023 至 2027 年为北大本科生，张辉帅和赵东岩的具名博士指导记录从 2027 年起。两位都是本篇通讯作者。仍缺本科期间本篇的具名指导及在字节研究中的具体职责。"
+      }
+    ],
+    "note": "已核一篇公开论文。完整书目仍待逐篇梳理。"
+  },
+  "w1srHyIAAAAJ": {
+    "from": "2023-01-01",
+    "through": "2026-11-12",
+    "exhausted": false,
+    "sources": [
+      "https://www.ai.pku.edu.cn/info/1314/2853.htm",
+      "https://arxiv.org/pdf/2611.03087v1",
+      "https://openreview.net/forum?id=JWHtqzKFdU",
+      "https://openreview.net/profile?id=~Zhihan_Yin2"
+    ],
+    "papers": [
+      {
+        "title": "MIRA: Reinforcing Multimodal Reasoning via Deceptive Contextual Augmentation",
+        "year": 2026,
+        "url": "https://arxiv.org/pdf/2611.03087v1",
+        "outcome": "lead",
+        "note": "首稿列第一作者 Zhihan Yin 双署北大与字节跳动，Bingyue Peng、Chunguang Qie 署字节跳动。第一作者档案列 2023 至 2027 年为北大本科生，张辉帅和赵东岩的具名博士指导记录从 2027 年起。两位都是本篇通讯作者。仍缺本科期间本篇的具名指导及在字节研究中的具体职责。"
+      }
+    ],
+    "note": "已核一篇公开论文。完整书目仍待逐篇梳理。"
+  },
   "aJs9eskAAAAJ": {
     "from": "2023-01-01",
     "through": "2026-11-12",
@@ -4978,7 +5021,11 @@ const facultyPaperAudits = {
       "https://dmksjfl.github.io/",
       "https://www.sigs.tsinghua.edu.cn/2021/1217/c7687a31037/page.htm",
       "https://yangjw73.github.io/cv/",
-      "https://thusigsiclab.github.io/thu.github.io/paper.html"
+      "https://thusigsiclab.github.io/thu.github.io/paper.html",
+      "https://www.cs.tsinghua.edu.cn/info/1132/3614.htm",
+      "https://arxiv.org/html/2611.03017v1",
+      "https://github.com/pf0607/EASD",
+      "https://github.com/pf0607"
     ],
     "papers": [
       {
@@ -5082,6 +5129,13 @@ const facultyPaperAudits = {
         "url": "https://journals.sagepub.com/doi/10.3233/FAIA230618",
         "outcome": "confirmed",
         "note": "ECAI 正式出版记录 Notes 1 明示这项研究完成于共同第一作者吕加飞在腾讯实习期间，脚注明确写姓名，不套给共同第一作者张俊杰。Le Wan 同一出版记录署腾讯 IEG，李秀为清华通讯。2023 年 4 月首稿处于其第一段腾讯实习；ECAI 正式在线 2023 年 10 月 18 日，与预印本只计一次。"
+      },
+      {
+        "title": "Efficient Hybrid Distillation: Synergizing Score and Adversarial Objectives for One-Step Diffusion",
+        "year": 2026,
+        "url": "https://arxiv.org/html/2611.03017v1",
+        "outcome": "lead",
+        "note": "首稿列第一作者 Fei Peng 署清华大学与鹏城实验室，Jun Zhou、李秀署清华，Junqiang Wu、Haoxian Tan、Jie Hu、Xiaoming Wei 署美团。原稿所链项目由 Fei Peng 具名账号发布。仍待核实其同期学籍、具名导师和他在本项美团研究中的具体职责。"
       }
     ],
     "note": "分阶段审查刘润泽、刘恒林、吕加飞等论文原文，区分同一成果的预印本、会议与期刊版；完整书目仍在梳理。"
@@ -7482,7 +7536,9 @@ const facultyPaperAudits = {
       "https://zjureal.com/people.html",
       "https://ojs.aaai.org/index.php/AAAI/article/view/38017",
       "https://arxiv.org/html/2611.09597v1",
-      "https://github.com/ZJU-REAL/RuACT"
+      "https://github.com/ZJU-REAL/RuACT",
+      "https://arxiv.org/html/2611.02009v1",
+      "https://github.com/redai-studio/Relax"
     ],
     "papers": [
       {
@@ -7529,6 +7585,13 @@ const facultyPaperAudits = {
         "url": "https://arxiv.org/html/2611.09597v1",
         "outcome": "lead",
         "note": "2026-11-06 首版列华为和浙大合著。实验室名录列卢政希为 2024 年入学的博士生、Yijun Li 为 2025 年入学的硕士生。卢政希与沈永亮的具名指导已有前期个人主页依据；这项研究仍缺学生在华为的具名职责及相关企业作者任职来源。"
+      },
+      {
+        "title": "Retrieval-Enhanced Cultural Evaluation for Social Media Translation Training",
+        "year": 2026,
+        "url": "https://arxiv.org/html/2611.02009v1",
+        "outcome": "lead",
+        "note": "首稿列第一作者 Linjuan Wu 署小红书，Yiwen Qiu、Dingming Li 双署小红书与浙大，Weiming Lu、沈永亮署浙大。原文链接小红书 RAI Studio 公开仓库。仍缺学生的学籍及具名指导，以及学生在本项翻译训练研究中承担的企业职责。"
       }
     ],
     "note": "逐篇核对公开题录、个人履历、论文及任职证据，未穷尽全期论文。"
