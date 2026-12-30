@@ -9841,7 +9841,8 @@ const facultyPaperAudits = {
       "https://refrain-wbh.github.io/",
       "https://hwcoder.top/about/",
       "https://jiazhengzhang.github.io/",
-      "https://arxiv.org/html/2507.04952v2"
+      "https://arxiv.org/html/2507.04952v2",
+      "https://openreview.net/profile?id=~Weng_Rongxiang1"
     ],
     "papers": [
       {
@@ -9862,6 +9863,20 @@ const facultyPaperAudits = {
         "url": "https://arxiv.org/html/2610.04906v5",
         "outcome": "confirmed",
         "note": "第 5 版原文与 Jiazheng Zhang 个人主页确认复旦博士的同篇具名指导及腾讯混元实习期间的 WorkForge 研发工作，企业同篇作者周长智的腾讯混元任职由公开署名佐证。"
+      },
+      {
+        "year": 2025,
+        "title": "Two Minds Better Than One: Collaborative Reward Modeling for LLM Alignment",
+        "url": "https://arxiv.org/html/2505.10597v1",
+        "outcome": "confirmed",
+        "note": "Jiazheng Zhang 本人公开履历列 2024 年 9 月起在复旦读博，2024 年 10 月至 2025 年 5 月在美团 LLM 团队实习，并具名说明在该团队开发本项工作。原文列其为共同第一作者；Rongxiang Weng 署美团，其公开档案列 2024 年起任美团 LLM 团队研究员。 本人亦列出同篇教师为博士导师。"
+      },
+      {
+        "year": 2025,
+        "title": "Multi-Programming Language Sandbox for LLMs",
+        "url": "https://aclanthology.org/2025.acl-demo.5.pdf",
+        "outcome": "confirmed",
+        "note": "Jiazheng Zhang 本人公开履历列 2024 年 9 月起在复旦读博，2024 年 10 月至 2025 年 5 月在美团 LLM 团队实习，并具名说明在该团队开发本项工作。原文列其为共同第一作者；Rongxiang Weng 署美团，其公开档案列 2024 年起任美团 LLM 团队研究员。 本人亦列出同篇教师为博士导师。"
       }
     ],
     "note": "逐篇核对公开题录、个人履历、论文及任职证据，未穷尽全期论文。"
@@ -9875,7 +9890,8 @@ const facultyPaperAudits = {
       "https://refrain-wbh.github.io/",
       "https://lululuyi.github.io/",
       "https://jiazhengzhang.github.io/",
-      "https://arxiv.org/html/2507.04952v2"
+      "https://arxiv.org/html/2507.04952v2",
+      "https://openreview.net/profile?id=~Weng_Rongxiang1"
     ],
     "papers": [
       {
@@ -9902,6 +9918,13 @@ const facultyPaperAudits = {
         "url": "https://arxiv.org/html/2610.04906v5",
         "outcome": "confirmed",
         "note": "第 5 版原文与 Jiazheng Zhang 个人主页确认复旦博士的同篇具名指导及腾讯混元实习期间的 WorkForge 研发工作，企业同篇作者周长智的腾讯混元任职由公开署名佐证。"
+      },
+      {
+        "year": 2025,
+        "title": "Multi-Programming Language Sandbox for LLMs",
+        "url": "https://aclanthology.org/2025.acl-demo.5.pdf",
+        "outcome": "confirmed",
+        "note": "Jiazheng Zhang 本人公开履历列 2024 年 9 月起在复旦读博，2024 年 10 月至 2025 年 5 月在美团 LLM 团队实习，并具名说明在该团队开发本项工作。原文列其为共同第一作者；Rongxiang Weng 署美团，其公开档案列 2024 年起任美团 LLM 团队研究员。 本人亦列出同篇教师为博士导师。"
       }
     ],
     "note": "逐篇核对公开题录、个人履历、论文及任职证据，未穷尽全期论文。"

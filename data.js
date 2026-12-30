@@ -2267,6 +2267,218 @@ const survey = {
       advising: [ '校内导师', '洪文毅 的教育经历明确列 唐杰 为当时的校内导师。', 'https://wenyihong.github.io/' ]
     },
     {
+      "id": "meituan-crm-fudan-zhang",
+      "company": "美团",
+      "team": "美团 LLM 团队",
+      "school": "复旦大学",
+      "studentSchool": "复旦大学",
+      "faculty": [
+        "张奇 · Qi Zhang",
+        "复旦大学教授、同篇署名作者及 Jiazheng Zhang 的博士导师。",
+        "https://cs.fudan.edu.cn/5b/f8/c30604a482296/page.htm"
+      ],
+      "employee": [
+        "Rongxiang Weng",
+        "美团 LLM 团队研究员，2024 年起任职，同篇署美团。",
+        "https://openreview.net/profile?id=~Weng_Rongxiang1"
+      ],
+      "student": [
+        "Jiazheng Zhang",
+        "复旦在读博士，2024 年 10 月至 2025 年 5 月在美团 LLM 团队实习并开发本项工作。",
+        "https://jiazhengzhang.github.io/"
+      ],
+      "title": "Two Minds Better Than One: Collaborative Reward Modeling for LLM Alignment",
+      "short": "Collaborative Reward Modeling",
+      "date": "2025-05-15",
+      "venue": "arXiv 预印本",
+      "area": "语言模型与智能体",
+      "paper": "https://arxiv.org/html/2505.10597v1",
+      "extra": [
+        [
+          "学生本人项目和实习说明",
+          "https://jiazhengzhang.github.io/"
+        ]
+      ],
+      "evidence": "Jiazheng Zhang 本人公开履历列 2024 年 9 月起在复旦读博，2024 年 10 月至 2025 年 5 月在美团 LLM 团队实习，并具名说明在该团队开发本项工作。原文列其为共同第一作者；Rongxiang Weng 署美团，其公开档案列 2024 年起任美团 LLM 团队研究员。",
+      "advising": [
+        "校内导师",
+        "本人主页将 张奇 列为复旦博士期间的具名导师。",
+        "https://jiazhengzhang.github.io/"
+      ]
+    },
+    {
+      "id": "meituan-crm-fudan-gui",
+      "company": "美团",
+      "team": "美团 LLM 团队",
+      "school": "复旦大学",
+      "studentSchool": "复旦大学",
+      "faculty": [
+        "桂韬 · Tao Gui",
+        "复旦大学教师、同篇署名作者及 Jiazheng Zhang 的博士导师。",
+        "https://guitaowufeng.github.io/"
+      ],
+      "employee": [
+        "Rongxiang Weng",
+        "美团 LLM 团队研究员，2024 年起任职，同篇署美团。",
+        "https://openreview.net/profile?id=~Weng_Rongxiang1"
+      ],
+      "student": [
+        "Jiazheng Zhang",
+        "复旦在读博士，2024 年 10 月至 2025 年 5 月在美团 LLM 团队实习并开发本项工作。",
+        "https://jiazhengzhang.github.io/"
+      ],
+      "title": "Two Minds Better Than One: Collaborative Reward Modeling for LLM Alignment",
+      "short": "Collaborative Reward Modeling",
+      "date": "2025-05-15",
+      "venue": "arXiv 预印本",
+      "area": "语言模型与智能体",
+      "paper": "https://arxiv.org/html/2505.10597v1",
+      "extra": [
+        [
+          "学生本人项目和实习说明",
+          "https://jiazhengzhang.github.io/"
+        ]
+      ],
+      "evidence": "Jiazheng Zhang 本人公开履历列 2024 年 9 月起在复旦读博，2024 年 10 月至 2025 年 5 月在美团 LLM 团队实习，并具名说明在该团队开发本项工作。原文列其为共同第一作者；Rongxiang Weng 署美团，其公开档案列 2024 年起任美团 LLM 团队研究员。",
+      "advising": [
+        "校内导师",
+        "本人主页将 桂韬 列为复旦博士期间的具名导师。",
+        "https://jiazhengzhang.github.io/"
+      ]
+    },
+    {
+      "id": "meituan-mplsandbox-fudan-huang",
+      "company": "美团",
+      "team": "美团 LLM 团队",
+      "school": "复旦大学",
+      "studentSchool": "复旦大学",
+      "faculty": [
+        "黄萱菁 · Xuanjing Huang",
+        "复旦大学教授、同篇通讯作者及 Jiazheng Zhang 的博士导师。",
+        "https://cs.fudan.edu.cn/c3/e8/c30604a443368/page.htm"
+      ],
+      "employee": [
+        "Rongxiang Weng",
+        "美团 LLM 团队研究员，2024 年起任职，同篇署美团。",
+        "https://openreview.net/profile?id=~Weng_Rongxiang1"
+      ],
+      "student": [
+        "Jiazheng Zhang",
+        "复旦在读博士，2024 年 10 月至 2025 年 5 月在美团 LLM 团队实习并开发本项工作。",
+        "https://jiazhengzhang.github.io/"
+      ],
+      "title": "Multi-Programming Language Sandbox for LLMs",
+      "short": "MPLSandbox",
+      "date": "2025-07",
+      "venue": "ACL System Demonstrations",
+      "area": "语言模型与智能体",
+      "paper": "https://aclanthology.org/2025.acl-demo.5.pdf",
+      "extra": [
+        [
+          "学生本人项目和实习说明",
+          "https://jiazhengzhang.github.io/"
+        ],
+        [
+          "ACL Anthology 正式题录",
+          "https://aclanthology.org/2025.acl-demo.5/"
+        ]
+      ],
+      "evidence": "Jiazheng Zhang 本人公开履历列 2024 年 9 月起在复旦读博，2024 年 10 月至 2025 年 5 月在美团 LLM 团队实习，并具名说明在该团队开发本项工作。原文列其为共同第一作者；Rongxiang Weng 署美团，其公开档案列 2024 年起任美团 LLM 团队研究员。",
+      "advising": [
+        "校内导师",
+        "本人主页将 黄萱菁 列为复旦博士期间的具名导师。",
+        "https://jiazhengzhang.github.io/"
+      ]
+    },
+    {
+      "id": "meituan-mplsandbox-fudan-zhang",
+      "company": "美团",
+      "team": "美团 LLM 团队",
+      "school": "复旦大学",
+      "studentSchool": "复旦大学",
+      "faculty": [
+        "张奇 · Qi Zhang",
+        "复旦大学教授、同篇署名作者及 Jiazheng Zhang 的博士导师。",
+        "https://cs.fudan.edu.cn/5b/f8/c30604a482296/page.htm"
+      ],
+      "employee": [
+        "Rongxiang Weng",
+        "美团 LLM 团队研究员，2024 年起任职，同篇署美团。",
+        "https://openreview.net/profile?id=~Weng_Rongxiang1"
+      ],
+      "student": [
+        "Jiazheng Zhang",
+        "复旦在读博士，2024 年 10 月至 2025 年 5 月在美团 LLM 团队实习并开发本项工作。",
+        "https://jiazhengzhang.github.io/"
+      ],
+      "title": "Multi-Programming Language Sandbox for LLMs",
+      "short": "MPLSandbox",
+      "date": "2025-07",
+      "venue": "ACL System Demonstrations",
+      "area": "语言模型与智能体",
+      "paper": "https://aclanthology.org/2025.acl-demo.5.pdf",
+      "extra": [
+        [
+          "学生本人项目和实习说明",
+          "https://jiazhengzhang.github.io/"
+        ],
+        [
+          "ACL Anthology 正式题录",
+          "https://aclanthology.org/2025.acl-demo.5/"
+        ]
+      ],
+      "evidence": "Jiazheng Zhang 本人公开履历列 2024 年 9 月起在复旦读博，2024 年 10 月至 2025 年 5 月在美团 LLM 团队实习，并具名说明在该团队开发本项工作。原文列其为共同第一作者；Rongxiang Weng 署美团，其公开档案列 2024 年起任美团 LLM 团队研究员。",
+      "advising": [
+        "校内导师",
+        "本人主页将 张奇 列为复旦博士期间的具名导师。",
+        "https://jiazhengzhang.github.io/"
+      ]
+    },
+    {
+      "id": "meituan-mplsandbox-fudan-gui",
+      "company": "美团",
+      "team": "美团 LLM 团队",
+      "school": "复旦大学",
+      "studentSchool": "复旦大学",
+      "faculty": [
+        "桂韬 · Tao Gui",
+        "复旦大学教师、同篇署名作者及 Jiazheng Zhang 的博士导师。",
+        "https://guitaowufeng.github.io/"
+      ],
+      "employee": [
+        "Rongxiang Weng",
+        "美团 LLM 团队研究员，2024 年起任职，同篇署美团。",
+        "https://openreview.net/profile?id=~Weng_Rongxiang1"
+      ],
+      "student": [
+        "Jiazheng Zhang",
+        "复旦在读博士，2024 年 10 月至 2025 年 5 月在美团 LLM 团队实习并开发本项工作。",
+        "https://jiazhengzhang.github.io/"
+      ],
+      "title": "Multi-Programming Language Sandbox for LLMs",
+      "short": "MPLSandbox",
+      "date": "2025-07",
+      "venue": "ACL System Demonstrations",
+      "area": "语言模型与智能体",
+      "paper": "https://aclanthology.org/2025.acl-demo.5.pdf",
+      "extra": [
+        [
+          "学生本人项目和实习说明",
+          "https://jiazhengzhang.github.io/"
+        ],
+        [
+          "ACL Anthology 正式题录",
+          "https://aclanthology.org/2025.acl-demo.5/"
+        ]
+      ],
+      "evidence": "Jiazheng Zhang 本人公开履历列 2024 年 9 月起在复旦读博，2024 年 10 月至 2025 年 5 月在美团 LLM 团队实习，并具名说明在该团队开发本项工作。原文列其为共同第一作者；Rongxiang Weng 署美团，其公开档案列 2024 年起任美团 LLM 团队研究员。",
+      "advising": [
+        "校内导师",
+        "本人主页将 桂韬 列为复旦博士期间的具名导师。",
+        "https://jiazhengzhang.github.io/"
+      ]
+    },
+    {
       "id": "workforge-jiazheng-huang",
       "company": "腾讯",
       "team": "腾讯混元",
