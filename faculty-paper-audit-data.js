@@ -1,5 +1,25 @@
 // Indexed by verified Google Scholar ID so joint appointments share the same audit.
 const facultyPaperAudits = {
+  "7o4wtKEAAAAJ": {
+    "from": "2023-01-01",
+    "through": "2026-11-12",
+    "exhausted": false,
+    "sources": [
+      "https://iiis.tsinghua.edu.cn/en/People/Faculty/YuanYang.htm",
+      "https://luobots.github.io/",
+      "https://github.com/MoonshotAI/TCSExam/commit/29e5ae6c70cf7268cd38de5cf59f4e08507b1ff6"
+    ],
+    "papers": [
+      {
+        "year": 2026,
+        "title": "TCSExam: Evaluating Frontier LLMs on the Full Range of TCS Research",
+        "url": "https://arxiv.org/html/2611.07962v1",
+        "outcome": "existing",
+        "note": "首稿列清华博士生罗逸凡及其共同博士导师袁洋、姚期智，杨植麟同篇署月之暗面。本轮补核罗逸凡于 2026 年 11 月 7 日对企业项目仓库的具名贡献，并补录共同导师。"
+      }
+    ],
+    "note": "已复核已确认的 TCSExam 一篇，其他论文仍待逐篇梳理。"
+  },
   "VJtmTREAAAAJ": {
     "from": "2023-01-01",
     "through": "2026-11-12",

@@ -2281,9 +2281,35 @@ const survey = {
       venue: 'arXiv 预印本',
       area: '语言模型与智能体',
       paper: 'https://arxiv.org/pdf/2611.07962v1',
-      extra: [ [ '月之暗面项目页', 'https://moonshotai.github.io/TCSExam/' ], [ '学生主页与导师', 'https://luobots.github.io/' ] ],
-      evidence: '第一作者双署名及校内邮箱、本人学籍简历和月之暗面官方项目页互证其在读期间参与企业项目。月之暗面 CEO 与清华教授同篇合著。此条依据公开双署名和项目归属核验。',
+      extra: [
+        [ '月之暗面项目页', 'https://moonshotai.github.io/TCSExam/' ],
+        [ '学生主页与共同导师', 'https://luobots.github.io/' ],
+        [ '罗逸凡在企业项目仓库的具名贡献', 'https://github.com/MoonshotAI/TCSExam/commit/29e5ae6c70cf7268cd38de5cf59f4e08507b1ff6' ]
+      ],
+      evidence: '第一作者罗逸凡双署清华大学和月之暗面。其主页列清华博士学籍及共同导师袁洋、姚期智，二人均同篇署名。月之暗面官方仓库记录罗逸凡本人于 2026 年 11 月 7 日参与修改基准任务定义。杨植麟同篇署月之暗面。',
       advising: [ '校内导师', '罗逸凡 的教育经历明确列 袁洋 为当时的校内导师。', 'https://luobots.github.io/files/CV.pdf' ]
+    },
+    {
+      id: 'moonshot-tcsexam-yao',
+      company: '月之暗面（Kimi）',
+      team: 'Moonshot AI',
+      school: '清华大学',
+      studentSchool: '清华大学',
+      faculty: [ '姚期智 · Andrew Chi-Chih Yao', '清华交叉信息研究院教授、罗逸凡的共同博士导师，同篇署清华。', 'https://iiis.tsinghua.edu.cn/en/People/Faculty/yaoqizhi.htm' ],
+      employee: [ '杨植麟 · Zhilin Yang', '月之暗面联合创始人兼首席执行官，同篇署月之暗面。', 'https://apnews.com/article/0d8a5e268deb11a673f4d444fc597cc5' ],
+      student: [ '罗逸凡 · Yifan Luo', '清华交叉信息研究院博士生，本篇第一作者，双署清华与月之暗面。', 'https://luobots.github.io/' ],
+      title: 'TCSExam: Evaluating Frontier LLMs on the Full Range of TCS Research',
+      short: 'TCSExam',
+      date: '2026-11-05',
+      venue: 'arXiv 预印本',
+      area: '语言模型与智能体',
+      paper: 'https://arxiv.org/html/2611.07962v1',
+      extra: [
+        [ '月之暗面项目页', 'https://moonshotai.github.io/TCSExam/' ],
+        [ '罗逸凡在企业项目仓库的具名贡献', 'https://github.com/MoonshotAI/TCSExam/commit/29e5ae6c70cf7268cd38de5cf59f4e08507b1ff6' ]
+      ],
+      evidence: '论文首稿列罗逸凡、姚期智及杨植麟为合著者。罗逸凡个人主页列姚期智和袁洋为清华博士阶段共同导师，其 GitHub 档案和企业官方仓库记录对应本人在核验期内参与本篇基准任务。',
+      advising: [ '校内导师', '罗逸凡在本人主页具名列出姚期智为清华博士阶段共同导师。', 'https://luobots.github.io/' ]
     },
     {
       id: 'moonshot-kimi-dev',
