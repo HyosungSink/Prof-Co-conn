@@ -185,13 +185,15 @@ const facultyPaperAudits = {
   "k8IUG9cAAAAJ": {
     "from": "2023-01-01",
     "through": "2026-11-12",
-    "exhausted": false,
+    "exhausted": true,
     "sources": [
       "https://www.ai.hku.hk/index.php/people/academic-staff/lkkong",
       "https://lingkai-kong.com/publications/",
       "https://scholar.google.com/citations?user=k8IUG9cAAAAJ&hl=en&view_op=list_works&sortby=pubdate&pagesize=100",
       "https://proceedings.mlr.press/v286/",
-      "https://proceedings.mlr.press/v238/kong24a.html"
+      "https://proceedings.mlr.press/v238/kong24a.html",
+      "https://proceedings.mlr.press/v258/kong25b.html",
+      "https://doi.org/10.1007/978-3-032-08064-6_19"
     ],
     "papers": [
       {
@@ -410,9 +412,51 @@ const facultyPaperAudits = {
         "url": "https://arxiv.org/html/2406.16976",
         "note": "正式发表记录为 ICLR 2025，预印本首发及更新归并。所核作者机构含佐治亚理工学院、麻省理工学院等及 Deep Principle Inc.，未见范围内企业署名。",
         "outcome": "no-evidence"
+      },
+      {
+        "year": 2026,
+        "title": "Reaching Hidden Populations: Generative Frontier Planning for Peer-Referral Recruitment",
+        "url": "https://arxiv.org/abs/2606.08360",
+        "note": "核对第二版首页。作者单位为哈佛大学、FHI 360、金山大学及世界卫生组织。第一版以 Generative Frontier Planning for Adaptive Peer-Referral Recruitment under Covariate-Dependent Arrivals 为题，两版合为一篇。",
+        "outcome": "no-evidence"
+      },
+      {
+        "year": 2026,
+        "title": "Generative AI Against Poaching: Latent Composite Flow Matching for Wildlife Conservation",
+        "url": "https://arxiv.org/abs/2508.14342",
+        "note": "个人目录列 IAAI 2026，预印本首发于 2025 年。第二版首页列哈佛大学、剑桥大学和哥伦比亚大学，未见范围内企业署名。",
+        "outcome": "no-evidence"
+      },
+      {
+        "year": 2025,
+        "title": "Diffusion Models as Constrained Samplers for Optimization with Unknown Constraints",
+        "url": "https://proceedings.mlr.press/v258/kong25b.html",
+        "note": "AISTATS 2025 正式稿与 arXiv:2402.18012 归为一篇。预印本第四版列佐治亚理工学院、康奈尔大学、蒙特利尔大学、Mila、巴黎高师及法国国家科学研究中心等高校或研究单位。",
+        "outcome": "no-evidence"
+      },
+      {
+        "year": 2025,
+        "title": "PRIORITY2REWARD: Incorporating Healthworker Preferences for Resource Allocation Planning",
+        "url": "https://ojs.aaai.org/index.php/AAAI/article/view/35375",
+        "note": "AAAI 会刊作者页列五位作者均署哈佛大学。出版元数据记载正式发表日期为 2025 年 4 月 11 日。",
+        "outcome": "no-evidence"
+      },
+      {
+        "year": 2023,
+        "title": "Uncertainty Quantification in Deep Learning",
+        "url": "https://doi.org/10.1145/3580305.3599577",
+        "note": "KDD 2023 收录的教程文稿，ACM 元数据列五位作者均署佐治亚理工学院。教程网页及讲义作为同项材料。",
+        "outcome": "no-evidence"
+      },
+      {
+        "year": 2025,
+        "title": "Balancing Act: Prioritization Strategies for LLM-Designed Restless Bandit Rewards",
+        "url": "https://doi.org/10.1007/978-3-032-08064-6_19",
+        "note": "GameSec 正式稿与 arXiv:2408.12112 的四位作者一致，正式稿首页仅列哈佛大学和哈索·普拉特纳研究所。",
+        "outcome": "no-evidence"
       }
     ],
-    "note": "已对照个人目录、Google 学术和正式出版记录，逐篇核对 31 项。Datum 的 arXiv:2612.35146 在截止日后；学位论文及 2022 年已正式发表的工作未计。已核 AAMAS 2025 的 On Diffusion Models for Multi-Agent Partial Observability 作者名单，该篇没有孔令愷署名。仍有部分公开条目的版本和作者单位待核。"
+    "note": "已对照个人出版目录、正式出版记录与 Google 学术公开书目，逐篇核对时间范围内可查的 37 篇。预印本及正式版合并，学位论文、2022 年及更早正式发表的作品和截止日之后才首发的 Datum 未计。AAMAS 2025 的 On Diffusion Models for Multi-Agent Partial Observability 正式版作者表未列孔令愷。"
   },
   "-84M1m0AAAAJ": {
     "from": "2023-01-01",
