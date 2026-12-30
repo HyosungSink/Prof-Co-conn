@@ -1,5 +1,47 @@
 // Indexed by verified Google Scholar ID so joint appointments share the same audit.
 const facultyPaperAudits = {
+  "l34KxTYAAAAJ": {
+    "from": "2023-01-01",
+    "through": "2026-11-12",
+    "exhausted": false,
+    "sources": [
+      "https://people.ucas.ac.cn/~xyj",
+      "https://arxiv.org/html/2611.00941v1",
+      "https://github.com/blisky-li",
+      "https://github.com/blisky-li/MarkovTS"
+    ],
+    "papers": [
+      {
+        "year": 2026,
+        "title": "MarkovTS: Pretrained State-Transition Representations for Zero-Shot Time Series Generation",
+        "url": "https://arxiv.org/html/2611.00941v1",
+        "outcome": "lead",
+        "note": "首稿列第一作者 Yujie Li 与通讯作者王飞署国科大和中科院计算所，Jingbo Zhou 署百度前沿研究部门。第一作者的同项项目账号公开列计算所博士在读及百度文心研究经历。仍需核实其具名导师以及百度经历与本项 MarkovTS 的具体对应关系。"
+      }
+    ],
+    "note": "已核一篇公开论文。完整书目仍待逐篇梳理。"
+  },
+  "MuEc_JEAAAAJ": {
+    "from": "2023-01-01",
+    "through": "2026-11-12",
+    "exhausted": false,
+    "sources": [
+      "https://people.ucas.ac.cn/~wangfeiict",
+      "https://arxiv.org/html/2611.00941v1",
+      "https://github.com/blisky-li",
+      "https://github.com/blisky-li/MarkovTS"
+    ],
+    "papers": [
+      {
+        "year": 2026,
+        "title": "MarkovTS: Pretrained State-Transition Representations for Zero-Shot Time Series Generation",
+        "url": "https://arxiv.org/html/2611.00941v1",
+        "outcome": "lead",
+        "note": "首稿列第一作者 Yujie Li 与通讯作者王飞署国科大和中科院计算所，Jingbo Zhou 署百度前沿研究部门。第一作者的同项项目账号公开列计算所博士在读及百度文心研究经历。仍需核实其具名导师以及百度经历与本项 MarkovTS 的具体对应关系。"
+      }
+    ],
+    "note": "已核一篇公开论文。完整书目仍待逐篇梳理。"
+  },
   "wxs4n20AAAAJ": {
     "from": "2023-01-01",
     "through": "2026-11-12",
